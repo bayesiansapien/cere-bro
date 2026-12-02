@@ -1534,6 +1534,11 @@
 "agent-evals",
 "tool-use"
 ],
+"agentic-systems/2026-12-02-maco-rl-wsp-audits-opd-thinking-switches.md": [
+"rl-post-training",
+"distillation",
+"test-time-compute"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2335,6 +2340,11 @@
 "llm-routing",
 "serving-systems"
 ],
+"ai-routing/2026-12-02-measure-then-revise-compute-routers.md": [
+"self-improving-harness",
+"agent-routing",
+"agent-cost"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -2850,6 +2860,11 @@
 "accelerators",
 "compute-economics",
 "serving-systems"
+],
+"hardware/2026-12-02-ironwood-moe-gtc-dc-reinvent.md": [
+"accelerators",
+"training-efficiency",
+"moe-routing"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -4755,6 +4770,15 @@
 "distillation",
 "training-efficiency"
 ],
+"inference-efficiency/2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md": [
+"kv-eviction",
+"quantization",
+"context-compression"
+],
+"inference-efficiency/2026-12-02-speczip-dmtp-ubtree-speculative.md": [
+"speculative-decoding",
+"training-efficiency"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -5688,6 +5712,16 @@
 "llms-foundation-models/2026-11-28-stable-gated-deltanet-2.md": [
 "architectures"
 ],
+"llms-foundation-models/2026-12-02-looptitan-tala-looped-controls.md": [
+"architectures",
+"moe-routing",
+"scaling-laws"
+],
+"llms-foundation-models/2026-12-02-olmicro-aliceai-ergo-open-releases.md": [
+"architectures",
+"frontier-models",
+"kv-compression"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6268,6 +6302,11 @@
 "responsible-ai/2026-11-28-agent-boundaries-rules-backups-deception.md": [
 "alignment-safety",
 "harness-engineering"
+],
+"responsible-ai/2026-12-02-ai-cryptanalysis-and-rsi-week.md": [
+"alignment-safety",
+"frontier-models",
+"self-improving-harness"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
