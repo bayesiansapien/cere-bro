@@ -17030,10 +17030,18 @@
         "arxiv_id": "2608.04735v1",
         "title": "Chain-of-Thought Monitoring Can Be Unreliable in Implicit-Influence Settings",
         "ai_rating": 7.0
+      },
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.34934v1",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "ai_rating": 6.5
       }
     ],
     "first_seen": "2026-W32",
-    "last_seen": "2026-W33"
+    "last_seen": "2026-W48"
   },
   "Konrad J. Mueller": {
     "appearances": [
@@ -27154,10 +27162,18 @@
         "arxiv_id": "2609.01260v1",
         "title": "Dual Process Motion Planning",
         "ai_rating": 4.0
+      },
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.34934v1",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "ai_rating": 6.5
       }
     ],
     "first_seen": "2026-W37",
-    "last_seen": "2026-W37"
+    "last_seen": "2026-W48"
   },
   "Robert Epps": {
     "appearances": [
@@ -36042,10 +36058,18 @@
         "arxiv_id": "2609.35328v1",
         "title": "Hyper Algorithm Design Agent: Evolving Learnable Optimizer from Zero",
         "ai_rating": 6.0
+      },
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.30139v1",
+        "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
+        "ai_rating": 6.0
       }
     ],
     "first_seen": "2026-W40",
-    "last_seen": "2026-W41"
+    "last_seen": "2026-W48"
   },
   "Changmian Wang": {
     "appearances": [
@@ -41958,10 +41982,18 @@
         "arxiv_id": "2610.21049v1",
         "title": "SALTO: Solver-Anchored Lifted Transfer Operators for Nonlinear Event Inference",
         "ai_rating": 6.0
+      },
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.28924v1",
+        "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+        "ai_rating": 5.0
       }
     ],
     "first_seen": "2026-W42",
-    "last_seen": "2026-W42"
+    "last_seen": "2026-W48"
   },
   "Rylie Foster": {
     "appearances": [
@@ -54136,6 +54168,874 @@
         "arxiv_id": "2611.31442v1",
         "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
         "ai_rating": 3.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yeo Jin Jung": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.28560v1",
+        "title": "SAFE-DRIFT: Data Selection for Supervised Fine-tuning with Controllable Off-Target Drifts",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yating Liu": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.28560v1",
+        "title": "SAFE-DRIFT: Data Selection for Supervised Fine-tuning with Controllable Off-Target Drifts",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Lalchand Pandia": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.28560v1",
+        "title": "SAFE-DRIFT: Data Selection for Supervised Fine-tuning with Controllable Off-Target Drifts",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Claire Donnat": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.28560v1",
+        "title": "SAFE-DRIFT: Data Selection for Supervised Fine-tuning with Controllable Off-Target Drifts",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Ridham Patel": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.30609v1",
+        "title": "What Environment Invariance Identifies: Minimal Invariant Sets in Reproducing Kernel Hilbert Spaces",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Baptiste Juran": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2611.33303v1",
+        "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
+        "ai_rating": 7.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Dimitri Kachler": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2611.33303v1",
+        "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
+        "ai_rating": 7.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Damien Sileo": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2611.33303v1",
+        "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
+        "ai_rating": 7.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Ross Murphy": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.32811v1",
+        "title": "Interactive Neural Computers",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Marcel Hedman": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.32811v1",
+        "title": "Interactive Neural Computers",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Gabriel Brostow": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.32811v1",
+        "title": "Interactive Neural Computers",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Smit Anand": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2611.28318v1",
+        "title": "Selection Policies for Equal-Byte Mixed-Precision Quantization of Small Language Models",
+        "ai_rating": 3.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Nicolo Colombo": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 3,
+        "arxiv_id": "2611.33023v1",
+        "title": "PAC-style Bounds on the Conditional Validity of Conformal Predictors",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Md Nafees Fuad Rafi": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 4,
+        "arxiv_id": "2611.34687v1",
+        "title": "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Samiul Hasan": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 4,
+        "arxiv_id": "2611.34687v1",
+        "title": "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Chenyue Fang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 7,
+        "arxiv_id": "2611.34667v1",
+        "title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Danila Mishin": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 7,
+        "arxiv_id": "2611.34667v1",
+        "title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Babak Falsafi": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 7,
+        "arxiv_id": "2611.34667v1",
+        "title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Kanhaiya Lal Chaurasiya": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.34310v1",
+        "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Vaskar Halder": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.34310v1",
+        "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Prajyot Patil": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.34310v1",
+        "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Gaurav Navnath Shinde": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.34310v1",
+        "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Debashish Das": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.34310v1",
+        "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Akshay Joshi": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.34310v1",
+        "title": "Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Charlie Griffin": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.34934v1",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Oliver Makins": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.34934v1",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yarin Gal": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.34934v1",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Abby D'Cruz": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2611.34934v1",
+        "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Tianxiang Gao": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.28924v1",
+        "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Jinzhe Li": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.28924v1",
+        "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yue Zhou": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.28924v1",
+        "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Dandan Guo": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.28924v1",
+        "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Diana Inkpen": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.28924v1",
+        "title": "OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Zirui Zhu": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.30139v1",
+        "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Cong Zhang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.30139v1",
+        "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Ni Zhang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.30139v1",
+        "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Kuan Xu": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2611.30139v1",
+        "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yuhan Bian": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.31346v1",
+        "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Zhaokai Liang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.31346v1",
+        "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Jia Wang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.31346v1",
+        "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Haoyu Liu": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.31346v1",
+        "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yu Chen": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.31346v1",
+        "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Jianfeng Qu": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.31346v1",
+        "title": "What People Choose Not to Say: A Multimodal Benchmark for Fine-Grained Information Manipulation in Conversations",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Shanmuga Venkatachalam": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2611.31884v1",
+        "title": "HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Quinn Jacobson": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2611.31884v1",
+        "title": "HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "John Paul Shen": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2611.31884v1",
+        "title": "HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Anurag Kadkol": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.29732v1",
+        "title": "Reinforcement Learning from LLM-Generated (Suboptimal) Demonstrations",
+        "ai_rating": 4.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Lawson L. S. Wong": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.29732v1",
+        "title": "Reinforcement Learning from LLM-Generated (Suboptimal) Demonstrations",
+        "ai_rating": 4.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Martín Escardó": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2611.32320v1",
+        "title": "Alpha-Beta Pruning via Monadic Continuations",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Paulo Oliva": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2611.32320v1",
+        "title": "Alpha-Beta Pruning via Monadic Continuations",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Shipeng Bai": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.34276v1",
+        "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Jiayu Qin": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.34276v1",
+        "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Hong Liu": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.34276v1",
+        "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Xili Wang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.34276v1",
+        "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Jianchao Tan": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.34276v1",
+        "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Jiacheng Li": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.34276v1",
+        "title": "Scaling Looped MoE Language Models under Matched Budgets: Information Flow and Parameter Allocation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Haitao Li": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.33937v1",
+        "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Tian Tan": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.33937v1",
+        "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Yuguang Yang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.33937v1",
+        "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Guanrou Yang": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.33937v1",
+        "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Wenhao Guan": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.33937v1",
+        "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W48",
+    "last_seen": "2026-W48"
+  },
+  "Chenglin Li": {
+    "appearances": [
+      {
+        "week": "2026-W48",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.33937v1",
+        "title": "InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS",
+        "ai_rating": 5.5
       }
     ],
     "first_seen": "2026-W48",

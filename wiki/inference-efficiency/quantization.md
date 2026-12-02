@@ -371,3 +371,7 @@ The OPD mismatch paper ([summary](2026-11-11-opd-mismatch-budget.md)) is the fir
 ## Update 2026-11-26
 - [NVFP4 attention on RTX Blackwell](../hardware/2026-11-26-nvfp4-attention-register-recycling.md): with FP4 attention accurate (SageAttention3's two-level P scaling), the limit becomes the quantize step it introduced; register recycling overlaps it with the next matmul (up to 1.64x, merged into FlashInfer).
 - [Ternary Bonsai 2.5 27B](2026-11-26-efficiency-shorts-ternary-bonsai-micromachines.md): The Decoder confirms PrismML's 54GB to 5.9GB ternary model, upgrading the 11-25 small-account lead; retention claims still lack a linked eval.
+
+## Update 2026-12-02: a measured ternary 9B, and quantization-induced RL mismatch
+- **Ternix-9B** ([shorts](2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md)): 76.9% of BF16 teacher score, 2.53 GB, 32 tok/s on a Core Ultra 5 laptop, 52 tok/s on Apple M6. The retention number Ternary Bonsai 2.5 (11-26) lacked.
+- **PocketRL**: 16-bit weights plus a half-byte rounding-error carry so small RL updates are not lost; same weights serve rollouts. **Sampler Replay** (2611.41862) stabilizes RLVR when the sampler is quantized (weights, activations, KV cache) by replaying its hidden states, logits and routing decisions in the trainer.

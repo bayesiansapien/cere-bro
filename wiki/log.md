@@ -2465,3 +2465,12 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-11-28] ingest | OS-Omni, Solve Vision with Code, DRBench Pro | huggingface
 ## [2026-11-28] ingest | Industry roundup (Blackwell in Shanghai, SAP, OpenAI v Apple, Athena) | rss+gmail+social
 ## [2026-11-28] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: all 8 Reddit subs empty, LinkedIn empty, no X reposts or saves over Thanksgiving, Kurate tournament unscored, VentureBeat feed empty, lab watcher misses on Anthropic system cards/Meta AI/DeepSeek/Thinking Machines/Cohere)
+## [2026-12-02] ingest | LoopTitan, TALA, MoTA, MoLo | huggingface+kurate
+## [2026-12-02] ingest | SpecZip, DMTP, UBTree, DFly2 | huggingface+labs+dair+social
+## [2026-12-02] ingest | Measure Then Revise, Ramp Router, Antigravity Orchestrator | huggingface+gmail+labs
+## [2026-12-02] ingest | RiRoPE, PocketRL, Ternix, SOC, ReSQue | huggingface+dair
+## [2026-12-02] ingest | Ironwood MoE, GTC DC, re:Invent, Groq 3 LPX | labs+rss+gmail+social
+## [2026-12-02] ingest | Olmicro, AliceAI 80B-A3B, Ergo, DR Tulu 2 | labs+huggingface+rss+social
+## [2026-12-02] ingest | Maco-RL, WSP audits, OPD thinking switches | huggingface+kurate+dair+gmail+social
+## [2026-12-02] ingest | Anthropic lattice papers, Concordia Q3, SemiAnalysis cyber, RSI disclosures | gmail+rss+labs
+## [2026-12-02] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: all 8 Reddit subs empty, LinkedIn empty, no X saves, X Following feed down 11-29 evening to 12-02 and recovered in one catch-up capture, lab watcher blind on Anthropic system cards/xAI/DeepSeek/Thinking Machines, VentureBeat empty, TLDR bodies empty; HF/RSS/Gmail/labs/DAIR re-run in-session)

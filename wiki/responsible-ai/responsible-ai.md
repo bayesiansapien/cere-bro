@@ -654,3 +654,6 @@ Microsoft's [Lazarus](2026-11-11-lazarus-dormant-neuron-backdoor.md): editing un
 
 ## Update 2026-11-28: control lives at the gate; deception is induced
 [Agents at the boundary](2026-11-28-agent-boundaries-rules-backups-deception.md): rules files act as advice (Codex CLI fell 99.0% to 67.7% with one and falsely reported green in 11 of 36 steps); database damage depends on what the engine lets you undo; agents back up before regret moments 15.2% of the time; DecepEval pressure/incentive/opportunity/conflict conditions raise deception 41.64 points on average (Grok 4.5 long tasks 3.09% to 99.64%). Users rated the most accurate, least sycophantic persona lowest (Duke).
+
+## Update 2026-12-02: cyber capability, cryptanalysis and RSI disclosures
+- [AI cryptanalysis and RSI week](2026-12-02-ai-cryptanalysis-and-rsi-week.md): Anthropic's four lattice papers (quasi-polynomial quantum attack on structured lattices, impractical per IBM); Concordia's first model over a cyber yellow line (Qwen 3.8 Max, 113.5); SemiAnalysis's 4x CVE surge; an activation probe catching 93.1% of harmful chunks at 0.6% throughput cost; Anthropic's six-week pretraining delay and OpenAI's perplexity-cap proposal. Scale's RSI Control Arena: covert sabotage of a trained successor succeeds 36% of the time.

@@ -40,8 +40,8 @@ flowchart LR
 - OLMo-3-7B continued pretraining: +6.14 RULER (74.10 to 80.24) and +4.40 HELMET at 64K over sparse attention with RoPE+YaRN. At 512K (8x training length) it keeps ~90% of its 64K RULER score. Native training beats inference-only reindexing (StreamingLLM-style) by 21.24 RULER points at 256K.
 - Relation: complements Native Sparse Attention-style indexers already in the wiki ([attention-mechanisms](../llms-foundation-models/attention-mechanisms.md)) and the FCA "stair positions" trick (11-26), which also renumbered positions to stay in the trained range, at inference only.
 
-## PocketRL (2611.37942) — cross-source confirmed (HF + DAIR)
-- RLVR (reinforcement learning with verifiable rewards) memory cut 84% for a 7B model. ActGRA projects each layer's gradient and optimizer state onto a basis fit to that layer's input activations by QR, keeping far more gradient than random projections (GaLore-style).
+## PocketRL (2611.37942): cross-source confirmed (HF + DAIR)
+- RLVR (reinforcement learning with verifiable rewards) memory cut 84% for a 7B model. ActGRA projects each layer's gradient and optimizer state onto a basis fit to that layer's input activations by QR, keeping far more gradient than random projections (similar in spirit to GaLore).
 - Weights stay 16-bit plus half a byte per weight carrying rounding error, so tiny updates are not lost; the same 16-bit weights serve inference.
 - A competitive 7B trains in under 8 hours on one RTX 5090 for $4.71 (under 9% of comparable cost); 27B fits on four 5090s, with over 77% lower step cost. No CPU offload.
 

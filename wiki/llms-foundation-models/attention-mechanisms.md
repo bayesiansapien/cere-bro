@@ -260,3 +260,6 @@ Latent Sparse Attention ([summary](../inference-efficiency/2026-11-04-latent-spa
 
 ## Update 2026-11-28: erase geometry decides whether linear attention trains
 [Stable Gated DeltaNet-2](2026-11-28-stable-gated-deltanet-2.md) (2611.34051): GDN-2's long-context training failures come from an asymmetric (non-normal) erase operator whose gains compound across tokens, so state grows exponentially with no new writes. Symmetric erasure plus decay-regulated residual writing gives an O(T) bound, keeps chunkwise parallelism, +6.80 RULER at 128K (recurrent, ~1.6B). Adds a third axis to the RAVEN write-policy taxonomy: erase geometry.
+
+## Update 2026-12-02
+- **RiRoPE** ([shorts](../inference-efficiency/2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md)): native position reindexing for sparse attention, +6.14 RULER at 64K on OLMo-3-7B and ~90% retained at 512K. **Olmicro** ([summary](2026-12-02-olmicro-aliceai-ergo-open-releases.md)): 4 Gated DeltaNet : 1 attention with NoPE; AliceAI 80B-A3B mixes Kimi Delta Attention with full attention.

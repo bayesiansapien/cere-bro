@@ -947,3 +947,10 @@ Four vendors published the same lesson the same day ([summary](2026-11-17-agent-
 - **KV as the loop interface** ([MoLT](../llms-foundation-models/2026-11-27-mixture-of-loops-molt-dylomo.md)): looped models can pass position-restricted KV between loops instead of the residual stream, reaching non-looped latency at small scale.
 - **Routing decides cache hits** ([cache-aware routing](../ai-routing/2026-11-27-cache-aware-routing-and-speculative-encoding.md)): a cache-blind balancer hits the right replica ~1/N of the time; Google says +4.5% hits gave 28% more tasks within quota. "Speculative encoding" proposes cross-model cache translation (unverified).
 - **Bounded streaming caches in video** ([LiveVAE](../vision-audio-video/2026-11-27-video-efficiency-livevae-lembas-sparc.md)): measured locality licenses a fixed temporal KV window, 3-6x faster VAE.
+
+## Update 2026-12-02: shared token latents, compressed drafter caches, and KV across vendors
+- **TALA** ([summary](../llms-foundation-models/2026-12-02-looptitan-tala-looped-controls.md)): one shared per-token base latent across all layers and loops; ~12x KV compression in looped models, gains carry to standard Transformers.
+- **SpecZip** ([summary](2026-12-02-speczip-dmtp-ubtree-speculative.md)): target hidden states share the KV cache's variance concentration (99% in 32% of components), so variance-aware bit allocation compresses drafter training data 16x. Difference from KV: it is training data, so dropped components must be projected out of the drafter.
+- **Olmicro** ([summary](../llms-foundation-models/2026-12-02-olmicro-aliceai-ergo-open-releases.md)): 80% Gated DeltaNet hybrid, 1.55 GiB context memory at 65K versus 7.50 GiB all-attention.
+- **ReSQue** ([shorts](2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md)): learned surrogate queries score streaming-video KV for eviction with no extra forward pass.
+- **KV becomes network traffic** ([hardware](../hardware/2026-12-02-ironwood-moe-gtc-dc-reinvent.md)): NVIDIA prefills for Cerebras with KVPortal shipping caches over RoCE; Amazon's Trainium3SR decodes from SRAM. Cache transfer format is now a cross-vendor interface.
