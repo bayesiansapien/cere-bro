@@ -1,0 +1,42 @@
+# The New Job of the Data Team Is Providing Context to AI (George Fraser, Fivetran)
+
+**Channel:** AI Engineer
+**Published:** 2026-12-01
+**Source:** https://www.youtube.com/watch?v=sMkeP2FQWbc
+
+## TL;DR
+Fivetran's CEO argues that agents should get business context from the **existing warehouse plus dbt model**, not from an "MCP web" wired into every system of record. Source systems are messy, their query languages (SOQL, JQL, Slack search) are weak, and you cannot join across them. The data team's job shifts from BI to **owning AI context**. His concrete proposal is the **Agents Schema**: a schema named `agents` in the warehouse, with a `root` table of markdown blobs describing the rest. It works like AGENTS.md for databases. He pairs it with in-warehouse vector indexes for unstructured data, so a single SQL query can mix semantic search and structured predicates. The thesis is directionally right and matches what OpenAI, Ramp, Stripe and DoorDash built. It is also obviously self-serving, since Fivetran and dbt sell the pipe and the model. "You don't need a context catalog vendor" conveniently routes you to the standard Fivetran now ships as a product.
+
+## Key Takeaways
+- **"BI is dead, artifacts replace dashboards."** AI writes SQL and charts well enough that dashboards become short-lived, generated artifacts. The scarce work is making answers *correct*.
+- **The pattern in production:** Ramp, Stripe's agent (Kai), DoorDash's agent (Vera), OpenAI and Anthropic all point data agents at the **same modeled warehouse that serves BI**. AI is a new consumer of the existing stack.
+- **Why not MCP to systems of record:**
+  - Source data is uncleaned.
+  - Query dialects are poor.
+  - There are no cross-system joins.
+
+  His analogy: asking an analyst to answer questions by clicking around in 10 SaaS UIs. MCP is still fine for **actions** and **fresh single-record lookups**, since federated means no replication lag. The protocol isn't the problem. The tools behind it are.
+- **Modeling is simplification.** The same dbt work that makes data legible to humans makes it legible to agents.
+- **Give the agent a map, not a raw database.** Unguided exploration "gets better every 6 months" but still underperforms. Three tables go a long way: tables, columns and joins, each with descriptions. At Fivetran, the map is generated from Looker metadata.
+- **Unstructured data belongs in the warehouse too.** Use text columns plus the platform's **built-in vector index** (BigQuery `VECTOR_SEARCH` and equivalents). Skip a separate vector DB, because hybrid structured and semantic queries in one SQL statement beat slightly better ANN recall.
+- **Demo stack:** OpenF1 API plus the F1 site (rules, glossary, press-conference transcripts), landed by **Codex-written Fivetran Connector SDK connectors** into BigQuery. dbt normalizes and incrementally embeds the text. A Gemini agent's system prompt is just "read `agents.root`". It took about 5 hours (2 hours of vibe-coding, 3 of cleanup).
+- **Evals:** multiple-choice questions with known answers (1 correct of 10), run in CI.
+- **"Works better the smarter the models get."** Put the model in charge with a thin map, rather than hamstringing it with an over-engineered context layer. Keep definitions in code so agents can edit them.
+
+## Architecture & Optimization Mechanics
+- **Context as a precomputed, normalized index.** The warehouse is effectively a materialized, denormalized cache of business state. Querying it costs one SQL round trip. The MCP-web alternative is many tool calls, each paying LLM decode for planning plus API latency, with no joins. This cuts **tool-call count and context tokens per answer**, which is the dominant agent cost driver.
+- **Progressive disclosure:** a short system prompt points to `agents.root`, which points to table, column and join descriptions, which leads to reconnaissance queries. Context loads lazily instead of stuffing the schema into the prompt. It is the same idea as Claude Skills and tool search, and it keeps prefill small and prompt-cache friendly.
+- **Hybrid query pattern:** most real questions combine a semantic predicate ("tire problems") with structured filters (2025, post-race transcripts). Doing both in-engine avoids round-tripping candidate sets through the LLM.
+- **Weak spot:** no numbers. There is no accuracy on the eval set, no comparison against MCP-direct or raw-schema baselines, and no latency or cost data. The "most improved driver = Lance Stroll" demo needed a clarification turn and is unverified.
+
+## Grounded Context (Web Enrichment)
+**Facts check out.** The Fivetran and dbt Labs all-stock merger was announced on **Oct 13, 2025** and **closed June 1, 2026**. Fraser is CEO, Tristan Handy is President, the combined ARR is approaching **$600M**, and the company serves 100k+ data teams. The **Agents Schema** is real and public. It is documented as an open standard co-developed by Fivetran and dbt Labs (`AGENTS.ROOT.description` is intentionally unstructured markdown), with a repo in early 0.0.x status. It is also the backbone of Fivetran's **Context Layer**, now in public preview. So "you don't need to buy anything" is true for the format, but Fivetran sells the managed version. Prisma has independently pitched an "AGENTS.md for databases" idea, so the concept isn't unique.
+
+**The production-pattern claim holds.** OpenAI's Jan 29, 2026 post on its in-house data agent describes a GPT-5.2 agent over **600+ PB across 70k datasets** for **3,500+ internal users**. Its context is built from table usage, lineage, human annotations, institutional knowledge and memory, which is richer than Fraser's three tables. That suggests "it doesn't take much" holds for an F1-sized schema (30 tables) but not at scale. OpenAI needed usage signals and memory, not just descriptions. Verdict: right about the warehouse-first architecture and the weakness of the MCP-to-SaaS approach for analytics. It underplays how much metadata engineering large estates need, and its "no vendor needed" message has a vendor attached.
+
+## Real-World Application / Actionable Step
+- **For research infra, apply the pattern to experiment data.** Put eval results, routing logs (query, chosen model, cost, latency, judge score) and quantization sweep outputs in one queryable store (DuckDB or BigQuery). Add an `agents.root` markdown table describing the schema. A coding agent can then answer "which queries did the 4-bit model fail that FP16 passed?" in one hybrid SQL query, with no bespoke tooling.
+- **Routing-relevant insight:** the cost gap between "many MCP tool calls" and "one SQL query over a precomputed index" is a **routing decision at the context layer**. When benchmarking agent cost, count tool calls and context tokens per answer, not just per-call model price. Context architecture can move cost more than swapping to a cheaper model.
+- **Small-model opportunity:** a thin, well-structured map plus SQL is exactly the setting where a **small or distilled model may match a frontier one**. The hard reasoning was done upfront by dbt modeling. Worth testing a quantized 30B-class model against a frontier model on a text-to-SQL-plus-vector eval like this one.
+
+Sources: [Fivetran: merger with dbt Labs complete](https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents), [BusinessWire: Fivetran dbt Labs complete](https://www.businesswire.com/news/home/20260601514374/en/Fivetran-dbt-Labs-Complete), [TechTarget: merger to form data layer for AI](https://www.techtarget.com/searchdatamanagement/news/366643590/Fivetran-DBT-Labs-complete-merger-to-form-data-layer-for-AI), [dbt Labs: definitive agreement to merge](https://getdbt.com/blog/dbt-labs-and-fivetran-sign-definitive-agreement-to-merge), [Fivetran docs: Agents Schema](https://fivetran.com/docs/context-layer/agents-schema), [Fivetran blog: Agents Schema brings business context to AI](https://www.fivetran.com/blog/how-agents-schema-brings-trusted-business-context-to-ai), [Fivetran: Context Layer](https://fivetran.com/docs/context-layer), [GitHub: experimental agents schema](https://github.gg22.workers.dev/fivetran/experimental_agents_schema), [Prisma: AGENTS.md for databases](https://www.prisma.io/blog/agents-md-for-databases), [OpenAI: inside our in-house data agent](https://openai.com/ja-JP/index/inside-our-in-house-data-agent/)
