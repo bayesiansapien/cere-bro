@@ -1539,6 +1539,14 @@
 "distillation",
 "test-time-compute"
 ],
+"agentic-systems/2026-12-03-agent-teams-under-informing-envopt.md": [
+"multi-agent",
+"agent-evals"
+],
+"agentic-systems/2026-12-03-freehand-bitter-lesson-harness-memory.md": [
+"harness-engineering",
+"agent-cost"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2345,6 +2353,9 @@
 "agent-routing",
 "agent-cost"
 ],
+"ai-routing/2026-12-03-decision-models-rerankers-shared-offset.md": [
+"llm-routing"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -2865,6 +2876,11 @@
 "accelerators",
 "training-efficiency",
 "moe-routing"
+],
+"hardware/2026-12-03-ironwood-batch-split-high-na-memory-squeeze.md": [
+"training-efficiency",
+"accelerators",
+"memory-supply"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -4779,6 +4795,14 @@
 "speculative-decoding",
 "training-efficiency"
 ],
+"inference-efficiency/2026-12-03-fast-4bit-kv-hopper.md": [
+"kv-compression",
+"gpu-kernels"
+],
+"inference-efficiency/2026-12-03-speculative-decoding-edges-specgui-weaver-keyrings.md": [
+"speculative-decoding",
+"quantization"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -5722,6 +5746,11 @@
 "frontier-models",
 "kv-compression"
 ],
+"llms-foundation-models/2026-12-03-subq-savant-4m-sparse-attention.md": [
+"architectures",
+"kv-eviction",
+"frontier-models"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6307,6 +6336,10 @@
 "alignment-safety",
 "frontier-models",
 "self-improving-harness"
+],
+"responsible-ai/2026-12-03-pacing-the-frontier-essays-misalignmentbench.md": [
+"governance-policy",
+"alignment-safety"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
