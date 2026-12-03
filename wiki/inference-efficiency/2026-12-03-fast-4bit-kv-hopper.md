@@ -50,4 +50,4 @@ flowchart LR
 
 **Research angle.** Can the same instruction-budget accounting make 2-3-bit KV viable on Hopper, and does K rotation interact with RoPE-structured eviction (the 11-02 geometry trick) so quantization and eviction compose?
 
-Source: [arXiv 2611.30027](https://arxiv.org/abs/2611.30027) · raw: `raw/huggingface/2026-12-02-fast-4-bit-kv-cache-decoding-on-hopper-gpus-*.md`
+Source: [arXiv 2611.30027](https://arxiv.org/abs/2611.30027) · raw: [raw/huggingface/2026-12-02-fast-4-bit-kv-cache-decoding-on-hopper-gpus-without-fp4-hard.md](../../raw/huggingface/2026-12-02-fast-4-bit-kv-cache-decoding-on-hopper-gpus-without-fp4-hard.md)

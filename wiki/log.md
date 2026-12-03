@@ -2474,3 +2474,12 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-02] ingest | Maco-RL, WSP audits, OPD thinking switches | huggingface+kurate+dair+gmail+social
 ## [2026-12-02] ingest | Anthropic lattice papers, Concordia Q3, SemiAnalysis cyber, RSI disclosures | gmail+rss+labs
 ## [2026-12-02] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: all 8 Reddit subs empty, LinkedIn empty, no X saves, X Following feed down 11-29 evening to 12-02 and recovered in one catch-up capture, lab watcher blind on Anthropic system cards/xAI/DeepSeek/Thinking Machines, VentureBeat empty, TLDR bodies empty; HF/RSS/Gmail/labs/DAIR re-run in-session)
+## [2026-12-03] ingest | Fast 4-bit KV-cache decoding on Hopper | huggingface
+## [2026-12-03] ingest | Freehand, Hatchery agent memory, ReAPO, Self-Context | huggingface+kurate+gmail+social
+## [2026-12-03] ingest | SubQ Savant 4M sparse attention | social
+## [2026-12-03] ingest | Decision models as rerankers, One Offset, Instinct-Reranker | huggingface+gmail
+## [2026-12-03] ingest | Ironwood Part 2 batch-split, High NA EUV, Tesla AI4.5, desktop GPUs in China | labs+rss+social
+## [2026-12-03] ingest | SpecGUI, Weaver/uzu, Mistral Keyrings, When to Speculate, Diff4Diff | huggingface+labs+kurate+social
+## [2026-12-03] ingest | Pacing the frontier essays, MisalignmentBench, Taught Alike | gmail+social+huggingface+labs
+## [2026-12-03] ingest | Mighty Models Terrible Teammates, Agent Management Science, EnvOpt, Endogenous Forgetting, MobileLLM-R2 | huggingface+social
+## [2026-12-03] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: all 8 Reddit subs had no posts pass filters, LinkedIn empty, no new X saves, no curated reposts; VentureBeat feed empty; no alphaxiv overviews for Deep Dive papers; no DAIR file in window)

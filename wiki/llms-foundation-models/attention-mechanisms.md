@@ -263,3 +263,6 @@ Latent Sparse Attention ([summary](../inference-efficiency/2026-11-04-latent-spa
 
 ## Update 2026-12-02
 - **RiRoPE** ([shorts](../inference-efficiency/2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md)): native position reindexing for sparse attention, +6.14 RULER at 64K on OLMo-3-7B and ~90% retained at 512K. **Olmicro** ([summary](2026-12-02-olmicro-aliceai-ergo-open-releases.md)): 4 Gated DeltaNet : 1 attention with NoPE; AliceAI 80B-A3B mixes Kimi Delta Attention with full attention.
+
+## Update 2026-12-03
+SubQ Savant ([summary](2026-12-03-subq-savant-4m-sparse-attention.md)): first standalone API priced on sparse attention, 4M context, 256x less attention compute than dense at 4M (company claim), $0.10/$0.50 per M, no long-context premium. Mechanism undisclosed.

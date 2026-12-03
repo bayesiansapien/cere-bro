@@ -178,3 +178,6 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 
 ## Update 2026-11-28: the equal-budget ladder says when teams win
 [Recursive Collective Intelligence (2611.32606)](2026-11-28-equal-budget-ladder-and-harness-optimizers.md): teams graded against compute-matched single agent, majority vote and pass@n. When all agents see the full question, teams spend more without beating the vote. Interaction clears the top rung only with information asymmetry (about +1/3 at 27B). Emergent hub structure (+18), prompted structure reaches the top rung at under half the budget. Explains the 11-18 pooled-negative result: teams pay only when members hold different facts.
+
+## Update 2026-12-03: frontier models under-inform their teammates
+[Summary](2026-12-03-agent-teams-under-informing-envopt.md). Mighty Models, Terrible Teammates: task scores stay near 100% while mid-task takeovers collapse (100% to 45.6% inside GPT-6.2 Astra's runs) when the upstream model omits private rules; tone and length do not matter. Agent Management Science: the same GPT-6.1 Sol agents went 35% to 78% on hard ArXivMath problems by reorganizing. Organization, not model size, is the lever.

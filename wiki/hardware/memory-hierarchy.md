@@ -299,3 +299,6 @@ Bernstein (via X): HBM4 at about $6-7/GB manufacturing cost vs about $20/GB pric
 
 ## Update 2026-11-28: Trainium3 small-message HBM utilization
 [SemiAnalysis Trainium3 microbenchmarks](2026-11-28-semianalysis-trainium3-inference.md): static-descriptor DMA reaches 80-89% HBM utilization at 64 KiB messages (hardware DGE 65-78%), near peak by 256 KiB; PSUM-to-SBUF reads hit 512 B/cycle per engine and run in parallel without loss. Near-memory accumulation in PSUM mirrors Blackwell's TMEM. Small-message bandwidth is what decode needs.
+
+## Update 2026-12-03: memory prices start cancelling chips
+Tesla scrapped its AI4.5 self-driving chip after memory bandwidth problems, ten days after cutting planned memory from 32 GB to 24 GB over memory prices ([summary](2026-12-03-ironwood-batch-split-high-na-memory-squeeze.md)). With AMD locking 2027 memory supply and suppliers warning of shortages through 2030, memory is now a design constraint, not just a cost line. On the fab side, ASML High NA EUV reached first light at Albany (0.55 NA, single-exposure patterning for denser logic).

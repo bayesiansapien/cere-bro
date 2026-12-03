@@ -632,3 +632,6 @@ Ramp: token prices -21% in six weeks while usage hit a record; Anthropic ~59% of
 
 ## Update 2026-12-02: decode silicon splits off
 - [Ironwood, GTC DC, re:Invent](2026-12-02-ironwood-moe-gtc-dc-reinvent.md): Amazon's Trainium3SR decodes from SRAM (Ergo 2,200 tok/s) while Trainium3 prefills; NVIDIA prefills for Cerebras under Dynamo; Groq 3 LPX serves decision models at P95 within 2% of median. Follows the 11-28 Trainium3 finding that decode economics are bandwidth per TCO dollar. Countersignals: falling GPU rental rates and server inventory (possible 2027 glut) against Dell's $132.3B backlog and record Korean chip exports. Ironwood trains DeepSeek-V3 on 8,192 chips at 74% scaling efficiency with all-gather/reduce-scatter expert parallelism.
+
+## Update 2026-12-03
+[Summary](2026-12-03-ironwood-batch-split-high-na-memory-squeeze.md). Ironwood Part 2: batch-split scheduling (two interleaved half-microbatches) hides EP token traffic and FSDP weight traffic at one sequence per chip; DeepSeek-V3 at 8,192 chips reaches 3,689 tok/s/chip, 45% EMFU (57% at 2K). Meta nears a ~375 MW five-year TPU lease from the Google-Blackstone Crux venture. OpenAI's 2026 burn tracks $45B (80% over plan). Runpod lists B300 on demand at $10.49/GPU-hour.

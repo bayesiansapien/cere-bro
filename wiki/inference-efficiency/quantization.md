@@ -375,3 +375,8 @@ The OPD mismatch paper ([summary](2026-11-11-opd-mismatch-budget.md)) is the fir
 ## Update 2026-12-02: a measured ternary 9B, and quantization-induced RL mismatch
 - **Ternix-9B** ([shorts](2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md)): 76.9% of BF16 teacher score, 2.53 GB, 32 tok/s on a Core Ultra 5 laptop, 52 tok/s on Apple M6. The retention number Ternary Bonsai 2.5 (11-26) lacked.
 - **PocketRL**: 16-bit weights plus a half-byte rounding-error carry so small RL updates are not lost; same weights serve rollouts. **Sampler Replay** (2611.41862) stabilizes RLVR when the sampler is quantized (weights, activations, KV cache) by replaying its hidden states, logits and routing decisions in the trainer.
+
+## Update 2026-12-03
+- **4-bit KV on Hopper** ([summary](2026-12-03-fast-4bit-kv-hopper.md)): the format was never the problem; instruction count per byte was. K mean removal + K rotation + BF16 sinks + BF16 layer 0 keep accuracy within ~3.5 points.
+- **Diff4Diff** ([summary](2026-12-03-speculative-decoding-edges-specgui-weaver-keyrings.md)): in diffusion transformers, CFG subtraction amplifies W4A4 activation error; quantizing the branches' mean and difference (fixed 2x2 transform) cuts LPIPS up to 52.8% at <0.3% latency.
+- **FP64 via FP4 tensor cores** (ETH Zurich, Ozaki-II search; social, unverified): up to 83x native FP64 on B300 ([hardware summary](../hardware/2026-12-03-ironwood-batch-split-high-na-memory-squeeze.md)).
