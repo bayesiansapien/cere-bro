@@ -30,8 +30,8 @@ flowchart LR
   class L loop
   class K,G exit
   class D err
-  linkStyle 4 stroke:#2f9e44,stroke-width:2px
-  linkStyle 5 stroke:#e03131,stroke-width:2px
+  linkStyle 4 stroke:#e03131,stroke-width:2px
+  linkStyle 5 stroke:#2f9e44,stroke-width:2px
 ```
 
 <div class="dg-legend">Blue is input, purple is the full model at prefill, amber is the selection, green is what decode keeps, red is what it drops.</div>
