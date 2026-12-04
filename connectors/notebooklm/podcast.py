@@ -12,6 +12,7 @@ For a given date, this script:
 
 Run:    python3 connectors/notebooklm/podcast.py                  # for today
         python3 connectors/notebooklm/podcast.py 2026-05-10       # for a specific date
+        add --force to regenerate, --no-continuity to skip the continuity step (backfills)
 
 Requirements: `nlm` CLI installed and authenticated (`pip install notebooklm-mcp-cli`,
 then `nlm login`).
@@ -76,9 +77,34 @@ print(f"Podcast generator | {date_str} ({DOW} → {EPISODE_MODE})")
 print(f"Digest: {DIGEST_PATH}")
 print(f"Output: {EP_DIR}/")
 
+NO_CONTINUITY = "--no-continuity" in sys.argv  # e.g. backfilling an episode older than the ledgers
+
+
+def _prev_episode(before: str):
+    """Date of the last episode that aired before `before` (audio or note present)."""
+    found = []
+    for d in (REPO_ROOT / "wiki" / "daily-digest").glob("*/podcasts/*"):
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d.name) and d.name < before and any(d.glob(f"{d.name}.*")):
+            found.append(d.name)
+    return max(found) if found else None
+
+
+def _digest(d: str) -> Path:
+    return REPO_ROOT / "wiki" / "daily-digest" / d[:7] / f"{d}.md"
+
+
+# A Wed/Sun with no digest of its own (the Mac slept through that morning's run) still
+# gets its episode, built from the digests since the previous episode (2026-12-04 fix:
+# the 11-29 Sunday was skipped this way and its Thu-Sat digests were never aired).
 if not DIGEST_PATH.exists():
-    print(f"ERROR: digest not found at {DIGEST_PATH}")
-    sys.exit(1)
+    _prev = _prev_episode(date_str)
+    _since = [d for d in ((datetime.strptime(date_str, "%Y-%m-%d") - timedelta(days=i)).strftime("%Y-%m-%d")
+                          for i in range(1, 8)) if (_prev is None or d > _prev) and _digest(d).exists()]
+    if not _since:
+        print(f"ERROR: digest not found at {DIGEST_PATH} and no digests since the previous episode")
+        sys.exit(1)
+    DIGEST_PATH = _digest(max(_since))
+    print(f"No digest for {date_str}; using the window's latest digest {DIGEST_PATH.name}.")
 
 EP_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -218,6 +244,14 @@ if EPISODE_MODE in ("weekly", "midweek", "lateweek"):
         p = REPO_ROOT / "wiki" / "daily-digest" / ym / f"{d}.md"
         if p.exists():
             digest_dates.append(d)
+    # Fold in any digest since the previous episode that the lookback misses, so a
+    # skipped episode's digests land in the next one instead of never airing.
+    _prev = _prev_episode(date_str)
+    if _prev:
+        for offset in range(lookback + 1, 15):
+            d = (datetime.strptime(date_str, "%Y-%m-%d") - timedelta(days=offset)).strftime("%Y-%m-%d")
+            if d > _prev and _digest(d).exists():
+                digest_dates.insert(0, d)
     print(f"{EPISODE_MODE.title()} source set: {len(digest_dates)} digest(s) — {digest_dates[0]} → {digest_dates[-1]}")
 else:
     digest_dates = [date_str]
@@ -305,7 +339,7 @@ media_zone_paths = sorted(set(media_zone_paths))
 # The continuity brief is uploaded first and the instruction leads the focus prompt.
 continuity_paths: list[Path] = []
 continuity_instructions = ""
-if cfg.get("continuity_enabled", True) and EPISODE_MODE in ("midweek", "weekly"):
+if cfg.get("continuity_enabled", True) and not NO_CONTINUITY and EPISODE_MODE in ("midweek", "weekly"):
     rc = subprocess.run([sys.executable, str(Path(__file__).parent / "continuity.py"), date_str]
                         + (["--force"] if FORCE else [])).returncode
     cdir = Path(__file__).parent / "episodes" / date_str

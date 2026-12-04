@@ -262,7 +262,9 @@ if [ -d "$REPO/connectors/notebooklm" ]; then
     if [ "$DOW" != "3" ] && [ "$DOW" != "7" ]; then
       continue
     fi
-    if [ ! -f "$D_DIGEST" ]; then continue; fi
+    # No digest for that Wed/Sun (machine asleep): still build the episode from the
+    # digests since the previous one once the day has passed (OFFSET >= 1).
+    if [ ! -f "$D_DIGEST" ] && [ "$OFFSET" = "0" ]; then continue; fi
     if [ -f "$D_AUDIO" ]; then continue; fi
     # podcast.py picks the midweek (Wed) or weekly-wrap (Sun) prompt from the date.
     echo "[$TODAY $(date +%H:%M:%S)] Generating NotebookLM podcast for $D (offset -${OFFSET})..." >> "$LOG"
