@@ -61,6 +61,11 @@ def build(date, force=False):
         return 0
     wd = datetime.strptime(date, "%Y-%m-%d").weekday()
     edition = EDITION.get(wd, weekday_name(date))
+    later = [d for d in episode_dates() if d > date]
+    if later:
+        # Backfilling behind a newer episode would roll the ledgers back to an older view.
+        print(f"continuity {date}: episode {later[0]} already exists; not rewinding the ledgers")
+        return 1
     prior = [d for d in episode_dates() if d < date]
     if not prior:
         print(f"continuity {date}: no previous episode found; skipping")
