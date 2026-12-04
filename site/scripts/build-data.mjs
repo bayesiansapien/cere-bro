@@ -9,7 +9,19 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
-import matter from 'gray-matter';
+import grayMatter from 'gray-matter';
+
+// One page with bad YAML frontmatter must not fail the whole site build
+// (it silently blocked every deploy, and the podcast feed, from 11-26 to 12-04).
+// Fall back to the body without frontmatter and warn.
+function matter(raw) {
+  try {
+    return grayMatter(raw);
+  } catch (e) {
+    console.warn(`build-data: bad frontmatter skipped (${e.message.split('\n')[0]})`);
+    return { data: {}, content: raw.replace(/^---\n[\s\S]*?\n---\n?/, '') };
+  }
+}
 import { marked } from 'marked';
 
 const __filename = fileURLToPath(import.meta.url);

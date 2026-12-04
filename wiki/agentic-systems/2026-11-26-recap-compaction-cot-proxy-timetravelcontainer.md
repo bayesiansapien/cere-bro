@@ -6,7 +6,7 @@ raw: ../../raw/huggingface/2026-11-25-recap-training-long-horizon-llm-agents-wit
 raw2: ../../raw/huggingface/2026-11-25-cot-proxy-cross-format-transfer-for-distilling-long-horizon.md
 raw3: ../../raw/twitter/feed/2026-11-25-evening-180008-ranked.json
 tags: [context-compaction, harness, distillation, chain-of-thought, sandboxes, copy-on-write, agent-infrastructure]
-signal: HuggingFace 11-25 (RECAP, CoT-Proxy); TimeTravelContainer cross-source (DAIR Academy 11-24 + X: @omarsar0, @dair_ai)
+signal: "HuggingFace 11-25 (RECAP, CoT-Proxy); TimeTravelContainer cross-source (DAIR Academy 11-24 + X: @omarsar0, @dair_ai)"
 ---
 
 # RECAP, CoT-Proxy and TimeTravelContainer

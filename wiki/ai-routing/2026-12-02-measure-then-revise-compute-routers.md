@@ -4,7 +4,7 @@ date: 2026-12-02
 source: https://arxiv.org/abs/2611.39968
 raw: ../../raw/huggingface/2026-12-01-measure-then-revise-budgeted-compute-routers-from-a-harness.md
 tags: [llm-routing, test-time-compute, harness-engineering, self-improvement]
-signal: HuggingFace 12-01; industry same window: Google Antigravity Orchestrator (mid-task model switching), Ramp Router (public), NVIDIA NeMo Switchyard in ServiceNow
+signal: "HuggingFace 12-01; industry same window: Google Antigravity Orchestrator (mid-task model switching), Ramp Router (public), NVIDIA NeMo Switchyard in ServiceNow"
 ---
 
 # Measure Then Revise: budgeted compute routers
