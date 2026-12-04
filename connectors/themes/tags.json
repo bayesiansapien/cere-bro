@@ -1547,6 +1547,19 @@
 "harness-engineering",
 "agent-cost"
 ],
+"agentic-systems/2026-12-04-agent-shorts-handoffs-green-ci-memory.md": [
+"multi-agent",
+"agent-evals",
+"agent-cost"
+],
+"agentic-systems/2026-12-04-physvideo-simulate-render-measure.md": [
+"multimodal",
+"verified-optimization"
+],
+"agentic-systems/2026-12-04-research-agents-fantasticml-scientist-world.md": [
+"agent-evals",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2881,6 +2894,10 @@
 "training-efficiency",
 "accelerators",
 "memory-supply"
+],
+"hardware/2026-12-04-trainium4-trellis-4bit-trn3sr.md": [
+"accelerators",
+"quantization"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -4803,6 +4820,27 @@
 "speculative-decoding",
 "quantization"
 ],
+"inference-efficiency/2026-12-04-autocache-agentic-prefix-cache-compression.md": [
+"kv-reuse",
+"kv-compression"
+],
+"inference-efficiency/2026-12-04-keep-dynamic-expert-sparsification.md": [
+"moe-routing",
+"pruning-sparsity"
+],
+"inference-efficiency/2026-12-04-millie-2-177b-on-phones.md": [
+"moe-routing",
+"kv-eviction",
+"serving-systems"
+],
+"inference-efficiency/2026-12-04-sealkv-sealed-block-kv-quantization.md": [
+"kv-compression",
+"quantization"
+],
+"inference-efficiency/2026-12-04-serving-shorts-megakernels-pd-split-xsp.md": [
+"gpu-kernels",
+"serving-systems"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -5751,6 +5789,11 @@
 "kv-eviction",
 "frontier-models"
 ],
+"llms-foundation-models/2026-12-04-qwen4-35b-a3b-and-linear-attention-shorts.md": [
+"frontier-models",
+"architectures",
+"moe-routing"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6340,6 +6383,14 @@
 "responsible-ai/2026-12-03-pacing-the-frontier-essays-misalignmentbench.md": [
 "governance-policy",
 "alignment-safety"
+],
+"responsible-ai/2026-12-04-arena-agent-safety-leaderboard.md": [
+"alignment-safety",
+"agent-evals"
+],
+"responsible-ai/2026-12-04-measuring-alignment-eval-awareness-aegis.md": [
+"alignment-safety",
+"agent-evals"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
