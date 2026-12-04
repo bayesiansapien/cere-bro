@@ -314,3 +314,9 @@ Training-free MoE expert pruning (2610.41366): whether survivors' gates are reno
 ## Update 2026-11-26: allocation, not size
 - [FFN intrinsic dimensionality](../llms-foundation-models/2026-11-26-non-uniform-depth-ffn-pca-and-loomformer.md) (2611.32782): PCA on FFN down-projection inputs across 58 models shows a stable **middle-heavy** profile. PCA-guided width pruning of distilled students beats uniform width by +2.3 (Qwen3-8B) and +2.5 (Qwen2.5-3B); gap predicted by a one-number unevenness score (sigma_99).
 - With Model Carving (11-24) and LoomFormer (same day, matches 3x compute via per-token head rewiring), three results in three days say the uniform stack wastes capacity. Pruning recipes should allocate by measured per-layer demand.
+
+## Update 2026-12-04: prune per request, not per model
+- **KEEP** ([summary](2026-12-04-keep-dynamic-expert-sparsification.md), 2611.36547): static expert pruning collapses past ~50% because expert importance is prompt-specific. Full prefill, then a linear predictor on the routing stats picks the experts kept for decode; serving engine places the kept set on GPU+host. ≥99% dense accuracy at 50% sparsity, 90-97% at 75%, three MoEs 35B-749B, up to 3x decode over FreeToken.
+- **Millie 2** ([summary](2026-12-04-millie-2-177b-on-phones.md)): expert choice biased toward experts already in RAM; only shared quantization scales are trained under that constraint.
+- **XSP** ([serving shorts](2026-12-04-serving-shorts-megakernels-pd-split-xsp.md)): training-free structural pruning for DiTs (low-rank AdaLN -98.2%, DP-chosen FFN widths, least-squares repair); MiniMax-H3-Image 33B to 16B.
+- Pattern: after Model Carving (11-24) and the FFN-PCA result (11-26) said "allocate by measured demand," KEEP and Millie 2 measure demand at request and layer time.

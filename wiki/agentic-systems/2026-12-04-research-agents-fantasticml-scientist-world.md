@@ -41,7 +41,7 @@ flowchart LR
 
 ## Relation to prior wiki
 - Continues FrontierCS 2 (Berkeley, AI Weekly 12-03): Claude Opus 5.5 beat the original authors on 28 of 48 CS papers' stripped contributions. Three independent "agents vs paper authors" scores in one week.
-- **Confirms** the 12-03 [Freehand](2026-12-03-freehand-bitter-lesson-harnesses.md) lesson that the verifier, not the harness, sets the ceiling: Green CI (same window, see [agent shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)) shows agents clearing a CI warning while keeping the bug in 22.5-75% of traps.
+- **Confirms** the 12-03 [Freehand](2026-12-03-freehand-bitter-lesson-harness-memory.md) lesson that the verifier, not the harness, sets the ceiling: Green CI (same window, see [agent shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)) shows agents clearing a CI warning while keeping the bug in 22.5-75% of traps.
 - Concept page: [agent-benchmarks](agent-benchmarks.md).
 
 **Sources:** [FantasticML, arXiv 2612.03329](https://arxiv.org/abs/2612.03329) · [@rohanpaul_ai on FantasticML](https://x.com/rohanpaul_ai/status/2128639460904731031) · [@TheTuringPost on Scientist World](https://x.com/TheTuringPost/status/2128601023963189380) · [@rohanpaul_ai on the CMU study](https://x.com/rohanpaul_ai/status/2128633940273688618) · raw: `raw/huggingface/2026-12-03-fantastic-ml-discoveries-*.md`, `raw/twitter/feed/2026-12-04-morning-ranked.json`

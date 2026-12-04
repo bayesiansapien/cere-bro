@@ -266,3 +266,8 @@ Latent Sparse Attention ([summary](../inference-efficiency/2026-11-04-latent-spa
 
 ## Update 2026-12-03
 SubQ Savant ([summary](2026-12-03-subq-savant-4m-sparse-attention.md)): first standalone API priced on sparse attention, 4M context, 256x less attention compute than dense at 4M (company claim), $0.10/$0.50 per M, no long-context premium. Mechanism undisclosed.
+
+## Update 2026-12-04: the hybrid is now the default open mid-size design
+- **Qwen4-35B-A3B** ([summary](2026-12-04-qwen4-35b-a3b-and-linear-attention-shorts.md)): 10 x (3 Gated DeltaNet + 1 Qwen Sparse Attention), sparse budget 512 blocks / 2,048 tokens, 1M native context, n-gram embeddings, MTP. Fourth open hybrid in two weeks after ERNIE 5.5 Flash, Olmicro, LingSante-3.1-flash.
+- **Born Attention** (2612.02459): |<q,k>|^2 over complex vectors is an exact finite kernel, so attention becomes a constant-state recurrence (6.4 MB/layer at any length on A100); trails softmax unless given decay; gated linear attention still competitive and faster.
+- **SWGDN** (2611.33257): sliding-window attention replaces short convolution inside Delta-rule layers; drop-in for GDN2/KDA, wins at 340M.

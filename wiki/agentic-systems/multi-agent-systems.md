@@ -181,3 +181,6 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 
 ## Update 2026-12-03: frontier models under-inform their teammates
 [Summary](2026-12-03-agent-teams-under-informing-envopt.md). Mighty Models, Terrible Teammates: task scores stay near 100% while mid-task takeovers collapse (100% to 45.6% inside GPT-6.2 Astra's runs) when the upstream model omits private rules; tone and length do not matter. Agent Management Science: the same GPT-6.1 Sol agents went 35% to 78% on hard ArXivMath problems by reorganizing. Organization, not model size, is the lever.
+
+## Update 2026-12-04
+- **What Survives Preregistered Testing in Multi-Agent Handoffs?** (2612.04274): over 8,000 workflows, nine models, exact scoring. Visibility, rereading at merge and handoff form showed no effect that held across task sets (I^2 86-87%); two early effects were instrument bugs. A single agent was the cheapest design and never dominated. Tension with the 12-03 agent-teams result and ArXivMath's 35% to 78% re-organization gain: team structure matters on some task sets, so test across many. [shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)

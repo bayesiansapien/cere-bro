@@ -350,3 +350,7 @@ FrontierPhysics (2611.06910, 56 tasks, none passes over 46 of 168 rollouts), Sci
 
 ## Update 2026-11-28: platform spread, code beats pixels
 [OS-Omni, Solve Vision with Code, DRBench Pro](2026-11-28-os-omni-vision-with-code-drbench-pro.md): OS-Omni (67.5 human steps per task; Opus 5.5 68.5% vs 77.3% human; Linux above human, iOS/macOS 25+ points below). Coding agents that render the answer video beat video models by 0.22+ on VBVR-Pro-Bench. DRBench Pro best coverage 57.04%.
+
+## Update 2026-12-04: agents vs paper authors, three readings in one week
+- **FantasticML** (2612.03329, HF + X): 48 expert-verified frontier ML tasks; some agent beats the best human method on 45, Claude Fable 5.2 on 34; mostly recombination, few new mechanisms. **Scientist World**: 1,000 paper-derived environments; agents beat the paper 84% (improve) / 74% (from scratch). **CMU**: 0 of 135 submissions met the owning scientist's bar on unpublished follow-ups; 58 of 64 audited runs accepted weak self-checks. FrontierCS 2 (Berkeley): Opus 5.5 beat 28 of 48 papers. See [summary](2026-12-04-research-agents-fantasticml-scientist-world.md).
+- **Green CI** (2612.02421): agents clear the linter warning and keep the bug in 22.5-75% of traps; a contract witness in CI fixes most of it ([shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)).

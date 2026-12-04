@@ -1083,3 +1083,8 @@ Routing ships as a product feature: GitHub's Copilot Fusion picks Single, Cascad
 
 ## Update 2026-12-03: the gate layer reranks, and its fine-tunes are mostly one offset
 [Summary](2026-12-03-decision-models-rerankers-shared-offset.md). Decision models match commercial rerankers (nDCG@10 0.540) at 20-45% of the cost and lead on reasoning-heavy queries; keep first-stage order in multiple-choice mode (the 10-28 order-sensitivity again). The Decision Index leader is the weakest multiple-choice reranker, the second leaderboard-transfer failure after SO-Arena (11-14). One Offset, Many Models: a shared, input-independent weight offset gives +8.8 to +10.5 Decision Index points with no training. Instinct-Reranker (0.8-4B, open) does ranking and thresholded keep/drop in one model. Practitioner: Ramp routes to OpenAI/Anthropic flex tiers at night and weekends (about half price, matching standard latency about half the time).
+
+## Update 2026-12-04: routers as memory hints, and a router-free MoE
+- KEEP and Millie 2 use MoE routing as a memory-placement signal (which experts to keep resident), not a quality choice ([KEEP](../inference-efficiency/2026-12-04-keep-dynamic-expert-sparsification.md), [Millie 2](../inference-efficiency/2026-12-04-millie-2-177b-on-phones.md)).
+- Kurate cs.AI #3, not on HF: "Specialization Before Routing" (2612.03136) argues router-free competition between experts, before any router is learned, unlocks higher hindsight performance in MoE.
+- LemonDecider-4B-preview (inclusionAI): a one-forward-pass decision head returning calibrated choice probabilities, the shape an agent gate or router wants; its card admits eval-derived training data.

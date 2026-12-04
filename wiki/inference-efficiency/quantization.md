@@ -380,3 +380,9 @@ The OPD mismatch paper ([summary](2026-11-11-opd-mismatch-budget.md)) is the fir
 - **4-bit KV on Hopper** ([summary](2026-12-03-fast-4bit-kv-hopper.md)): the format was never the problem; instruction count per byte was. K mean removal + K rotation + BF16 sinks + BF16 layer 0 keep accuracy within ~3.5 points.
 - **Diff4Diff** ([summary](2026-12-03-speculative-decoding-edges-specgui-weaver-keyrings.md)): in diffusion transformers, CFG subtraction amplifies W4A4 activation error; quantizing the branches' mean and difference (fixed 2x2 transform) cuts LPIPS up to 52.8% at <0.3% latency.
 - **FP64 via FP4 tensor cores** (ETH Zurich, Ozaki-II search; social, unverified): up to 83x native FP64 on B300 ([hardware summary](../hardware/2026-12-03-ironwood-batch-split-high-na-memory-squeeze.md)).
+
+## Update 2026-12-04: trellis coding arrives in software and silicon the same week
+- **Trainium4** ([hardware](../hardware/2026-12-04-trainium4-trellis-4bit-trn3sr.md)): AWS says today's 4-bit formats deliver about 3 effective bits because uniform intervals waste codes on rare tail values; Trainium4's in-hardware computed-permutation trellis coding reaches 98% of the theoretical precision limit. Microscaling is also done fully in hardware.
+- **SealKV** ([summary](2026-12-04-sealkv-sealed-block-kv-quantization.md)): offset subtraction plus trellis-coded quantization for the KV cache, decoded in registers.
+- Shift: vector/joint codes (trellis, lattice-style) are moving from weight-only research (QTIP-style) into KV and into fixed-function hardware. Open question: does a hardware weight code also cover KV and activations?
+- **Unsloth Dynamic GGUFs for Qwen4-35B-A3B**: UD-IQ4_XS at 20.5 GB fits a 24 GB GPU with the 20B n-gram table parked on SSD.

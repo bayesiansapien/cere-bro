@@ -2505,3 +2505,21 @@ Catalog of all pages. Updated on every ingest.
 | responsible-ai | [2026-12-03 Pacing the frontier](responsible-ai/2026-12-03-pacing-the-frontier-essays-misalignmentbench.md) | Amodei statutes vs OpenAI perplexity thresholds vs Dwarkesh deploy-first; MisalignmentBench regress by hour 2; Taught Alike reward-model correlation |
 | agentic-systems | [2026-12-03 Agent teams](agentic-systems/2026-12-03-agent-teams-under-informing-envopt.md) | frontier models under-inform teammates; Agent Management Science 35%->78%; EnvOpt; endogenous forgetting in RL; MobileLLM-R2 |
 | daily-digest | [2026-12-03 digest](daily-digest/2026-12/2026-12-03.md) | deciding less wins: minimal harness, 4-bit KV on Hopper, flat-priced 4M context, decision-model rerankers; memory starts cancelling chips |
+
+## 2026-12-04
+
+| Page | Summary |
+|------|---------|
+| [SealKV](inference-efficiency/2026-12-04-sealkv-sealed-block-kv-quantization.md) | Calibration-free sealed-block KV quantization, up to 3.44x peak decode throughput |
+| [AutoCache](inference-efficiency/2026-12-04-autocache-agentic-prefix-cache-compression.md) | Agent-searched prefix cache compression, 291x on RULER 32K |
+| [KEEP](inference-efficiency/2026-12-04-keep-dynamic-expert-sparsification.md) | Per-request MoE expert pruning after prefill |
+| [Millie 2](inference-efficiency/2026-12-04-millie-2-177b-on-phones.md) | 177B MoE at 1M context on a 12 GB phone |
+| [Serving shorts](inference-efficiency/2026-12-04-serving-shorts-megakernels-pd-split-xsp.md) | Megakernels, from-scratch engine, prefill/decode split, XSP pruning |
+| [Trainium4 and Trn3SR](hardware/2026-12-04-trainium4-trellis-4bit-trn3sr.md) | Hardware trellis-coded 4-bit and SRAM decode silicon |
+| [Qwen4-35B-A3B](llms-foundation-models/2026-12-04-qwen4-35b-a3b-and-linear-attention-shorts.md) | Open 1M-context hybrid, plus linear-attention shorts |
+| [Research agents](agentic-systems/2026-12-04-research-agents-fantasticml-scientist-world.md) | FantasticML, Scientist World and a CMU null result |
+| [Agent shorts](agentic-systems/2026-12-04-agent-shorts-handoffs-green-ci-memory.md) | Preregistered handoffs, Green CI, Meta RAM, cache-safe instructions |
+| [PhysVideo](agentic-systems/2026-12-04-physvideo-simulate-render-measure.md) | Video agent that measures its own physics (HF + Kurate) |
+| [Measuring alignment](responsible-ai/2026-12-04-measuring-alignment-eval-awareness-aegis.md) | Eval awareness, monitoring, Meta falsifier-first cryptanalysis |
+| [Arena Safety Leaderboard](responsible-ai/2026-12-04-arena-agent-safety-leaderboard.md) | Agent harmful compliance on real sessions, 15 open models |
+| [Daily digest 12-04](daily-digest/2026-12/2026-12-04.md) | Cache optimization day: SealKV, AutoCache, Amazon silicon, Qwen4 |

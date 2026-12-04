@@ -635,3 +635,9 @@ Ramp: token prices -21% in six weeks while usage hit a record; Anthropic ~59% of
 
 ## Update 2026-12-03
 [Summary](2026-12-03-ironwood-batch-split-high-na-memory-squeeze.md). Ironwood Part 2: batch-split scheduling (two interleaved half-microbatches) hides EP token traffic and FSDP weight traffic at one sequence per chip; DeepSeek-V3 at 8,192 chips reaches 3,689 tok/s/chip, 45% EMFU (57% at 2K). Meta nears a ~375 MW five-year TPU lease from the Google-Blackstone Crux venture. OpenAI's 2026 burn tracks $45B (80% over plan). Runpod lists B300 on demand at $10.49/GPU-hour.
+
+## Update 2026-12-04: merchant Trainium, fungibility, and power as the constraint
+- Annapurna now reports to Andy Jassy outside AWS; Trainium3 external sales next year; SemiAnalysis says Trn3 beats GB300 on perf per dollar on InferenceX; Trainium4 is 10x Trn3 compute in 2H 2027 ([summary](2026-12-04-trainium4-trellis-4bit-trn3sr.md)).
+- Fungibility premium (X analysis): specialized prefill/decode silicon must beat the value of reallocating general GPUs between training and inference. Trn3SR is the test case.
+- Power-limited buildout: SambaNova argues post-midterm datacenter moratoriums make already-powered sites the scarce asset and tokens per watt the metric; Ed Zitron notes CoreWeave's $4.3B Meta-backed GPU loan sits on Applied Digital sites still needing ~$10B of unraised debt. The Information reports AI startups quietly reselling compute they over-committed to.
+- Tesla Terafab: first test chip from Giga Texas targeted June 2027, volume late 2028, a stated ambition of 1M wafers/month after 2032 (X, single source).

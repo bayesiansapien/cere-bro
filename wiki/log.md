@@ -2483,3 +2483,9 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-03] ingest | Pacing the frontier essays, MisalignmentBench, Taught Alike | gmail+social+huggingface+labs
 ## [2026-12-03] ingest | Mighty Models Terrible Teammates, Agent Management Science, EnvOpt, Endogenous Forgetting, MobileLLM-R2 | huggingface+social
 ## [2026-12-03] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: all 8 Reddit subs had no posts pass filters, LinkedIn empty, no new X saves, no curated reposts; VentureBeat feed empty; no alphaxiv overviews for Deep Dive papers; no DAIR file in window)
+## [2026-12-04] ingest | SealKV, AutoCache, KEEP, Millie 2, serving shorts | huggingface+kurate+social+gmail
+## [2026-12-04] ingest | Amazon Trainium4 and Trn3SR | labs+rss
+## [2026-12-04] ingest | Qwen4-35B-A3B and linear-attention shorts | labs+huggingface+social
+## [2026-12-04] ingest | Research agents, agent shorts, PhysVideo | huggingface+kurate+social+labs
+## [2026-12-04] ingest | Alignment measurement, Meta cryptanalysis, Arena safety, crypto scare | labs+rss+gmail+social
+## [2026-12-04] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: Reddit returned nothing, unauthenticated access blocked; LinkedIn had no readable text; no new bookmarks)

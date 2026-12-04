@@ -962,3 +962,9 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 
 ## Update 2026-12-03: the bitter lesson arrives, with a model-tier boundary
 [Summary](2026-12-03-freehand-bitter-lesson-harness-memory.md). Freehand (2612.02442, cross-source HF + Kurate + social): shell + own history + cost meter, ~200-word instructions, beats Codex, Claude Code and Gemini CLI in 11/11 settings by 5.1 points at 49% lower cost, but first-party harnesses win again on weaker models. Same day, Hatchery showed SQL over raw event logs beats engineered memory, and ReAPO showed a plain ReAct loop matches GEPA prompt search at 2-7x fewer evals. With NVIDIA's model-driven context (11-27) and AGL-SKILL (11-28), the "decide less" pattern now has five members. New implication: harness thickness should be routed by model tier.
+
+## Update 2026-12-04: harness distillation and the case for one context
+- **Meta RAM self-improving memory**: optimize the memory prompts, then fine-tune on recordings with the prompts reverted to defaults so the behaviour moves into weights ([shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)).
+- **Preregistered handoffs** (2612.04274): no orchestration-interface effect replicated across task sets; one agent with the whole request was cheapest for every model and never dominated (under 1/5 the cost with GPT-6.1).
+- Google's five RSI papers (Dream-RSI, RRSI, Harness², Self-Improvement Memory, GUARD) all keep weights fixed and evolve only the harness; RRSI's regularized evolution used 30% fewer tokens. Anthropic's large-codebase guide: no index, lean root CLAUDE.md, path-scoped skills, review config every 3-6 months.
+- **PhysVideo** ([summary](2026-12-04-physvideo-simulate-render-measure.md), 2612.03471, HF + Kurate): measure the delivered artifact, not the plan; 86.3% pass on 300 sealed physics tasks with 1.3-2.7 generator calls vs 1.6% for best-of-8.
