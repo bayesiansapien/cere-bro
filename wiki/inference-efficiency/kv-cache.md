@@ -967,3 +967,7 @@ Four vendors published the same lesson the same day ([summary](2026-11-17-agent-
 - **Cache-safe instruction changes**: the Gemini API's `system_input` step changes system prompt or tools mid-session without invalidating the prompt cache ([agent shorts](../agentic-systems/2026-12-04-agent-shorts-handoffs-green-ci-memory.md)).
 - **KV over the wire, again**: Trn3SR prefill servers shard KV by layer and push it over EFA into a DDR5 staging pool ([hardware](../hardware/2026-12-04-trainium4-trellis-4bit-trn3sr.md)); a from-scratch engine doubled throughput on an RTX 3060 by switching to 16-token paged KV ([serving shorts](2026-12-04-serving-shorts-megakernels-pd-split-xsp.md)).
 - **AutoCache** ([summary](2026-12-04-autocache-agentic-prefix-cache-compression.md), 2612.03651): an agent searches compression/reconstruction programs for stored prefix caches; 291.1x vs 16.0x best baseline on RULER 32K (Qwen3.5-9B), 222.6x total footprint on hybrid models. Open: reconstruction latency vs recompute.
+
+## Update 2026-12-05: KV precision as a shipped serving knob, and drafters that share the cache
+- [NIM agentic tuning](2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md): FP8 and MXFP4 KV are part of shipped profiles (GPT-OSS-120B 1.82x on B200 with MXFP4 KV plus EAGLE3). Accuracy movement not reported.
+- [DStreamer](2026-12-05-dstreamer-spancast-speculative-drafters.md): no separate draft KV cache. Recurloop reports parallel KV caching at 87-93% of single-pass decode speed ([shorts](2026-12-05-efficiency-shorts-recurloop-liteca-opd.md)).

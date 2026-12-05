@@ -1,0 +1,17 @@
+---
+source: farmer/rss
+feed: simon-willison
+farmed: 2026-12-05T06:07:11.024423+00:00
+title: "Talk Python: Hello Python 3.15, now we can use 3.11"
+url: https://simonwillison.net/2026/Dec/4/talk-python/
+published: 2026-12-04
+---
+
+# Talk Python: Hello Python 3.15, now we can use 3.11
+
+<p><strong><a href="https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>
+I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href="https://lite.datasette.io/">Datasette Lite</a> and <a href="https://agent.datasette.io/">Datasette Agent</a>, my <a href="https://simonwillison.net/2026/Oct/12/python-3-15/">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>
+<p>I got a plug in for the <a href="https://donate.python.org/">PSF annual fundraiser</a> and the <a href="https://us.pycon.org/2027/speaking/guidelines/">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/python">python</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/psf">psf</a>, <a href="https://simonwillison.net/tags/podcast-appearances">podcast-appearances</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>

@@ -14984,10 +14984,18 @@
         "arxiv_id": "2609.15695v1",
         "title": "NoteVQA: Benchmarking VLMs on Real-Life Questions from Human Communities",
         "ai_rating": 5.5
+      },
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.03173v1",
+        "title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+        "ai_rating": 5.5
       }
     ],
     "first_seen": "2026-W32",
-    "last_seen": "2026-W38"
+    "last_seen": "2026-W49"
   },
   "Yakun Li": {
     "appearances": [
@@ -31596,10 +31604,18 @@
         "arxiv_id": "2609.19956v1",
         "title": "Graph-Based Stochastic Power-UCT: Monte-Carlo Graph Search with Power Mean Estimation",
         "ai_rating": 4.5
+      },
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 1,
+        "arxiv_id": "2611.38654v1",
+        "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
+        "ai_rating": 6.5
       }
     ],
     "first_seen": "2026-W38",
-    "last_seen": "2026-W39"
+    "last_seen": "2026-W49"
   },
   "Tuan Dam": {
     "appearances": [
@@ -37814,10 +37830,18 @@
         "arxiv_id": "2610.08621v1",
         "title": "Recursive Game Creator: An Agentic Product-Level Experience-Oriented Game Harness",
         "ai_rating": 5.0
+      },
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2611.36517v1",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "ai_rating": 5.5
       }
     ],
     "first_seen": "2026-W41",
-    "last_seen": "2026-W42"
+    "last_seen": "2026-W49"
   },
   "Haoyu Wu": {
     "appearances": [
@@ -44614,10 +44638,18 @@
         "arxiv_id": "2610.27714v1",
         "title": "When Does Experience Memory Help Closed-Loop LLM Driving Agents? A Controlled Evaluation with Resampled Warmup Pools, Token-Matched Fillers, and Audited Baselines",
         "ai_rating": 6.0
+      },
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 2,
+        "arxiv_id": "2612.00693v1",
+        "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+        "ai_rating": 5.0
       }
     ],
     "first_seen": "2026-W44",
-    "last_seen": "2026-W44"
+    "last_seen": "2026-W49"
   },
   "Xuanyi Li": {
     "appearances": [
@@ -51752,10 +51784,18 @@
         "arxiv_id": "2611.16361v1",
         "title": "MutAtlas: A PDB-Wide Energy-Guided Atlas of Protein Mutation Effects",
         "ai_rating": 5.5
+      },
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.38273v1",
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "ai_rating": 5.5
       }
     ],
     "first_seen": "2026-W47",
-    "last_seen": "2026-W47"
+    "last_seen": "2026-W49"
   },
   "Bangji Yang": {
     "appearances": [
@@ -55040,5 +55080,1377 @@
     ],
     "first_seen": "2026-W48",
     "last_seen": "2026-W48"
+  },
+  "Yara Kyrychenko": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 1,
+        "arxiv_id": "2611.39484v1",
+        "title": "ACORN: AI CO-Scientist Reporting Norms",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jon Roozenbeek": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 1,
+        "arxiv_id": "2611.39484v1",
+        "title": "ACORN: AI CO-Scientist Reporting Norms",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yuanyuan Tan": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 2,
+        "arxiv_id": "2612.00693v1",
+        "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Youwen Zhu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 2,
+        "arxiv_id": "2612.00693v1",
+        "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Weijia Han": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 2,
+        "arxiv_id": "2612.00693v1",
+        "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Shijin Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 2,
+        "arxiv_id": "2612.00693v1",
+        "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jinming He": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 2,
+        "arxiv_id": "2612.00693v1",
+        "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Chengzhang Yu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2611.39790v1",
+        "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yiming Zhang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2611.39790v1",
+        "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zhendong Chu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2611.39790v1",
+        "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zhanpeng Jin": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2611.39790v1",
+        "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "He Liang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.00081v1",
+        "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jingbo Wen": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.00081v1",
+        "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yue Yang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.00081v1",
+        "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jiahao Lu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2611.36517v1",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Shicheng Fang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2611.36517v1",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Chuanyuan Tan": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2611.36517v1",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Chunbiao Feng": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2611.36517v1",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "JingJing Gong": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2611.36517v1",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Luxin Xu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2612.02084v1",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zhiqiu Zhang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2612.02084v1",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Song Dai": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2612.02084v1",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Futing Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2612.02084v1",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yingpeng Ma": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2612.02084v1",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yun Luo": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 6,
+        "arxiv_id": "2612.02084v1",
+        "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jiajun Fan": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.38273v1",
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Ziwen Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.38273v1",
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Changyi Yang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.38273v1",
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Qinglong Zheng": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.38273v1",
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Andy Mao": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 7,
+        "arxiv_id": "2611.38273v1",
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zezi Zeng": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "ai_rating": 7.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yuke Zhao": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "ai_rating": 7.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Muzhao Tian": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "ai_rating": 7.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yifan Yang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "ai_rating": 7.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Qi Dai": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "ai_rating": 7.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Bei Liu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 8,
+        "arxiv_id": "2612.02442v1",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "ai_rating": 7.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Stavros Anagnou": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.41836v2",
+        "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Christoph Salge": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 9,
+        "arxiv_id": "2611.41836v2",
+        "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Ke Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.00480v1",
+        "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Xiaoyi Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.00480v1",
+        "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Linwei Hu": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.00480v1",
+        "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Freddy Lecue": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.00480v1",
+        "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Khang Luong": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 1,
+        "arxiv_id": "2611.38654v1",
+        "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Trung Nguyen": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 1,
+        "arxiv_id": "2611.38654v1",
+        "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Tuan Quang Dam": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 1,
+        "arxiv_id": "2611.38654v1",
+        "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Hung The Tran": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 1,
+        "arxiv_id": "2611.38654v1",
+        "title": "Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Mohammadali Banayeeanzade": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 2,
+        "arxiv_id": "2611.36483v1",
+        "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Hosein Hasani": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 2,
+        "arxiv_id": "2611.36483v1",
+        "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Reihaneh Zohrabi": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 2,
+        "arxiv_id": "2611.36483v1",
+        "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Mahdieh Soleymani Baghshah": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 2,
+        "arxiv_id": "2611.36483v1",
+        "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Ellen Ma": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 3,
+        "arxiv_id": "2611.38365v1",
+        "title": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Nikhil Anand": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 3,
+        "arxiv_id": "2611.38365v1",
+        "title": "Irreducible Supervision Enables Compositional Generalization in Post-Training",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Tanay Patel": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 4,
+        "arxiv_id": "2611.40104v1",
+        "title": "Are ECG Foundation Models Always Better? A Study of Heart Failure Risk Prediction and Fairness",
+        "ai_rating": 4.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Xuelong An": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 4,
+        "arxiv_id": "2611.40104v1",
+        "title": "Are ECG Foundation Models Always Better? A Study of Heart Failure Risk Prediction and Fairness",
+        "ai_rating": 4.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Chen Chen": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 4,
+        "arxiv_id": "2611.40104v1",
+        "title": "Are ECG Foundation Models Always Better? A Study of Heart Failure Risk Prediction and Fairness",
+        "ai_rating": 4.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yiming Chen": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 5,
+        "arxiv_id": "2611.37101v2",
+        "title": "FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zheng Jiang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 5,
+        "arxiv_id": "2611.37101v2",
+        "title": "FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Lifeng Sun": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 5,
+        "arxiv_id": "2611.37101v2",
+        "title": "FedRCA: Rank-Conjugate Adaptation for Heterogeneous-Rank Federated LoRA",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Qiyuan Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 6,
+        "arxiv_id": "2611.41249v1",
+        "title": "When Does Freshness Weighting Help Decentralised Language-Model Training?",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Ke Xiao": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 6,
+        "arxiv_id": "2611.41249v1",
+        "title": "When Does Freshness Weighting Help Decentralised Language-Model Training?",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Christos Anagnostopoulos": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 6,
+        "arxiv_id": "2611.41249v1",
+        "title": "When Does Freshness Weighting Help Decentralised Language-Model Training?",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Minseok Shin": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 7,
+        "arxiv_id": "2612.01177v1",
+        "title": "QWER: Quantized Weights and Errors in Reasoning at Three Bits",
+        "ai_rating": 3.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jesper Derehag": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 8,
+        "arxiv_id": "2611.41091v1",
+        "title": "Online Learning for LLMs: A Systems Study",
+        "ai_rating": 3.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Noah Farr": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2611.41000v1",
+        "title": "Abstractions for Scaling Reinforcement Learning in JAX",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Kheer Sagar Patel": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2612.00664v1",
+        "title": "Scaling Laws for Quantized Neural Computation: Geometry, Synthesis, and Execution",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Mojtaba Soltanalian": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2612.00664v1",
+        "title": "Scaling Laws for Quantized Neural Computation: Geometry, Synthesis, and Execution",
+        "ai_rating": 6.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "So Kariyama": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2612.03136v1",
+        "title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Masanori Koyama": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2612.03136v1",
+        "title": "Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Joshua Gibson": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.03173v1",
+        "title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Andrew Couch": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 10,
+        "arxiv_id": "2612.03173v1",
+        "title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Diemid Rybchenko": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 2,
+        "arxiv_id": "2612.04021v1",
+        "title": "When Do Quadratic Last Layers Help?",
+        "ai_rating": 3.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Mateusz Pyla": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 2,
+        "arxiv_id": "2612.04021v1",
+        "title": "When Do Quadratic Last Layers Help?",
+        "ai_rating": 3.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Haonan Tong": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2612.05574v1",
+        "title": "SIREN: Semantic Index for REcognition of aNything",
+        "ai_rating": 3.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zeyu Li": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2612.05574v1",
+        "title": "SIREN: Semantic Index for REcognition of aNything",
+        "ai_rating": 3.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zheng Pan": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2612.05574v1",
+        "title": "SIREN: Semantic Index for REcognition of aNything",
+        "ai_rating": 3.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Huayu Zhang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 3,
+        "arxiv_id": "2612.05574v1",
+        "title": "SIREN: Semantic Index for REcognition of aNything",
+        "ai_rating": 3.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Zifan Wang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.05770v1",
+        "title": "Chance-Constrained Flow Optimization",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Riccardo De Santi": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.05770v1",
+        "title": "Chance-Constrained Flow Optimization",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Michael M. Zavlanos": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.05770v1",
+        "title": "Chance-Constrained Flow Optimization",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Andreas Krause": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.05770v1",
+        "title": "Chance-Constrained Flow Optimization",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Karl H. Johansson": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 4,
+        "arxiv_id": "2612.05770v1",
+        "title": "Chance-Constrained Flow Optimization",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Mohammad H. Abbasi": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2612.06066v1",
+        "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Gustavo Chau Loo Kung": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2612.06066v1",
+        "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Ehsan Adeli": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.AI",
+        "rank": 5,
+        "arxiv_id": "2612.06066v1",
+        "title": "EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Patrick Tirler": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 3,
+        "arxiv_id": "2612.05255v1",
+        "title": "ETHOS-flex: Autoregressive Generation of Irregular, Mixed-Type Clinical Event Sequences",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Paul Elbers": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 3,
+        "arxiv_id": "2612.05255v1",
+        "title": "ETHOS-flex: Autoregressive Generation of Irregular, Mixed-Type Clinical Event Sequences",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Patrick Rockenschaub": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 3,
+        "arxiv_id": "2612.05255v1",
+        "title": "ETHOS-flex: Autoregressive Generation of Irregular, Mixed-Type Clinical Event Sequences",
+        "ai_rating": 6.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Mario Mallea": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 5,
+        "arxiv_id": "2612.05500v1",
+        "title": "Understanding the Role of Dropout in Deep Echo State Networks",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Àngela Nebot": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 5,
+        "arxiv_id": "2612.05500v1",
+        "title": "Understanding the Role of Dropout in Deep Echo State Networks",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Francisco Mugica": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 5,
+        "arxiv_id": "2612.05500v1",
+        "title": "Understanding the Role of Dropout in Deep Echo State Networks",
+        "ai_rating": 4.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Guoming Li": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2612.04890v1",
+        "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jian Yang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2612.04890v1",
+        "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Junwei Pan": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2612.04890v1",
+        "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Shangyu Zhang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2612.04890v1",
+        "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Yi Yang": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2612.04890v1",
+        "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Chao Zhou": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 9,
+        "arxiv_id": "2612.04890v1",
+        "title": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+        "ai_rating": 5.5
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jongha Jeon": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2612.05144v1",
+        "title": "Rank as a memory dial: structure and limits of low-rank echo state networks",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
+  },
+  "Jinhyung Kim": {
+    "appearances": [
+      {
+        "week": "2026-W49",
+        "category": "cs.LG",
+        "rank": 10,
+        "arxiv_id": "2612.05144v1",
+        "title": "Rank as a memory dial: structure and limits of low-rank echo state networks",
+        "ai_rating": 5.0
+      }
+    ],
+    "first_seen": "2026-W49",
+    "last_seen": "2026-W49"
   }
 }

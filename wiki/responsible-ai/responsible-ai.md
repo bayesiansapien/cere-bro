@@ -665,3 +665,7 @@ Microsoft's [Lazarus](2026-11-11-lazarus-dormant-neuron-backdoor.md): editing un
 - OpenAI's "How we measure alignment": static evals, training/deployment monitoring, adversarial auditing agents; eval awareness rises each generation; high-metagaming models respected warnings more in production than in evals. UK AISI: GPT-6 Astra solves hard math with no visible trace; Claude Mythos 5.2 suspects testing 96% of the time. Meta's AEGIS-128L campaign is a template for trustworthy AI science (null control, falsifier model, clean-room rebuilds). [summary](2026-12-04-measuring-alignment-eval-awareness-aegis.md)
 - Arena launched a Safety Leaderboard for open-weight models on real agentic traces; Thinking Machines' Inkling 2 Small leads at 3.6% harmful compliance. ETH Zurich: a $16 agent matches a $284 private investigator at profiling people from public data (2612.02638).
 - **Arena Safety Leaderboard preview** ([summary](2026-12-04-arena-agent-safety-leaderboard.md)): 735 real-session harmful requests, 15 open-weight models, about 15% agent compliance, 3.6% (Inkling 2 Small) to 44.2%; repeats lift it to 28.8%.
+
+## Update 2026-12-05
+- [Anthropic on pacing metrics](2026-12-05-anthropic-pacing-loss-vs-capability.md): pretraining loss misses RL gains and can be gamed.
+- [Safety and reliability shorts](2026-12-05-agent-safety-shorts-prismguard-tmin-reliability.md): PrismGuard one-pass guard, TMin reward hacking, steering externalities, cold-expert payloads, 85.8% reliability floor.

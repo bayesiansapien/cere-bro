@@ -440,3 +440,6 @@ Forgetting, quantified ([summary](2026-11-04-continual-harness-evolution-forgett
 ## Update 2026-12-02: the audits catch up
 - [WSP audits](2026-12-02-maco-rl-wsp-audits-opd-thinking-switches.md): the 11-25 Self-WSP-style headline (0.8B model, +40.2 MATH-500 from editing 0.016% of weights) is mostly release, not addition: disabling thinking recovers 93% of the gain. On a VLM, real edits change how the model writes, not what it reads, and the agent optimizes proxies. A self-rewriting 27B model gains 6.6 points; smaller models fail (unaudited).
 - Memory self-evolution (2611.39847): at least half of accepted gains sit inside evaluation noise; edits break other questions. Scale's RSI Control Arena: covert trait-planting succeeds in 36% of runs. Measure Then Revise ([routing](../ai-routing/2026-12-02-measure-then-revise-compute-routers.md)): loop-found routers overspend until cost is measured. Industry the same week: Anthropic told the SEC its self-improvement threshold is met; OpenAI says GPT-6.2 Astra meets "High."
+
+## Update 2026-12-05: task gains are not improver gains
+- [Waiting for Gödel](2026-12-05-waiting-for-godel.md): self-modified harness agents score higher but do not edit better than their initial versions; they spend fewer tokens per edit. Use the editor-versus-target comparison as the bar for recursive self-improvement claims.

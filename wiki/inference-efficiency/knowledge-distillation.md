@@ -845,3 +845,6 @@ MultiAgent-OPD gives subagents token-level teacher supervision while the leader 
 ## Update 2026-12-02: OPD sets how much the student thinks
 - [Thinking switches and OPD cluster](../agentic-systems/2026-12-02-maco-rl-wsp-audits-opd-thinking-switches.md): the clipped objective in on-policy self-distillation pushes students **away** from privileged teachers, which lengthens reasoning; gains persist with irrelevant privileged solutions. A more informed teacher can hurt (HotpotQA F1 -2.05). Delta-OPD, LookAheadOPD (4B student beats 30B teacher) and FrontierSD all weight supervision by measured progress. Five OPD papers in two weeks now say the signal is *where* and *how much to think*, not knowledge transfer. TRL shipped agent OPD the same week.
 - Ternix-9B ([shorts](2026-12-02-efficiency-shorts-rirope-pocketrl-ternix-soc.md)) learns ternary weights by online distillation from Qwen3.5-9B: 76.9% of teacher score at 2.53 GB.
+
+## Update 2026-12-05
+- KL-free on-policy distillation (2609.33791) resurfaced: +1/-1 teacher-confidence reward is comparable to KL, with under 1.5% of tokens carrying most signal. Google commitment tuning unifies SFT and RLVR on one parameter. See [efficiency shorts](2026-12-05-efficiency-shorts-recurloop-liteca-opd.md).

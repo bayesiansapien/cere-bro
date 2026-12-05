@@ -480,3 +480,7 @@ Helion compile-time heuristics classify kernels (matmul/reduction/pointwise) fro
 
 ## Update 2026-12-04: megakernels and launch overhead
 - Hedra Megakernels run DeepSeek-V4.1-Flash at ~1,250-1,340 tok/s single-request on AMD, about 2x the best of 53 OpenRouter routes (vendor). A from-scratch engine hit 98% of vLLM on an RTX 3060, with CUDA Graphs fixing the point where CPU launch time exceeded GPU compute. CUDA 13.5 previews Tile/SIMT interop, letting tile kernels call cuFFTDx/NVSHMEM/Warp without global-memory round trips. See [serving shorts](../inference-efficiency/2026-12-04-serving-shorts-megakernels-pd-split-xsp.md).
+
+## Update 2026-12-05: verification arrives, and utilization gets a fleet number
+- [TensorLean](../inference-efficiency/2026-12-05-tensorlean-gpu-kernel-verification.md): formal PTX verification of FlashAttention-2/3/4, DeepGEMM and Liger kernels, 1,180 of 2,078 instances proved, 66 unique new bugs. First correctness-proof result on this page; open question is whether it can gate agent-written kernels in CI.
+- [NIM tuning and TFU](../inference-efficiency/2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md): CUDA graph capture size and kernel selection are tuned by an agent; fleet LLM training averages 17.2% Tensor Flop Utilization.

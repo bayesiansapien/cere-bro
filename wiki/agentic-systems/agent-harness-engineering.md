@@ -968,3 +968,6 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 - **Preregistered handoffs** (2612.04274): no orchestration-interface effect replicated across task sets; one agent with the whole request was cheapest for every model and never dominated (under 1/5 the cost with GPT-6.1).
 - Google's five RSI papers (Dream-RSI, RRSI, Harness², Self-Improvement Memory, GUARD) all keep weights fixed and evolve only the harness; RRSI's regularized evolution used 30% fewer tokens. Anthropic's large-codebase guide: no index, lean root CLAUDE.md, path-scoped skills, review config every 3-6 months.
 - **PhysVideo** ([summary](2026-12-04-physvideo-simulate-render-measure.md), 2612.03471, HF + Kurate): measure the delivered artifact, not the plan; 86.3% pass on 300 sealed physics tasks with 1.3-2.7 generator calls vs 1.6% for best-of-8.
+
+## Update 2026-12-05: the harness tax measured
+- [HarnessTax](2026-12-05-harnesstax.md): across Claude Code, Codex and Pi, success rarely differs for a fixed model while cost differs by multiples, mostly from re-sent prompts, tool definitions and context. Partly confirms Freehand (12-03); tension on whether thin harnesses also raise success. Surfaced also via saved-theme-adjacent social reading.

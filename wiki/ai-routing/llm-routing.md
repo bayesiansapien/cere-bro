@@ -1089,3 +1089,6 @@ Routing ships as a product feature: GitHub's Copilot Fusion picks Single, Cascad
 - Kurate cs.AI #3, not on HF: "Specialization Before Routing" (2612.03136) argues router-free competition between experts, before any router is learned, unlocks higher hindsight performance in MoE.
 - LemonDecider-4B-preview (inclusionAI): a one-forward-pass decision head returning calibrated choice probabilities, the shape an agent gate or router wants; its card admits eval-derived training data.
 - Product signal (12-04 feed): ElevenLabs routes simple voice requests to cheap models and cases like refunds to frontier models; the o11 Router launch has agents pay per call and pick a provider. Both single social posts.
+
+## Update 2026-12-05: routing that compounds
+- [Intervention-to-Skill](2026-12-05-intervention-to-skill.md): large-model interventions become reusable skills for the small model; up to +27.1 score points and 63.2% fewer weighted tokens versus SkillGen, with large-model involvement falling over time. Open: skill staleness and library growth outside repetitive environments.

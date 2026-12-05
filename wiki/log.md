@@ -2489,3 +2489,8 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-04] ingest | Research agents, agent shorts, PhysVideo | huggingface+kurate+social+labs
 ## [2026-12-04] ingest | Alignment measurement, Meta cryptanalysis, Arena safety, crypto scare | labs+rss+gmail+social
 ## [2026-12-04] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: Reddit returned nothing, unauthenticated access blocked; LinkedIn had no readable text; no new bookmarks)
+## [2026-12-05] ingest | NIM tuning, TFU, DStreamer, Spancast, TensorLean, efficiency shorts | labs+huggingface+social
+## [2026-12-05] ingest | BIS remote-access rule and GPU smuggling | rss
+## [2026-12-05] ingest | Intervention-to-Skill, HarnessTax, Waiting for Godel | huggingface+social+kurate
+## [2026-12-05] ingest | Anthropic pacing metrics, agent safety shorts | labs+huggingface+rss
+## [2026-12-05] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: Reddit returned nothing, unauthenticated access blocked; LinkedIn feed page failed to load; no new bookmarks or curated reposts; VentureBeat rate-limited; no alphaxiv overviews; no DAIR file in window)

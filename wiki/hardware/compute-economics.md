@@ -641,3 +641,8 @@ Ramp: token prices -21% in six weeks while usage hit a record; Anthropic ~59% of
 - Fungibility premium (X analysis): specialized prefill/decode silicon must beat the value of reallocating general GPUs between training and inference. Trn3SR is the test case.
 - Power-limited buildout: SambaNova argues post-midterm datacenter moratoriums make already-powered sites the scarce asset and tokens per watt the metric; Ed Zitron notes CoreWeave's $4.3B Meta-backed GPU loan sits on Applied Digital sites still needing ~$10B of unraised debt. The Information reports AI startups quietly reselling compute they over-committed to.
 - Tesla Terafab: first test chip from Giga Texas targeted June 2027, volume late 2028, a stated ambition of 1M wafers/month after 2032 (X, single source).
+
+## Update 2026-12-05: remote access controls, debt drought, flat revenue
+- [BIS remote-access rule](2026-12-05-bis-remote-access-rule-gpu-smuggling.md): SemiAnalysis estimates over 1.5GW restricted NVIDIA chips reached China and over $12.58B of AI cloud business delayed or cancelled.
+- The Information: data center project bonds have dried up; Core Scientific took a $1.125B bridge loan; AMD has $13.3B future lease payments and $7.7B of guarantees. OpenAI run rate reportedly flat near $50B; NVIDIA delayed its 10-Q citing material weaknesses. Rapidus 2nm AI volume slips to fiscal 2028.
+- NVIDIA fleet data: 17.2% average Tensor Flop Utilization for LLM training over 54.8M GPU-hours.
