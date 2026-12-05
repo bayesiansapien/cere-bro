@@ -1560,6 +1560,14 @@
 "agent-evals",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-05-harnesstax.md": [
+"agent-cost",
+"harness-engineering"
+],
+"agentic-systems/2026-12-05-waiting-for-godel.md": [
+"self-improving-harness",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2369,6 +2377,11 @@
 "ai-routing/2026-12-03-decision-models-rerankers-shared-offset.md": [
 "llm-routing"
 ],
+"ai-routing/2026-12-05-intervention-to-skill.md": [
+"agent-routing",
+"llm-routing",
+"agent-memory"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -2898,6 +2911,11 @@
 "hardware/2026-12-04-trainium4-trellis-4bit-trn3sr.md": [
 "accelerators",
 "quantization"
+],
+"hardware/2026-12-05-bis-remote-access-rule-gpu-smuggling.md": [
+"governance-policy",
+"fabs-semis",
+"accelerators"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -4841,6 +4859,23 @@
 "gpu-kernels",
 "serving-systems"
 ],
+"inference-efficiency/2026-12-05-dstreamer-spancast-speculative-drafters.md": [
+"speculative-decoding",
+"kv-reuse"
+],
+"inference-efficiency/2026-12-05-efficiency-shorts-recurloop-liteca-opd.md": [
+"architectures",
+"kv-compression",
+"distillation"
+],
+"inference-efficiency/2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md": [
+"serving-systems",
+"kv-compression"
+],
+"inference-efficiency/2026-12-05-tensorlean-gpu-kernel-verification.md": [
+"verified-optimization",
+"gpu-kernels"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6391,6 +6426,14 @@
 "responsible-ai/2026-12-04-measuring-alignment-eval-awareness-aegis.md": [
 "alignment-safety",
 "agent-evals"
+],
+"responsible-ai/2026-12-05-agent-safety-shorts-prismguard-tmin-reliability.md": [
+"alignment-safety",
+"interpretability"
+],
+"responsible-ai/2026-12-05-anthropic-pacing-loss-vs-capability.md": [
+"governance-policy",
+"scaling-laws"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
