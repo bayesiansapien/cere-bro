@@ -970,4 +970,4 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 - **PhysVideo** ([summary](2026-12-04-physvideo-simulate-render-measure.md), 2612.03471, HF + Kurate): measure the delivered artifact, not the plan; 86.3% pass on 300 sealed physics tasks with 1.3-2.7 generator calls vs 1.6% for best-of-8.
 
 ## Update 2026-12-05: the harness tax measured
-- [HarnessTax](2026-12-05-harnesstax.md): across Claude Code, Codex and Pi, success rarely differs for a fixed model while cost differs by multiples, mostly from re-sent prompts, tool definitions and context. Partly confirms Freehand (12-03); tension on whether thin harnesses also raise success. Surfaced also via saved-theme-adjacent social reading.
+- [HarnessTax](2026-12-05-harnesstax.md): across Claude Code, Codex and Pi, success rarely differs for a fixed model while cost differs by multiples, mostly from re-sent prompts, tool definitions and context. Partly confirms Freehand (12-03); tension on whether thin harnesses also raise success.

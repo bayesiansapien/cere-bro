@@ -2506,22 +2506,6 @@ Catalog of all pages. Updated on every ingest.
 | agentic-systems | [2026-12-03 Agent teams](agentic-systems/2026-12-03-agent-teams-under-informing-envopt.md) | frontier models under-inform teammates; Agent Management Science 35%->78%; EnvOpt; endogenous forgetting in RL; MobileLLM-R2 |
 | daily-digest | [2026-12-03 digest](daily-digest/2026-12/2026-12-03.md) | deciding less wins: minimal harness, 4-bit KV on Hopper, flat-priced 4M context, decision-model rerankers; memory starts cancelling chips |
 
-## 2026-12-05
-
-| Page | Summary |
-|---|---|
-| [NIM tuning and TFU](inference-efficiency/2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md) | Agent-tuned serving profiles 1.39x; fleet LLM training 17.2% tensor utilization |
-| [DStreamer and Spancast](inference-efficiency/2026-12-05-dstreamer-spancast-speculative-drafters.md) | Drafters with no draft KV cache, and a non-Transformer code drafter |
-| [TensorLean](inference-efficiency/2026-12-05-tensorlean-gpu-kernel-verification.md) | Formal verification of production GPU kernels finds 66 bugs |
-| [Efficiency shorts](inference-efficiency/2026-12-05-efficiency-shorts-recurloop-liteca-opd.md) | Recurloop, LiteCa, Sol3, FLUNG, KL-free OPD, commitment tuning |
-| [BIS remote-access rule](hardware/2026-12-05-bis-remote-access-rule-gpu-smuggling.md) | GPU smuggling evidence and new export controls |
-| [Intervention-to-Skill](ai-routing/2026-12-05-intervention-to-skill.md) | Small-large routing that compounds into skills |
-| [HarnessTax](agentic-systems/2026-12-05-harnesstax.md) | Harness changes cost far more than success |
-| [Waiting for Gödel](agentic-systems/2026-12-05-waiting-for-godel.md) | Self-improving agents do not become better improvers |
-| [Anthropic pacing metrics](responsible-ai/2026-12-05-anthropic-pacing-loss-vs-capability.md) | Pretraining loss versus capability index |
-| [Agent safety shorts](responsible-ai/2026-12-05-agent-safety-shorts-prismguard-tmin-reliability.md) | PrismGuard, TMin, steering, cold experts, reliability |
-| [Daily digest](daily-digest/2026-12/2026-12-05.md) | Serving waste, kernel proofs, export controls |
-
 ## 2026-12-04
 
 | Page | Summary |
@@ -2539,3 +2523,19 @@ Catalog of all pages. Updated on every ingest.
 | [Measuring alignment](responsible-ai/2026-12-04-measuring-alignment-eval-awareness-aegis.md) | Eval awareness, monitoring, Meta falsifier-first cryptanalysis |
 | [Arena Safety Leaderboard](responsible-ai/2026-12-04-arena-agent-safety-leaderboard.md) | Agent harmful compliance on real sessions, 15 open models |
 | [Daily digest 12-04](daily-digest/2026-12/2026-12-04.md) | Cache optimization day: SealKV, AutoCache, Amazon silicon, Qwen4 |
+
+## 2026-12-05
+
+| Page | Summary |
+|---|---|
+| [NIM tuning and TFU](inference-efficiency/2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md) | Agent-tuned serving profiles 1.39x; fleet LLM training 17.2% tensor utilization |
+| [DStreamer and Spancast](inference-efficiency/2026-12-05-dstreamer-spancast-speculative-drafters.md) | Drafters with no draft KV cache, and a non-Transformer code drafter |
+| [TensorLean](inference-efficiency/2026-12-05-tensorlean-gpu-kernel-verification.md) | Formal verification of production GPU kernels finds 66 bugs |
+| [Efficiency shorts](inference-efficiency/2026-12-05-efficiency-shorts-recurloop-liteca-opd.md) | Recurloop, LiteCa, Sol3, FLUNG, KL-free OPD, commitment tuning |
+| [BIS remote-access rule](hardware/2026-12-05-bis-remote-access-rule-gpu-smuggling.md) | GPU smuggling evidence and new export controls |
+| [Intervention-to-Skill](ai-routing/2026-12-05-intervention-to-skill.md) | Small-large routing that compounds into skills |
+| [HarnessTax](agentic-systems/2026-12-05-harnesstax.md) | Harness changes cost far more than success |
+| [Waiting for Gödel](agentic-systems/2026-12-05-waiting-for-godel.md) | Self-improving agents do not become better improvers |
+| [Anthropic pacing metrics](responsible-ai/2026-12-05-anthropic-pacing-loss-vs-capability.md) | Pretraining loss versus capability index |
+| [Agent safety shorts](responsible-ai/2026-12-05-agent-safety-shorts-prismguard-tmin-reliability.md) | PrismGuard, TMin, steering, cold experts, reliability |
+| [Daily digest 12-05](daily-digest/2026-12/2026-12-05.md) | Serving waste, kernel proofs, export controls |
