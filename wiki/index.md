@@ -2539,3 +2539,14 @@ Catalog of all pages. Updated on every ingest.
 | [Anthropic pacing metrics](responsible-ai/2026-12-05-anthropic-pacing-loss-vs-capability.md) | Pretraining loss versus capability index |
 | [Agent safety shorts](responsible-ai/2026-12-05-agent-safety-shorts-prismguard-tmin-reliability.md) | PrismGuard, TMin, steering, cold experts, reliability |
 | [Daily digest 12-05](daily-digest/2026-12/2026-12-05.md) | Serving waste, kernel proofs, export controls |
+
+## 2026-12-06
+
+| Page | Summary |
+|---|---|
+| [When to Speculate, When to Learn](inference-efficiency/2026-12-06-when-to-speculate-when-to-learn.md) | Payback-based control of online drafter training, up to +87.7% throughput |
+| [SPAR: Specialization Before Routing](ai-routing/2026-12-06-specialization-before-routing-spar.md) | Router-free expert competition for MoE; hindsight performance far higher |
+| [LLM program search economics](agentic-systems/2026-12-06-llm-program-search-economics.md) | Model first, greedy loop second, budget last (Meta) |
+| [OpenAI and Anthropic cryptography statement](responsible-ai/2026-12-06-openai-anthropic-cryptography-joint-statement.md) | Both labs confirm models found weaknesses in internet cryptography |
+| [Daily digest 12-06](daily-digest/2026-12/2026-12-06.md) | Payback-based spending, notes instead of caches, split GPU prices |
+

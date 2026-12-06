@@ -2494,3 +2494,6 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-05] ingest | Intervention-to-Skill, HarnessTax, Waiting for Godel | huggingface+social+kurate
 ## [2026-12-05] ingest | Anthropic pacing metrics, agent safety shorts | labs+huggingface+rss
 ## [2026-12-05] digest | daily digest + media zone (finalized) + social-stream morning | all sources (gaps: Reddit returned nothing, unauthenticated access blocked; LinkedIn feed page failed to load; no new bookmarks or curated reposts; VentureBeat rate-limited; no alphaxiv overviews; no DAIR file in window)
+## [2026-12-06] ingest | When to Speculate, SPAR, program-search economics | kurate+x-feed
+## [2026-12-06] ingest | OpenAI and Anthropic cryptography joint statement | labs+rss+gmail
+## [2026-12-06] digest | daily digest + media zone (finalized) + social-stream morning | gaps: Reddit empty, no new bookmarks, LinkedIn post text empty, no new HuggingFace papers (Saturday), VentureBeat feed empty, lab watcher gaps (Anthropic system cards, xAI, DeepSeek, Thinking Machines), no alphaxiv overviews, no DAIR file in window

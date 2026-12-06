@@ -64,3 +64,5 @@ Routing value can compound. A production router that logs escalations is sitting
 **Links:** [Paper](https://arxiv.org/abs/2612.05100)
 **Concepts:** [llm-routing](llm-routing.md)
 **Raw source:** `raw/huggingface/2026-12-04-from-intervention-to-skill-evolving-small-large-language-mod.md`
+
+*Related 2026-12-06:* [program-search economics](../agentic-systems/2026-12-06-llm-program-search-economics.md) finds the same strong-first, cheap-later shape in search chains, and [SPAR](2026-12-06-specialization-before-routing-spar.md) revisits whether MoE routers recover what experts could do.

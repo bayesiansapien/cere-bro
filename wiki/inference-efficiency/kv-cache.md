@@ -971,3 +971,6 @@ Four vendors published the same lesson the same day ([summary](2026-11-17-agent-
 ## Update 2026-12-05: KV precision as a shipped serving knob, and drafters that share the cache
 - [NIM agentic tuning](2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md): FP8 and MXFP4 KV are part of shipped profiles (GPT-OSS-120B 1.82x on B200 with MXFP4 KV plus EAGLE3). Accuracy movement not reported.
 - [DStreamer](2026-12-05-dstreamer-spancast-speculative-drafters.md): no separate draft KV cache. Recurloop reports parallel KV caching at 87-93% of single-pass decode speed ([shorts](2026-12-05-efficiency-shorts-recurloop-liteca-opd.md)).
+
+## Update 2026-12-06: memory without a growing cache
+NoteBank (KAUST, no training) stores selected passages from a stream and replays them through a linear-attention model: six RULER retrieval tasks at 1M tokens rose from 1.7% to 70.3% on Gated DeltaNet, with at most 0.025% extra compute and about 1/2,600 of a Transformer's full multi-head cache. Sakana's Fast Weights Recurrent Transformer instead lets a learned gate rewrite a fixed key-value memory by content, beating first-in-first-out eviction at memory sizes up to 128 entries. Both address the same limit of fixed-state models; neither is tested on production hybrids such as Qwen4 (30 of 40 layers Gated DeltaNet). Not yet in a dedicated summary page; see the 12-06 digest.

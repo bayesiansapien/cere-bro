@@ -971,3 +971,8 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 
 ## Update 2026-12-05: the harness tax measured
 - [HarnessTax](2026-12-05-harnesstax.md): across Claude Code, Codex and Pi, success rarely differs for a fixed model while cost differs by multiples, mostly from re-sent prompts, tool definitions and context. Partly confirms Freehand (12-03); tension on whether thin harnesses also raise success.
+
+## Update 2026-12-06: model first, simple loop second, budget last
+- [Program-search economics](2026-12-06-llm-program-search-economics.md) (Meta, 9 models, 7 methods, 20 tasks): at equal cost no evolutionary system clearly beats a greedy loop that builds on the best program; a stronger model buys more than a better method; 3x the attempts bought nothing. A strong-then-cheap handoff (SFPG) matches the baselines at 0.16 to 0.70x cost.
+- Freehand (12-03) re-circulated with Kurate and press coverage; its weak-model reversal (vendor harnesses win by 5.1 to 6.7 points) is the same shape as the search result: simplicity pays when the model is strong.
+- A 443-repo LangGraph audit found 67.3% of "multi-agent" systems are fixed workflows or single agents, and real multi-agent ones more often run model-generated code unisolated. Surfaced via saved reading and the X feed.
