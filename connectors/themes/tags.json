@@ -1573,6 +1573,14 @@
 "self-improving-harness",
 "agent-evals"
 ],
+"agentic-systems/2026-12-07-agents-trust-instructions-over-code.md": [
+"harness-engineering",
+"alignment-safety"
+],
+"agentic-systems/2026-12-07-pretrainbench-agents-pretrain-llms.md": [
+"agent-evals",
+"scaling-laws"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2391,6 +2399,11 @@
 "moe-routing",
 "architectures"
 ],
+"ai-routing/2026-12-07-inference-routing-systems-survey.md": [
+"kv-reuse",
+"serving-systems",
+"compute-economics"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -2923,6 +2936,11 @@
 ],
 "hardware/2026-12-05-bis-remote-access-rule-gpu-smuggling.md": [
 "governance-policy",
+"fabs-semis",
+"accelerators"
+],
+"hardware/2026-12-07-semiconductor-week-49-memory-plans.md": [
+"memory-supply",
 "fabs-semis",
 "accelerators"
 ],
@@ -4888,6 +4906,15 @@
 "inference-efficiency/2026-12-06-when-to-speculate-when-to-learn.md": [
 "speculative-decoding",
 "serving-systems"
+],
+"inference-efficiency/2026-12-07-local-engines-openset-decodrs.md": [
+"quantization",
+"gpu-kernels",
+"serving-systems"
+],
+"inference-efficiency/2026-12-07-qwer-three-bit-reasoning.md": [
+"quantization",
+"test-time-compute"
 ],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
