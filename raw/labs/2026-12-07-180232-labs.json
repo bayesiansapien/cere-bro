@@ -1,0 +1,29 @@
+{
+ "captured": "2026-12-07T18:02:32.222522",
+ "errors": [
+  "NVIDIA Blog: ConnectionError",
+  "Thinking Machines: feed returned no entries (HTTP 404)",
+  "Anthropic System Cards: no post links matched (layout change?)",
+  "Claude Blog: no post links matched (layout change?)",
+  "xAI News: no post links matched (layout change?)",
+  "DeepSeek News: HTTP 404"
+ ],
+ "items": [
+  {
+   "lab": "HF facebook",
+   "source": "hf",
+   "title": "facebook/memor",
+   "url": "https://huggingface.co/facebook/memor",
+   "published": "2026-12-07T11:06:13+00:00",
+   "uid": "hf:facebook/memor",
+   "card_url": "https://huggingface.co/facebook/memor/raw/main/README.md",
+   "tags": [
+    "3d-reconstruction",
+    "computer-vision",
+    "en"
+   ],
+   "content": "",
+   "kind": "model_release"
+  }
+ ]
+}
