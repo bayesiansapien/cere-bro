@@ -976,3 +976,6 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 - [Program-search economics](2026-12-06-llm-program-search-economics.md) (Meta, 9 models, 7 methods, 20 tasks): at equal cost no evolutionary system clearly beats a greedy loop that builds on the best program; a stronger model buys more than a better method; 3x the attempts bought nothing. A strong-then-cheap handoff (SFPG) matches the baselines at 0.16 to 0.70x cost.
 - Freehand (12-03) re-circulated with Kurate and press coverage; its weak-model reversal (vendor harnesses win by 5.1 to 6.7 points) is the same shape as the search result: simplicity pays when the model is strong.
 - A 443-repo LangGraph audit found 67.3% of "multi-agent" systems are fixed workflows or single agents, and real multi-agent ones more often run model-generated code unisolated. Surfaced via saved reading and the X feed.
+
+## Update 2026-12-07: instruction text outranks evidence
+- [Stale files and false claims](2026-12-07-agents-trust-instructions-over-code.md): agents follow outdated instructions and false user reasons after seeing contrary code. An explicit precedence or check rule fixes most cases, with a small cost on true claims. New surveyed practice: review instruction files like code.

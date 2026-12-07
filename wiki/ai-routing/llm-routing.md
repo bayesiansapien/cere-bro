@@ -1092,3 +1092,6 @@ Routing ships as a product feature: GitHub's Copilot Fusion picks Single, Cascad
 
 ## Update 2026-12-05: routing that compounds
 - [Intervention-to-Skill](2026-12-05-intervention-to-skill.md): large-model interventions become reusable skills for the small model; up to +27.1 score points and 63.2% fewer weighted tokens versus SkillGen, with large-model involvement falling over time. Open: skill staleness and library growth outside repetitive environments.
+
+## Update 2026-12-07: serving-fleet routing
+- [Inference Routing (Zhang)](2026-12-07-inference-routing-systems-survey.md): placement routing is distinct from model routing. With 95-99% cached input on agent traffic, route by load plus cache match and stay sticky until saturated. Open: no neutral benchmark of cache-aware policies on real agent traces.

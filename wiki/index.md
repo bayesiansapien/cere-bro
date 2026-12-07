@@ -2550,3 +2550,20 @@ Catalog of all pages. Updated on every ingest.
 | [OpenAI and Anthropic cryptography statement](responsible-ai/2026-12-06-openai-anthropic-cryptography-joint-statement.md) | Both labs confirm models found weaknesses in internet cryptography |
 | [Daily digest 12-06](daily-digest/2026-12/2026-12-06.md) | Payback-based spending, notes instead of caches, split GPU prices |
 
+
+## ai-routing (new 2026-12-07)
+- [Inference Routing survey](ai-routing/2026-12-07-inference-routing-systems-survey.md): cache-aware placement, prefill/decode split, quantized serving
+
+## inference-efficiency (new 2026-12-07)
+- [QWER](inference-efficiency/2026-12-07-qwer-three-bit-reasoning.md): 3-bit reasoning loses accuracy, not brevity
+- [Local engines](inference-efficiency/2026-12-07-local-engines-openset-decodrs.md): openset-llm and decodrs, with like-for-like numbers
+
+## agentic-systems (new 2026-12-07)
+- [Agents trust instructions over code](agentic-systems/2026-12-07-agents-trust-instructions-over-code.md): stale files and false claims
+- [PreTrainBench](agentic-systems/2026-12-07-pretrainbench-agents-pretrain-llms.md): agents pretrain LLMs on 16 H100s
+
+## hardware (new 2026-12-07)
+- [Semiconductor week 49](hardware/2026-12-07-semiconductor-week-49-memory-plans.md): record billings, dropped NAND fab, 3D DRAM
+
+## daily-digest (new 2026-12-07)
+- [2026-12-07](daily-digest/2026-12/2026-12-07.md): routing, 3-bit reasoning, local engines, agent trust, memory plans

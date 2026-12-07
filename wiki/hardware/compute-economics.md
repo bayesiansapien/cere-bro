@@ -649,3 +649,6 @@ Ramp: token prices -21% in six weeks while usage hit a record; Anthropic ~59% of
 
 ## Update 2026-12-06: rental prices point two ways
 SemiAnalysis: B300 and GB300 contract prices eased 10% month on month in November, a first for many contracts (opening post of a three-part thread only). SpaceX (Musk): large well-networked blocks are rising, blocks under about 5,000 GPUs with weak networking are falling. One account reports five-year deals at IREN, Nebius and CoreWeave at $22M to $25M per megawatt a year versus about $10M a year earlier (single source). Reconciliation hypothesis: interconnect-rich clusters tighten while commodity capacity loosens, and serving-efficiency gains (NIM tuning, suffix decoding) reduce GPUs per token. Unresolved. Also: Micron is "pretty much out of mobile NAND" for data center SSDs; TSMC Arizona total reported as $365B by CNBC but $265B by a spokesperson per another post.
+
+## Update 2026-12-07
+- Rental split continues: Musk reports very high offers for large, well-networked clusters ([post](https://x.com/elonmusk/status/2129718744012218491)). No second price index yet to set against SemiAnalysis's November easing (12-06).

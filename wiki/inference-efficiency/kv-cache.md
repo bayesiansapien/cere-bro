@@ -974,3 +974,7 @@ Four vendors published the same lesson the same day ([summary](2026-11-17-agent-
 
 ## Update 2026-12-06: memory without a growing cache
 NoteBank (KAUST, no training) stores selected passages from a stream and replays them through a linear-attention model: six RULER retrieval tasks at 1M tokens rose from 1.7% to 70.3% on Gated DeltaNet, with at most 0.025% extra compute and about 1/2,600 of a Transformer's full multi-head cache. Sakana's Fast Weights Recurrent Transformer instead lets a learned gate rewrite a fixed key-value memory by content, beating first-in-first-out eviction at memory sizes up to 128 entries. Both address the same limit of fixed-state models; neither is tested on production hybrids such as Qwen4 (30 of 40 layers Gated DeltaNet). Not yet in a dedicated summary page; see the 12-06 digest.
+
+## Update 2026-12-07: reuse is a routing and sharing problem
+- [Routing survey](../ai-routing/2026-12-07-inference-routing-systems-survey.md): hit rate 95% to 90% doubles uncached tokens. NVMe-backed KV cited at 93% to 96%.
+- [decodrs](2026-12-07-local-engines-openset-decodrs.md): single-card prefix sharing across seven agents, author-measured 52.8 s versus 130.0 s.

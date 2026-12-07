@@ -307,3 +307,6 @@ Tesla scrapped its AI4.5 self-driving chip after memory bandwidth problems, ten 
 - **Trainium3SR** ([summary](2026-12-04-trainium4-trellis-4bit-trn3sr.md)): 4 GB SRAM per package (vs 500 MB on Groq LP30), about 400 TB/s, no HBM; KV staged in a CXL DDR5 pool fed over EFA. 128-chip rack = 512 GB SRAM, just under a 1T model at FP4, so 1T models need two racks. UltraEfficient mode sends only global-attention layers back to HBM.
 - **Millie 2** ([summary](../inference-efficiency/2026-12-04-millie-2-177b-on-phones.md)): phone RAM (12 GB) as the cache for 69.5 GB of weights and KV on flash; models made residency-aware.
 - Counter-argument (X, @not_ellington): NVIDIA's shelved Rubin CPX (GDDR7, ~2 TB/s vs ~20 TB/s HBM) suggests specialized memory tiers lose to fungible GPUs when demand shifts.
+
+## Update 2026-12-07
+- [Week 49](2026-12-07-semiconductor-week-49-memory-plans.md): Solidigm drops a $45B NAND project. d-Matrix claims 10x HBM4 bandwidth per stack via 3D DRAM (unverified).

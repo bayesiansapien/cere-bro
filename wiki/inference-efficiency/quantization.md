@@ -386,3 +386,7 @@ The OPD mismatch paper ([summary](2026-11-11-opd-mismatch-budget.md)) is the fir
 - **SealKV** ([summary](2026-12-04-sealkv-sealed-block-kv-quantization.md)): offset subtraction plus trellis-coded quantization for the KV cache, decoded in registers.
 - Shift: vector/joint codes (trellis, lattice-style) are moving from weight-only research (QTIP-style) into KV and into fixed-function hardware. Open question: does a hardware weight code also cover KV and activations?
 - **Unsloth Dynamic GGUFs for Qwen4-35B-A3B**: UD-IQ4_XS at 20.5 GB fits a 24 GB GPU with the 20B n-gram table parked on SSD.
+
+## Update 2026-12-07
+- [QWER](2026-12-07-qwer-three-bit-reasoning.md): 3-bit reasoning costs accuracy (-22.5 points AIME), not length (+3.1%, n.s.). Cost per correct answer +45%. A ~7% KL gain has not been shown to recover accuracy.
+- [Local engines](2026-12-07-local-engines-openset-decodrs.md): ternary 27B on CPU, about 2x like-for-like plain decode, author-measured.
