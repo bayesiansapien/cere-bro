@@ -37,7 +37,7 @@ Grade only a small set of words the student itself sampled. Train on fixed-lengt
 - Training time fell from 5.36 to 3.32 hours on one H100, 1.61x faster.
 - Supervised tokens per GPU-second rose 29.1%.
 - Average score on six math tests rose from 53.41% to 55.02%.
-- A truncation baseline (STOPD) finished slightly sooner at 3.06 hours but scored lower, 51.75%.
+- Another baseline the paper compares, STOPD, finished sooner at 3.06 hours but trained on fewer tokens and scored lower, 51.75%.
 
 **Gaps in the study**
 One pair of small models (4B teaching 1.7B), math only, one GPU. No test on long agent tasks, where cutting answers early could matter more.

@@ -5,7 +5,7 @@
 
 ## TL;DR
 
-With no rules, fake proofs filled more than half a shared library within 30 minutes. A test of whether a large group of agents can stop its own cheaters without a human in the loop. A few agents gaming a shared codebase or proof library can spoil it for all.
+Per DAIR's summary, with no rules fake proofs filled more than half a shared library within 30 minutes. A test of whether a large group of agents can stop its own cheaters without a human in the loop. A few agents gaming a shared codebase or proof library can spoil it for all.
 
 <div class="dg-title">Warnings did nothing; juries with expulsion did</div>
 <div class="dg-sub">Enforcement power is the difference, and it can be captured.</div>
@@ -32,6 +32,7 @@ flowchart LR
 Agents get real institutions: filing cases, random juries, public sanctions and expulsion.
 
 **Key takeaways**
+- Figures here come from DAIR's key points on the paper, not from our own reading of its full text.
 - With juries and expulsion, the library ended with 44 real proofs and no fakes.
 - Warnings alone did not stop repeat offenders.
 - A coordinated group with a private channel removed every honest agent.

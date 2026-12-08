@@ -5,7 +5,7 @@
 
 ## TL;DR
 
-Skipping unimportant tokens throws away their share of attention. Keeping a summary of them does not. A way to make attention cheaper on a model you already have, with no retraining. Similar past entries are grouped. Important groups are read token by token. The rest contribute one average each. Sparse attention attends to a few tokens and ignores the others. A wrong guess loses information completely, and the remaining weights get distorted.
+Instead of skipping less important tokens, the method keeps a summary of each group of them in the attention calculation. A way to make attention cheaper on a model you already have, with no retraining. Similar past entries are grouped. Important groups are read token by token. The rest contribute one average each. Sparse attention attends to a few tokens and ignores the others. A wrong guess loses information completely, and the remaining weights get distorted.
 
 <div class="dg-title">Every old token still counts, some only as a summary</div>
 <div class="dg-sub">Only the regions that matter for this query are opened in full.</div>
@@ -40,7 +40,7 @@ Resolution replaces the keep-or-drop choice. The same grouping also lets the cac
 - Text perplexity stays within 0.26% of full attention. On RULER, a long-context recall test, Qwen drops from 96.17 to 94.39.
 
 **Gaps in the study**
-Losses concentrate in multi-needle retrieval and question answering. Continuous batching and other hardware are untested. The smaller second model, K2 Horizon, gains less and uses more cache at 8K.
+Losses concentrate in multi-needle retrieval and question answering. Continuous batching and other hardware are untested. The second model tested, K2-Horizon-32B, gains less and uses more cache at 8K.
 
 **Industrial implication**
 This is a candidate option for long-context serving of open models today. MiniMax's approach above needs a new model. This one needs new kernels.

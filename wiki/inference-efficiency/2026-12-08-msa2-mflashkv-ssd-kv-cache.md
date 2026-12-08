@@ -36,7 +36,7 @@ The model is trained so each layer chooses its context blocks using the hidden s
 
 **Key takeaways**
 - The new attention design (MSA2) stores 4x less cache per token per layer than M3, MiniMax's previous model.
-- Its GPU kernels run 4.48x faster on prompt reading and 8x faster on generation than the previous design, in FP8 (8-bit numbers).
+- In FP8 (8-bit numbers), its kernels reach 4.48x the attention throughput (useful TFLOP/s) of the previous design on prompt reading and 8x on generation, each design measured with its own head layout.
 - At a 25 ms per-token latency target, SSD serving delivered 53.8K tokens per second against 38.8K for keeping everything in HBM, which is the 39% figure.
 - At equal batch size it reaches 95.1% to 97.5% of all-HBM throughput. The win is capacity, not faster steps.
 
