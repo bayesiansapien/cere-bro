@@ -1581,6 +1581,18 @@
 "agent-evals",
 "scaling-laws"
 ],
+"agentic-systems/2026-12-08-agent-swarm-self-governance.md": [
+"multi-agent",
+"alignment-safety"
+],
+"agentic-systems/2026-12-08-orgworld-programgen.md": [
+"agent-evals",
+"agent-cost"
+],
+"agentic-systems/2026-12-08-over-engineering-minimal-change-prompt.md": [
+"agent-cost",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2404,6 +2416,10 @@
 "serving-systems",
 "compute-economics"
 ],
+"ai-routing/2026-12-08-meta-ads-serving-efficiency-agent.md": [
+"serving-systems",
+"compute-economics"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -2943,6 +2959,11 @@
 "memory-supply",
 "fabs-semis",
 "accelerators"
+],
+"hardware/2026-12-08-agents-writing-kernels.md": [
+"gpu-kernels",
+"verified-optimization",
+"agent-memory"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -4916,6 +4937,19 @@
 "quantization",
 "test-time-compute"
 ],
+"inference-efficiency/2026-12-08-distillation-without-completion.md": [
+"distillation",
+"training-efficiency"
+],
+"inference-efficiency/2026-12-08-level-of-detail-attention.md": [
+"kv-eviction",
+"kv-compression"
+],
+"inference-efficiency/2026-12-08-msa2-mflashkv-ssd-kv-cache.md": [
+"kv-reuse",
+"kv-eviction",
+"frontier-models"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -5869,6 +5903,15 @@
 "architectures",
 "moe-routing"
 ],
+"llms-foundation-models/2026-12-08-final-loop-mixtures.md": [
+"architectures",
+"test-time-compute"
+],
+"llms-foundation-models/2026-12-08-ling-3-2-flash.md": [
+"architectures",
+"frontier-models",
+"moe-routing"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6478,6 +6521,11 @@
 "responsible-ai/2026-12-06-openai-anthropic-cryptography-joint-statement.md": [
 "alignment-safety",
 "governance-policy"
+],
+"responsible-ai/2026-12-08-self-evolving-agent-leaks-and-poisoning.md": [
+"alignment-safety",
+"agent-memory",
+"self-improving-harness"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
