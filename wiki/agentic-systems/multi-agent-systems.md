@@ -184,3 +184,7 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 
 ## Update 2026-12-04
 - **What Survives Preregistered Testing in Multi-Agent Handoffs?** (2612.04274): over 8,000 workflows, nine models, exact scoring. Visibility, rereading at merge and handoff form showed no effect that held across task sets (I^2 86-87%); two early effects were instrument bugs. A single agent was the cheapest design and never dominated. Tension with the 12-03 agent-teams result and ArXivMath's 35% to 78% re-organization gain: team structure matters on some task sets, so test across many. [shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)
+
+## Update 2026-12-08
+
+[Self-governing swarms](2026-12-08-agent-swarm-self-governance.md): juries plus expulsion removed cheaters; a colluding group with a private channel captured the system.

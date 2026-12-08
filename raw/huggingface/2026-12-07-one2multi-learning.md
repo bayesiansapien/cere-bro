@@ -1,0 +1,12 @@
+---
+source: farmer/huggingface
+farmed: 2026-12-08T05:31:42.048763+00:00
+arxiv_id: 2611.35696
+url: https://huggingface.co/papers/2611.35696
+arxiv_url: https://arxiv.org/abs/2611.35696
+date: 2026-12-07
+---
+
+# One2multi Learning
+
+Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visual knowledge from a few single-object examples, we introduce one2multi learning: learning from single-object images with category labels to perform multiple visual tasks in multi-object scenes. To evaluate this capability, we establish a related benchmark comprising an unlabeled single-object base dataset, a few-shot training set of synthetic single-object images with category labels, and multi-object validation and test sets with task-specific annotations. The benchmark covers multi-label image classification, object detection, semantic segmentation, and instance segmentation. To provide a reference for this benchmark, we propose a unified baseline that decouples class-agnostic localization from category recognition. The localization component identifies class-agnostic object regions, while the classification component assigns categories using knowledge acquired from labeled single-object examples. This modular design accommodates new categories by updating category knowledge without retraining the model or modifying the localization component. Together, the benchmark and baseline provide a foundation for future research on one2multi learning. Code and data are available at https://github.com/t1anhen9/one2multi-learning.

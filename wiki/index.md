@@ -2567,3 +2567,18 @@ Catalog of all pages. Updated on every ingest.
 
 ## daily-digest (new 2026-12-07)
 - [2026-12-07](daily-digest/2026-12/2026-12-07.md): routing, 3-bit reasoning, local engines, agent trust, memory plans
+
+## Added 2026-12-08
+
+- [MSA2 + MFlashKV: serving live KV cache from SSD with a lookahead-trained model](inference-efficiency/2026-12-08-msa2-mflashkv-ssd-kv-cache.md)
+- [Level of Detail attention: training-free KV compression by summarising minor regions](inference-efficiency/2026-12-08-level-of-detail-attention.md)
+- [Distillation Without Completion: cheaper on-policy distillation, 1.61x faster](inference-efficiency/2026-12-08-distillation-without-completion.md)
+- [Meta's agent for ads inference fleet efficiency; validation is the bottleneck](ai-routing/2026-12-08-meta-ads-serving-efficiency-agent.md)
+- [KACoBench and a Trainium memory scaling law for agent-written kernels](hardware/2026-12-08-agents-writing-kernels.md)
+- [Ling-3.2-flash: 560B/25B hybrid-linear MoE with 1M context](llms-foundation-models/2026-12-08-ling-3-2-flash.md)
+- [Branch the last loop of a looped model instead of looping deeper](llms-foundation-models/2026-12-08-final-loop-mixtures.md)
+- [DeepMind: agent swarms can expel cheaters unless they collude](agentic-systems/2026-12-08-agent-swarm-self-governance.md)
+- [Self-evolving agents leak more data and can carry delayed backdoors](responsible-ai/2026-12-08-self-evolving-agent-leaks-and-poisoning.md)
+- [ORGWorld workday benchmark and ProgramGen training environments (HF + DAIR)](agentic-systems/2026-12-08-orgworld-programgen.md)
+- [A short prompt cuts coding agents over-engineering by 40%](agentic-systems/2026-12-08-over-engineering-minimal-change-prompt.md)
+- [Daily digest 2026-12-08](daily-digest/2026-12/2026-12-08.md): KV cache on SSD, level-of-detail attention, cheaper distillation, validation as the bottleneck

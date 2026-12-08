@@ -86,3 +86,7 @@ Two HuggingFace arrivals on the same day take opposite positions on how real the
 ## 2026-10-19: specify the world before the files
 
 [Data World](2026-10-19-agent-shorts-memory-audit-data-world.md) (arXiv 2610.21656) synthesizes data-analysis environments from explicit generating mechanisms, audits answer recoverability, and uses rubrics as RL rewards. RL-zero on 2,135 tasks lifts Qwen3.6-35B-A3B by 20.90 on DABstep-Hard. Frontier models show a consistent computation-insight gap.
+
+## Update 2026-12-08
+
+[ProgramGen](2026-12-08-orgworld-programgen.md): repository-derived long-horizon environments lift Qwen3.8-27B on DeepSWE from 41.6% to 60.2%.

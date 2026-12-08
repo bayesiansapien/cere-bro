@@ -271,3 +271,7 @@ SubQ Savant ([summary](2026-12-03-subq-savant-4m-sparse-attention.md)): first st
 - **Qwen4-35B-A3B** ([summary](2026-12-04-qwen4-35b-a3b-and-linear-attention-shorts.md)): 10 x (3 Gated DeltaNet + 1 Qwen Sparse Attention), sparse budget 512 blocks / 2,048 tokens, 1M native context, n-gram embeddings, MTP. Fourth open hybrid in two weeks after ERNIE 5.5 Flash, Olmicro, LingSante-3.1-flash.
 - **Born Attention** (2612.02459): |<q,k>|^2 over complex vectors is an exact finite kernel, so attention becomes a constant-state recurrence (6.4 MB/layer at any length on A100); trails softmax unless given decay; gated linear attention still competitive and faster.
 - **SWGDN** (2611.33257): sliding-window attention replaces short convolution inside Delta-rule layers; drop-in for GDN2/KDA, wins at 340M.
+
+## Update 2026-12-08
+
+[MSA2](../inference-efficiency/2026-12-08-msa2-mflashkv-ssd-kv-cache.md) (shared key-value vector, lookahead indexer), [Level of Detail](../inference-efficiency/2026-12-08-level-of-detail-attention.md) (resolution instead of sparsity) and [Ling-3.2-flash](2026-12-08-ling-3-2-flash.md) (63 linear + 9 MLA layers) all attack long-context cost in attention itself.

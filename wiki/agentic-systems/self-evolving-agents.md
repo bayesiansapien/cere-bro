@@ -443,3 +443,7 @@ Forgetting, quantified ([summary](2026-11-04-continual-harness-evolution-forgett
 
 ## Update 2026-12-05: task gains are not improver gains
 - [Waiting for Gödel](2026-12-05-waiting-for-godel.md): self-modified harness agents score higher but do not edit better than their initial versions; they spend fewer tokens per edit. Use the editor-versus-target comparison as the bar for recursive self-improvement claims.
+
+## Update 2026-12-08
+
+Safety cost measured: [leaks and delayed poisoning](../responsible-ai/2026-12-08-self-evolving-agent-leaks-and-poisoning.md). Memory evolution raised denied-data releases 1.7-3.2x without any attacker; enforced scope labels removed it.

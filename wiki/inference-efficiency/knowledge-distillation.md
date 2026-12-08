@@ -848,3 +848,7 @@ MultiAgent-OPD gives subagents token-level teacher supervision while the leader 
 
 ## Update 2026-12-05
 - KL-free on-policy distillation (2609.33791) resurfaced: +1/-1 teacher-confidence reward is comparable to KL, with under 1.5% of tokens carrying most signal. Google commitment tuning unifies SFT and RLVR on one parameter. See [efficiency shorts](2026-12-05-efficiency-shorts-recurloop-liteca-opd.md).
+
+## Update 2026-12-08
+
+[Distillation Without Completion](2026-12-08-distillation-without-completion.md): on-policy distillation with 16 student-sampled candidates and windowed rollouts, 1.61x faster and slightly better on math (4B to 1.7B, one H100). Open: scale, long agent tasks.

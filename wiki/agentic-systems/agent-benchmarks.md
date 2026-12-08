@@ -354,3 +354,7 @@ FrontierPhysics (2611.06910, 56 tasks, none passes over 46 of 168 rollouts), Sci
 ## Update 2026-12-04: agents vs paper authors, three readings in one week
 - **FantasticML** (2612.03329, HF + X): 48 expert-verified frontier ML tasks; some agent beats the best human method on 45, Claude Fable 5.2 on 34; mostly recombination, few new mechanisms. **Scientist World**: 1,000 paper-derived environments; agents beat the paper 84% (improve) / 74% (from scratch). **CMU**: 0 of 135 submissions met the owning scientist's bar on unpublished follow-ups; 58 of 64 audited runs accepted weak self-checks. FrontierCS 2 (Berkeley): Opus 5.5 beat 28 of 48 papers. See [summary](2026-12-04-research-agents-fantasticml-scientist-world.md).
 - **Green CI** (2612.02421): agents clear the linter warning and keep the bug in 22.5-75% of traps; a contract witness in CI fixes most of it ([shorts](2026-12-04-agent-shorts-handoffs-green-ci-memory.md)).
+
+## Update 2026-12-08
+
+[ORGWorld](2026-12-08-orgworld-programgen.md): full nine-hour simulated workdays; best model 69.6%, 13 of 18 under 20%.

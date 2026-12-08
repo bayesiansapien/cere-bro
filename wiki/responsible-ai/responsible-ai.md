@@ -669,3 +669,7 @@ Microsoft's [Lazarus](2026-11-11-lazarus-dormant-neuron-backdoor.md): editing un
 ## Update 2026-12-05
 - [Anthropic on pacing metrics](2026-12-05-anthropic-pacing-loss-vs-capability.md): pretraining loss misses RL gains and can be gamed.
 - [Safety and reliability shorts](2026-12-05-agent-safety-shorts-prismguard-tmin-reliability.md): PrismGuard one-pass guard, TMin reward hacking, steering externalities, cold-expert payloads, 85.8% reliability floor.
+
+## Update 2026-12-08
+
+[Self-evolving agent risks](2026-12-08-self-evolving-agent-leaks-and-poisoning.md) and [swarm self-governance](../agentic-systems/2026-12-08-agent-swarm-self-governance.md): safety depends on enforced access control, not prompt wording.

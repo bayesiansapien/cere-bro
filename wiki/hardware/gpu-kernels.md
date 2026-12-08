@@ -484,3 +484,7 @@ Helion compile-time heuristics classify kernels (matmul/reduction/pointwise) fro
 ## Update 2026-12-05: verification arrives, and utilization gets a fleet number
 - [TensorLean](../inference-efficiency/2026-12-05-tensorlean-gpu-kernel-verification.md): formal PTX verification of FlashAttention-2/3/4, DeepGEMM and Liger kernels, 1,180 of 2,078 instances proved, 66 unique new bugs. First correctness-proof result on this page; open question is whether it can gate agent-written kernels in CI.
 - [NIM tuning and TFU](../inference-efficiency/2026-12-05-nim-agentic-tuning-and-tensor-flop-utilization.md): CUDA graph capture size and kernel selection are tuned by an agent; fleet LLM training averages 17.2% Tensor Flop Utilization.
+
+## Update 2026-12-08
+
+[Agents writing kernels](2026-12-08-agents-writing-kernels.md): KACoBench (203 cases, algorithm plus kernel co-optimization) and a Trainium study where curated verified examples cut output tokens about 2.9x.

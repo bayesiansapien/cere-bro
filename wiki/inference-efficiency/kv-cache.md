@@ -978,3 +978,7 @@ NoteBank (KAUST, no training) stores selected passages from a stream and replays
 ## Update 2026-12-07: reuse is a routing and sharing problem
 - [Routing survey](../ai-routing/2026-12-07-inference-routing-systems-survey.md): hit rate 95% to 90% doubles uncached tokens. NVMe-backed KV cited at 93% to 96%.
 - [decodrs](2026-12-07-local-engines-openset-decodrs.md): single-card prefix sharing across seven agents, author-measured 52.8 s versus 130.0 s.
+
+## Update 2026-12-08
+
+**Placement and resolution (two routes).** [MSA2 + MFlashKV](2026-12-08-msa2-mflashkv-ssd-kv-cache.md): a model trained to pick blocks two layers early serves its KV cache from SSD, 53.8K vs 38.8K tokens/s against all-HBM at a 25 ms latency target (capacity gain; 95.1-97.5% of HBM speed at equal batch; vendor-measured). [Level of Detail attention](2026-12-08-level-of-detail-attention.md): training-free, summarises minor regions, 57% less cache at 128K, small recall losses. Shift from prior state: offload no longer needs speculative prefetch if the model itself commits early. Open: portability to models not trained for lookahead.

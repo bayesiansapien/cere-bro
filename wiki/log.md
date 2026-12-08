@@ -2501,3 +2501,15 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-07] ingest | Agents trust instructions over code, PreTrainBench | x-feed
 ## [2026-12-07] ingest | Semiconductor week 49 and 3D DRAM | gmail+x-feed
 ## [2026-12-07] digest | daily digest + media zone (finalized) + social-stream morning | gaps: no new HuggingFace papers (weekend re-serve), no new lab releases or DAIR file, Reddit empty, no new bookmarks, LinkedIn page failed, VentureBeat rate-limited, no alphaxiv overviews, Kurate scores unpopulated
+
+## [2026-12-08] ingest | MSA2 + MFlashKV: serving live KV cache from SSD with a lookahead-trained model | paper
+## [2026-12-08] ingest | Level of Detail attention: training-free KV compression by summarising minor regions | paper
+## [2026-12-08] ingest | Distillation Without Completion: cheaper on-policy distillation, 1.61x faster | paper
+## [2026-12-08] ingest | Meta's agent for ads inference fleet efficiency; validation is the bottleneck | lab-post
+## [2026-12-08] ingest | KACoBench and a Trainium memory scaling law for agent-written kernels | paper
+## [2026-12-08] ingest | Ling-3.2-flash: 560B/25B hybrid-linear MoE with 1M context | lab-post
+## [2026-12-08] ingest | Branch the last loop of a looped model instead of looping deeper | paper
+## [2026-12-08] ingest | DeepMind: agent swarms can expel cheaters unless they collude | paper
+## [2026-12-08] ingest | Self-evolving agents leak more data and can carry delayed backdoors | paper
+## [2026-12-08] ingest | ORGWorld workday benchmark and ProgramGen training environments (HF + DAIR) | paper
+## [2026-12-08] ingest | A short prompt cuts coding agents over-engineering by 40% | paper

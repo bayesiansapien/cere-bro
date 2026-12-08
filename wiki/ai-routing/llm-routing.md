@@ -1095,3 +1095,7 @@ Routing ships as a product feature: GitHub's Copilot Fusion picks Single, Cascad
 
 ## Update 2026-12-07: serving-fleet routing
 - [Inference Routing (Zhang)](2026-12-07-inference-routing-systems-survey.md): placement routing is distinct from model routing. With 95-99% cached input on agent traffic, route by load plus cache match and stay sticky until saturated. Open: no neutral benchmark of cache-aware policies on real agent traces.
+
+## Update 2026-12-08
+
+[Meta's serving efficiency agent](2026-12-08-meta-ads-serving-efficiency-agent.md): agents tune autoscaling, load balancing and traffic routing under human approval, about two-thirds of a capacity target in four months. Validation is the stated bottleneck.

@@ -979,3 +979,7 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 
 ## Update 2026-12-07: instruction text outranks evidence
 - [Stale files and false claims](2026-12-07-agents-trust-instructions-over-code.md): agents follow outdated instructions and false user reasons after seeing contrary code. An explicit precedence or check rule fixes most cases, with a small cost on true claims. New surveyed practice: review instruction files like code.
+
+## Update 2026-12-08
+
+Cost evidence: a [minimal-change instruction](2026-12-08-over-engineering-minimal-change-prompt.md) cut over-engineering 40% and input tokens up to 42%. Meta's [fleet agent](../ai-routing/2026-12-08-meta-ads-serving-efficiency-agent.md) encodes expert judgement, including when not to act, as skills.
