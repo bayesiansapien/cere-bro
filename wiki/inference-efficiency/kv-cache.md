@@ -1,5 +1,9 @@
 # KV Cache
 
+## Addendum, 2026-12-09: a second way to bound the cache, and the cache as a routing target
+
+**Amazon Ergo (served by NVIDIA, [summary](2026-12-09-ergo-vera-rubin-serving.md)) bounds the KV cache by architecture, where MiniMax M4 (12-08) bounded it by placement.** Three of Ergo's 64 layers in every four use a 512-token window, so only 16 layers keep a full-context cache. NVIDIA then adds a GPU and host-memory tier and Dynamo KV-aware routing (send each request to the worker already holding its context). The pattern from 09-12 holds: the frontier is placement and routing, not only compression. Neither Ergo nor MiniMax is compared against the other, so quality at 1M tokens is the open question. All throughput figures are NVIDIA's. **Also today:** [LoopMax](2026-12-09-loopmax-looped-speculative-decoding.md) drafts from a looped model's final-loop cache, the third paper in two weeks (after Final-Loop Mixtures and MoLT) to treat that cache as a shared asset.
+
 The KV cache (Key-Value cache) stores the key and value tensors from the attention mechanism for tokens already processed. This means those tokens don't need to be recomputed on every new generation step — critical for making autoregressive decoding fast.
 
 ## Addendum, 2026-09-15: the architecture that resolves this week's capacity contradiction, and the workload that creates it

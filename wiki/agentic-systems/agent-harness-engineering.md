@@ -1,5 +1,9 @@
 # Agent Harness Engineering (Loop, Harness, Graph)
 
+## Addendum, 2026-12-09: skip the model, and check calls from outside
+
+**Two harness-level moves landed together.** HarnessMM (Microsoft, as posted, unverified) compiles settled steps into a graph and reports 87.93% fewer tokens on HumanEval. In the other direction, the Chaperone paper found a rule in AGENTS.md was broken in 38% of runs, and [VerticalExploit](../agentic-systems/2026-12-09-verticalexploit-dejavubench.md) found 20% to 64% exploit rates with 1.5% disclosure. A Pragmatic Engineer history of the "software factory" suggests verification outlasts the loop. A Berkeley repost adds that harness choice alone can cost 5x for the same model.
+
 **Concept page.** The structured execution layer built *around* a foundation model that turns raw model capability into reliable long-horizon behavior. This page unifies the research thread and the practitioner thread, which have converged on the same claim from opposite directions: **the harness, not the model, is now the primary object of design, evaluation, and cost.**
 
 *Provenance note: this page merges published research (digest sources) with a large cluster of practitioner articles surfaced via saved reading in 2026-08. Specific saved items are tracked in the private curation index; the durable knowledge and paper sources are recorded here.*

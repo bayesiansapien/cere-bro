@@ -2582,3 +2582,7 @@ Catalog of all pages. Updated on every ingest.
 - [ORGWorld workday benchmark and ProgramGen training environments (HF + DAIR)](agentic-systems/2026-12-08-orgworld-programgen.md)
 - [A short prompt cuts coding agents over-engineering by 40%](agentic-systems/2026-12-08-over-engineering-minimal-change-prompt.md)
 - [Daily digest 2026-12-08](daily-digest/2026-12/2026-12-08.md): KV cache on SSD, level-of-detail attention, cheaper distillation, validation as the bottleneck
+- [Amazon Ergo on Vera Rubin NVL72: how a 1.1T agentic model is served](inference-efficiency/2026-12-09-ergo-vera-rubin-serving.md)
+- [LoopMax: speculative decoding built for looped transformers (9.9x)](inference-efficiency/2026-12-09-loopmax-looped-speculative-decoding.md)
+- [VerticalExploit and DejaVuBench: agents that exploit to finish, memory that does not reliably help](agentic-systems/2026-12-09-verticalexploit-dejavubench.md)
+- [Daily digest 2026-12-09](daily-digest/2026-12/2026-12-09.md): Ergo serving stack, LoopMax, judgment layer, HarnessMM, encryption weaknesses

@@ -1,5 +1,9 @@
 # Looped Transformers / Iterative Latent Depth
 
+## Addendum, 2026-12-09: the decode-latency objection gets an answer
+
+**[LoopMax](../inference-efficiency/2026-12-09-loopmax-looped-speculative-decoding.md) targets the standing objection that looped models decode slowly**, drafting from the model's own weights and final-loop cache for a reported 9.9x speedup. With Final-Loop Mixtures (12-08) and MoLT (11-27), that is three papers in two weeks reusing the final-loop cache. Still no frontier lab serves a looped model.
+
 Looped (or "universal") transformers add computation by applying the *same* shared block repeatedly, rather than stacking many distinct layers. The promise is parameter efficiency (one block, reused) and adaptive depth (loop more on hard inputs). The recurring cost is that naive sequential looping inflates latency and KV cache linearly with loop count, and that more loops do not monotonically help.
 
 ## Current state (as of 2026-09-02)

@@ -1,5 +1,9 @@
 # Speculative Decoding
 
+## Addendum, 2026-12-09: LoopMax and a drafter shipped with the flagship
+
+**[LoopMax](2026-12-09-loopmax-looped-speculative-decoding.md) uses the target's own weights and final-loop KV cache as the drafter**, reporting 9.9x average decoding speedup on three looped models and mean acceptance above 16 tokens (abstract only). The Ergo serving post ([summary](2026-12-09-ergo-vera-rubin-serving.md)) shows the opposite choice, a separate ~3B DSpark drafter shipped beside a 1.1T model. Both confirm drafting as default, and differ on whether the drafter is trained separately or borrowed from the target.
+
 A class of lossless acceleration techniques: a cheap "draft" produces candidate tokens (or blocks), an expensive "target" verifies them via exact rejection sampling, and the verified prefix is committed. The target's output distribution is preserved — quality is unchanged.
 
 ## Current State (as of 2026-09-09): the technique moves from serving to training, and the physics finally gets stated

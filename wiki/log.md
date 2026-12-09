@@ -2513,3 +2513,7 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-08] ingest | Self-evolving agents leak more data and can carry delayed backdoors | paper
 ## [2026-12-08] ingest | ORGWorld workday benchmark and ProgramGen training environments (HF + DAIR) | paper
 ## [2026-12-08] ingest | A short prompt cuts coding agents over-engineering by 40% | paper
+## [2026-12-09] ingest | Amazon Ergo on Vera Rubin NVL72 serving write-up | lab post
+## [2026-12-09] ingest | LoopMax speculative decoding for looped transformers | paper (cross-source via social)
+## [2026-12-09] ingest | VerticalExploit and DejaVuBench | paper
+## [2026-12-09] digest | daily digest, social-stream morning, Media Zone finalized (gaps: X curated slots empty, Reddit empty, no bookmarks, Kurate scores degenerate)
