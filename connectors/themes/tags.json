@@ -1597,6 +1597,15 @@
 "alignment-safety",
 "agent-evals"
 ],
+"agentic-systems/2026-12-10-autoresearch-arena.md": [
+"agent-evals",
+"harness-engineering"
+],
+"agentic-systems/2026-12-10-where-the-tokens-go.md": [
+"agent-cost",
+"agent-routing",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2424,6 +2433,9 @@
 "serving-systems",
 "compute-economics"
 ],
+"ai-routing/2026-12-10-three-types-cost-aware-routing.md": [
+"llm-routing"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -2968,6 +2980,13 @@
 "gpu-kernels",
 "verified-optimization",
 "agent-memory"
+],
+"hardware/2026-12-10-mgraph-training-observability.md": [
+"training-efficiency"
+],
+"hardware/2026-12-10-semianalysis-vlsi2026.md": [
+"fabs-semis",
+"memory-supply"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -4963,6 +4982,26 @@
 "speculative-decoding",
 "architectures"
 ],
+"inference-efficiency/2026-12-10-armil-verifiable-self-improvement.md": [
+"serving-systems",
+"self-improving-harness",
+"verified-optimization"
+],
+"inference-efficiency/2026-12-10-calkv-compensation.md": [
+"kv-eviction"
+],
+"inference-efficiency/2026-12-10-ophd-distillation-cluster.md": [
+"distillation",
+"rl-post-training"
+],
+"inference-efficiency/2026-12-10-quantization-scientist-rfs.md": [
+"quantization",
+"gpu-kernels"
+],
+"inference-efficiency/2026-12-10-tilekv-cpu-kv-cache.md": [
+"kv-reuse",
+"kv-compression"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -5925,6 +5964,9 @@
 "frontier-models",
 "moe-routing"
 ],
+"llms-foundation-models/2026-12-10-looped-transformers-scale-up.md": [
+"architectures"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6539,6 +6581,10 @@
 "alignment-safety",
 "agent-memory",
 "self-improving-harness"
+],
+"responsible-ai/2026-12-10-pretraining-misalignment-agent-governance.md": [
+"alignment-safety",
+"scaling-laws"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
