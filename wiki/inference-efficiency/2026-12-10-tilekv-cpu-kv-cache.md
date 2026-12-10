@@ -2,7 +2,7 @@
 
 **TL;DR.** On a CPU, reusing a cached prefix can be slower than recomputing it, so shrinking the cache is the wrong target. Read time is.
 
-**Source:** [Paper](https://arxiv.org/abs/2612.12029) · [Thread](https://x.com/YuvrajInfer/status/2130644397645840654) · [raw](../../raw/twitter/feed/2026-12-10-morning-ranked.json)
+**Source:** [Paper](https://arxiv.org/abs/2612.12029) · [Thread](https://x.com/YuvrajInfer/status/2130644397645840654)
 
 <div class="dg-title">Read the cached prefix fewer times, and in a format the chip can use directly</div>
 <div class="dg-sub">All three changes cut seconds spent reading memory.</div>

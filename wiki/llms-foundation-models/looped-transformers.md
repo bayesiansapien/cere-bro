@@ -223,3 +223,8 @@ Inkling 2 Mini traces fall from ~3,703 to ~1,731 tokens going from one to three 
 ## Update 2026-12-08
 
 [Final-loop mixtures](2026-12-08-final-loop-mixtures.md): running the last loop twice in parallel beats one more loop at 150M to 500M parameters.
+
+
+## Update 2026-12-10
+
+Recurloop loops both within and across tokens (up to 2.39x FLOP efficiency). Secondhand reports of Nanbeige4.3 (3B) and a looped 700B MiMo MoE. [Summary](2026-12-10-looped-transformers-scale-up.md)

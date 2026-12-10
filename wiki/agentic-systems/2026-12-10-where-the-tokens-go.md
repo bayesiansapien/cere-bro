@@ -2,7 +2,7 @@
 
 **TL;DR.** The model picks few of the tokens you pay for. The harness picks most of them, and four kinds of harness bug were silently billing the same context twice.
 
-**Source:** [Paper](https://arxiv.org/abs/2612.11850) · [DAIR note](https://academy.dair.ai/papers/where-the-tokens-go-decision-models-and-harness-optimizations-in-a-production-co-2612.11850) · [raw](../../raw/twitter/feed/2026-12-10-morning-ranked.json)
+**Source:** [Paper](https://arxiv.org/abs/2612.11850) · [DAIR note](https://academy.dair.ai/papers/where-the-tokens-go-decision-models-and-harness-optimizations-in-a-production-co-2612.11850)
 
 <div class="dg-title">Two levers on the bill: fixed rules and small decisions</div>
 <div class="dg-sub">The big model is untouched. Everything that changes cost sits around it.</div>

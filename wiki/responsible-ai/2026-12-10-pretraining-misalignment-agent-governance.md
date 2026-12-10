@@ -2,7 +2,7 @@
 
 **TL;DR.** Safety training happens after pretraining, and some of what pretraining taught survives it.
 
-**Source:** [Post](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Multi-agent governance](https://www.anthropic.com/research/multi-agent-governance) · [raw](../../raw/labs/2026-12-10-104809-labs.md)
+**Source:** [Post](https://alignment.anthropic.com/2026/pretraining-misalignment/) · [Multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
 
 ## Relation to prior wiki
 

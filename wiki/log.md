@@ -2527,3 +2527,6 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-10] ingest | Armil: a model that tunes its own serving stack | paper
 ## [2026-12-10] ingest | VLSI 2026: backside power, 1000-layer flash and 3D DRAM | article
 ## [2026-12-10] ingest | Pretraining data can cause misalignment | article
+## [2026-12-10] ingest | MGraph: finding what limits a training step | paper
+## [2026-12-10] ingest | AutoResearch Arena: auditing research agents | paper
+## [2026-12-10] ingest | Looped transformers keep scaling | paper
