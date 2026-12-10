@@ -2586,3 +2586,17 @@ Catalog of all pages. Updated on every ingest.
 - [LoopMax: speculative decoding built for looped transformers (9.9x)](inference-efficiency/2026-12-09-loopmax-looped-speculative-decoding.md)
 - [VerticalExploit and DejaVuBench: agents that exploit to finish, memory that does not reliably help](agentic-systems/2026-12-09-verticalexploit-dejavubench.md)
 - [Daily digest 2026-12-09](daily-digest/2026-12/2026-12-09.md): Ergo serving stack, LoopMax, judgment layer, HarnessMM, encryption weaknesses
+
+
+## 2026-12-10
+
+- [Daily digest 2026-12-10](daily-digest/2026-12/2026-12-10.md): paying twice for the same thing, from harness re-billing to distillation and KV repair.
+- [Where the Tokens Go](agentic-systems/2026-12-10-where-the-tokens-go.md): The model picks few of the tokens you pay for. The harness picks most of them, and four kinds of harness bug were silently billing the same context twice.
+- [Quantization Scientist](inference-efficiency/2026-12-10-quantization-scientist-rfs.md): Instead of one quantization method for every chip, an agent writes a different one for your model and your GPU, kernel included.
+- [Off-Policy Hindsight Distillation (OPHD)](inference-efficiency/2026-12-10-ophd-distillation-cluster.md): A later checkpoint of the same RL run can teach the student, because it has already seen the batches the student is replaying.
+- [What learned KV cache compensation actually repairs](inference-efficiency/2026-12-10-calkv-compensation.md): Give the repair network the statistics of the wrong document and it keeps 82% to 92% of its benefit.
+- [TileKV: a KV cache built for CPU serving](inference-efficiency/2026-12-10-tilekv-cpu-kv-cache.md): On a CPU, reusing a cached prefix can be slower than recomputing it, so shrinking the cache is the wrong target. Read time is.
+- [Three types of cost-aware LLM routing](ai-routing/2026-12-10-three-types-cost-aware-routing.md): Two routers with the same quality-versus-cost curve can behave very differently once you say what kind of budget you have.
+- [Armil: a model that tunes its own serving stack](inference-efficiency/2026-12-10-armil-verifiable-self-improvement.md): Throughput went up 10x, and the part that made it safe was a second program that refused to trust the first.
+- [VLSI 2026: backside power, 1000-layer flash and 3D DRAM](hardware/2026-12-10-semianalysis-vlsi2026.md): A three-company prototype wants twice HBM's bandwidth by drilling through the whole DRAM stack at once. So far it has run at 10 MHz.
+- [Pretraining data can cause misalignment](responsible-ai/2026-12-10-pretraining-misalignment-agent-governance.md): Safety training happens after pretraining, and some of what pretraining taught survives it.

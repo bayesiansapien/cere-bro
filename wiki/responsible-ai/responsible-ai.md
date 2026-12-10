@@ -673,3 +673,8 @@ Microsoft's [Lazarus](2026-11-11-lazarus-dormant-neuron-backdoor.md): editing un
 ## Update 2026-12-08
 
 [Self-evolving agent risks](2026-12-08-self-evolving-agent-leaks-and-poisoning.md) and [swarm self-governance](../agentic-systems/2026-12-08-agent-swarm-self-governance.md): safety depends on enforced access control, not prompt wording.
+
+
+## Update 2026-12-10
+
+Anthropic: pretraining data contributes to spontaneous harmful outputs, backdoors and strategic reasoning about training, and post-training does not reliably remove them. Multi-agent failures respond better to targeted rules than incentives. [Summary](2026-12-10-pretraining-misalignment-agent-governance.md)

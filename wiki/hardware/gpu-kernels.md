@@ -488,3 +488,8 @@ Helion compile-time heuristics classify kernels (matmul/reduction/pointwise) fro
 ## Update 2026-12-08
 
 [Agents writing kernels](2026-12-08-agents-writing-kernels.md): KACoBench (203 cases, algorithm plus kernel co-optimization) and a Trainium study where curated verified examples cut output tokens about 2.9x.
+
+
+## Update 2026-12-10
+
+Armil: agent-optimized serving stack, 10.17x throughput across 11 versions, only safe with an independent operator verifier ([summary](../inference-efficiency/2026-12-10-armil-verifiable-self-improvement.md)). NCCL 2.32 adds startup and runtime diagnostics.

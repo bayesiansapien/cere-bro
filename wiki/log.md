@@ -2517,3 +2517,13 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-09] ingest | LoopMax speculative decoding for looped transformers | paper (cross-source via social)
 ## [2026-12-09] ingest | VerticalExploit and DejaVuBench | paper
 ## [2026-12-09] digest | daily digest, social-stream morning, Media Zone finalized (gaps: X curated slots empty, Reddit empty, no bookmarks, Kurate scores degenerate)
+
+## [2026-12-10] ingest | Where the Tokens Go | paper
+## [2026-12-10] ingest | Quantization Scientist | paper
+## [2026-12-10] ingest | Off-Policy Hindsight Distillation (OPHD) | paper
+## [2026-12-10] ingest | What learned KV cache compensation actually repairs | paper
+## [2026-12-10] ingest | TileKV: a KV cache built for CPU serving | paper
+## [2026-12-10] ingest | Three types of cost-aware LLM routing | paper
+## [2026-12-10] ingest | Armil: a model that tunes its own serving stack | paper
+## [2026-12-10] ingest | VLSI 2026: backside power, 1000-layer flash and 3D DRAM | article
+## [2026-12-10] ingest | Pretraining data can cause misalignment | article

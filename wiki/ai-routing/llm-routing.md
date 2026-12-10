@@ -1099,3 +1099,8 @@ Routing ships as a product feature: GitHub's Copilot Fusion picks Single, Cascad
 ## Update 2026-12-08
 
 [Meta's serving efficiency agent](2026-12-08-meta-ads-serving-efficiency-agent.md): agents tune autoscaling, load balancing and traffic routing under human approval, about two-thirds of a capacity target in four months. Validation is the stated bottleneck.
+
+
+## Update 2026-12-10
+
+Three types of cost-aware routing (marginal-cost, per-query budget, shared budget) are not interchangeable: eight methods with similar frontiers differ on specific objectives ([summary](2026-12-10-three-types-cost-aware-routing.md)). XON shows per-session decision-model routing under 0.1% overhead ([summary](../agentic-systems/2026-12-10-where-the-tokens-go.md)). Open: routing cost once prompt caching makes choices history-dependent.

@@ -987,3 +987,8 @@ GUARD's regret-gated edits, stale-skill maintenance and the Resolution Hypothesi
 ## Update 2026-12-08
 
 Cost evidence: a [minimal-change instruction](2026-12-08-over-engineering-minimal-change-prompt.md) cut over-engineering 40% and input tokens up to 42%. Meta's [fleet agent](../ai-routing/2026-12-08-meta-ads-serving-efficiency-agent.md) encodes expert judgement, including when not to act, as skills.
+
+
+## Update 2026-12-10
+
+XON's study of a production coding agent (504 multi-turn sessions) found fixed optimizations cut a 12-turn session 51% on Opus 5.5, and a small decision model that routes to Sonnet finished a benchmark 65% cheaper than Claude Code on Opus. Single-turn gains of 40-61% fell to noise over full sessions. Anthropic's 12-08 playbook reports verification rituals (+23% cost) and a reviewer on every tool call (+89%) adding cost without accuracy. [Summary](2026-12-10-where-the-tokens-go.md)

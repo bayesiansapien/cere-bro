@@ -986,3 +986,8 @@ NoteBank (KAUST, no training) stores selected passages from a stream and replays
 ## Update 2026-12-08
 
 **Placement and resolution (two routes).** [MSA2 + MFlashKV](2026-12-08-msa2-mflashkv-ssd-kv-cache.md): a model trained to pick blocks two layers early serves its KV cache from SSD, 53.8K vs 38.8K tokens/s against all-HBM at a 25 ms latency target (capacity gain; 95.1-97.5% of HBM speed at equal batch; vendor-measured). [Level of Detail attention](2026-12-08-level-of-detail-attention.md): training-free, summarises minor regions, 57% less cache at 128K, small recall losses. Shift from prior state: offload no longer needs speculative prefetch if the model itself commits early. Open: portability to models not trained for lookahead.
+
+
+## Update 2026-12-10
+
+CalKV: learned compensation for evicted KV is mostly a content-independent shift (82-92% of gain survives swapped statistics), so better selection, not richer summaries, is the lever ([summary](2026-12-10-calkv-compensation.md)). TileKV: on CPUs, cached-KV read time binds; shared reads plus INT8 KV give up to 48.3x goodput over vLLM ([summary](2026-12-10-tilekv-cpu-kv-cache.md)).

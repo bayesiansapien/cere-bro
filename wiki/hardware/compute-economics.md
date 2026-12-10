@@ -652,3 +652,8 @@ SemiAnalysis: B300 and GB300 contract prices eased 10% month on month in Novembe
 
 ## Update 2026-12-07
 - Rental split continues: Musk reports very high offers for large, well-networked clusters ([post](https://x.com/elonmusk/status/2129718744012218491)). No second price index yet to set against SemiAnalysis's November easing (12-06).
+
+
+## Update 2026-12-10
+
+Nscale paused a West Virginia site Anthropic plans to use, citing financing, and dropped its Anyscale deal. Nvidia's 10-Q discloses a backstop for unsold neocloud capacity. Broadcom AI chip revenue rose 245% to $22.3B. [Digest](../daily-digest/2026-12/2026-12-10.md)

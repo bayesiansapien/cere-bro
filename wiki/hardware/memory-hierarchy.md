@@ -314,3 +314,8 @@ Tesla scrapped its AI4.5 self-driving chip after memory bandwidth problems, ten 
 ## Update 2026-12-08
 
 [MFlashKV](../inference-efficiency/2026-12-08-msa2-mflashkv-ssd-kv-cache.md) makes NVMe SSD a live KV tier (4 KB pages, GPU-driven queues). The authors put DRAM at about 22x the SSD price per GB. Tension: a NAND fab project was dropped the same week (12-07 semiconductor note).
+
+
+## Update 2026-12-10
+
+VLSI 2026 (SemiAnalysis): SAIMEMORY's via-last 3D DRAM targets about 2x HBM bandwidth but has only run at 10 MHz. 1000-layer bonded NAND gives no cost reduction yet. [Summary](2026-12-10-semianalysis-vlsi2026.md)

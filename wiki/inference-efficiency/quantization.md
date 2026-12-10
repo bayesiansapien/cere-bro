@@ -390,3 +390,8 @@ The OPD mismatch paper ([summary](2026-11-11-opd-mismatch-budget.md)) is the fir
 ## Update 2026-12-07
 - [QWER](2026-12-07-qwer-three-bit-reasoning.md): 3-bit reasoning costs accuracy (-22.5 points AIME), not length (+3.1%, n.s.). Cost per correct answer +45%. A ~7% KL gain has not been shown to recover accuracy.
 - [Local engines](2026-12-07-local-engines-openset-decodrs.md): ternary 27B on CPU, about 2x like-for-like plain decode, author-measured.
+
+
+## Update 2026-12-10
+
+QScientist co-designs quantization schemes and GPU kernels per deployment, reporting 1.26x over MACaQ on RTX PRO 6000 and 1.23x over NVFP4 on H200 at matched accuracy. Rotated Fourier Surrogate replaces the straight-through estimator. [Summary](2026-12-10-quantization-scientist-rfs.md)

@@ -852,3 +852,8 @@ MultiAgent-OPD gives subagents token-level teacher supervision while the leader 
 ## Update 2026-12-08
 
 [Distillation Without Completion](2026-12-08-distillation-without-completion.md): on-policy distillation with 16 student-sampled candidates and windowed rollouts, 1.61x faster and slightly better on math (4B to 1.7B, one H100). Open: scale, long agent tasks.
+
+
+## Update 2026-12-10
+
+OPHD gets dense per-token signal inside one GRPO run (+3.2 points over GRPO on Qwen3-8B). Not All Teachers: larger same-family RL teachers can be unreachable (overlap plateaus near 0.75). ECOS controls entropy to stop self-distillation collapse. Strong Starts: merged specialists match 200 MOPD updates from the base. [Summary](2026-12-10-ophd-distillation-cluster.md)
