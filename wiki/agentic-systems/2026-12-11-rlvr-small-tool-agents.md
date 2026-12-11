@@ -1,6 +1,6 @@
 # When the loop closes: reward training for small tool agents
 
-[Paper](https://arxiv.org/abs/2612.11854) · [Raw](../../raw/twitter/2026-12-11-morning.md) · [Digest](../daily-digest/2026-12/2026-12-11.md)
+[Paper](https://arxiv.org/abs/2612.11854) · [Source note](https://arxiv.org/abs/2612.11854) · [Digest](../daily-digest/2026-12/2026-12-11.md)
 
 **TL;DR.** Seven variants of single-turn RLVR (reinforcement learning with automatically checked rewards) gave no gain over the supervised start. Running the tool loop during training took a 2B agent from 4.3% to 58.7% completed trajectories, level with a 4B agent.
 

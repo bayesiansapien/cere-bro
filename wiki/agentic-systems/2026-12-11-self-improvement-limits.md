@@ -1,6 +1,6 @@
 # Two limits on self-improving agents
 
-[Source](https://arxiv.org/abs/2612.14010) · [Second paper](https://arxiv.org/abs/2612.15488) · [Raw](../../raw/twitter/2026-12-11-morning.md) · [Digest](../daily-digest/2026-12/2026-12-11.md)
+[Source](https://arxiv.org/abs/2612.14010) · [Second paper](https://arxiv.org/abs/2612.15488) · [Source note](https://academy.dair.ai/papers/improving-the-improver-does-recursive-harness-improvement-emerge-in-web-search-a-2612.14010) · [Digest](../daily-digest/2026-12/2026-12-11.md)
 
 **TL;DR.** Better harness editors do not keep getting better, and one tuned agent usually beats a team on compute. One paper tracks every generation of an agent that rewrites a search agent's harness. The other measures how many agents to use when agents keep improving code.
 

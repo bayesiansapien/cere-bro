@@ -1,6 +1,6 @@
 # The harness changes safety behaviour, not only cost
 
-[Paper](https://arxiv.org/abs/2612.09954) (Google DeepMind, per X feed) · [Raw](../../raw/twitter/2026-12-11-morning.md) · [Digest](../daily-digest/2026-12/2026-12-11.md)
+[Paper](https://arxiv.org/abs/2612.09954) (Google DeepMind, per X feed) · [Source note](https://arxiv.org/abs/2612.09954) · [Digest](../daily-digest/2026-12/2026-12-11.md)
 
 **TL;DR.** Four models were run in three open-source harnesses and their vendor CLIs across five agent safety settings. Changing the harness moved safety behaviour rates by at least 10 points against the reference harness, and by up to 46 points on fraud concealment.
 
