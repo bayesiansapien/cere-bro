@@ -996,3 +996,5 @@ CalKV: learned compensation for evicted KV is mostly a content-independent shift
 ## Update 2026-12-11
 
 Three same-day papers reject one-shot salience scoring for eviction: [AuthorityKV](2026-12-11-authoritykv.md) (rank by instruction authority; plain compressors reversed 2,055 of 7,200 decisions), [ProofKV](2026-12-11-proofkv.md) (keep whole evidence chains; +13.32 F1 over independent ranking) and [RefMem](2026-12-11-refmem.md) (re-judge entries against the latest query; matches full memory in long-context RLVR on a 4B model). With CalKV (12-10) the lever is selection. [MintZero](2026-12-11-mintzero-multilora.md) is training-side; [MoE routing predictability](2026-12-11-moe-routing-predictability.md) bounds expert prefetch at 12-14% single-user savings. Open: none tested on production multi-turn agent traces.
+
+The MFlashKV systems paper ([page](2026-12-08-msa2-mflashkv-ssd-kv-cache.md), 12-11) adds the placement side: on MiniMax-M4, SSD-resident KV at HBM-level throughput, 1.5x to 1.8x over a speculative prefetcher (Janus), 48% to 52% lower per-token latency. Needs a lookahead-trained model; vendor-measured.

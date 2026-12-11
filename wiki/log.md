@@ -2548,3 +2548,4 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-11] ingest | Refreshable Memory (RefMem): a KV cache that keeps re-deciding what to keep | paper
 ## [2026-12-11] ingest | Xiaomi loops a 700B model (MiMiMo) | paper
 ## [2026-12-11] ingest | Anthropic raises two risk ratings and delays pretraining | article
+## [2026-12-11] ingest | MFlashKV systems paper (gap-fill) | paper

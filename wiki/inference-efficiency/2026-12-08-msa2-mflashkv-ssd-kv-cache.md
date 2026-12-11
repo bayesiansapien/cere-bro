@@ -46,6 +46,10 @@ All numbers are the vendor's, replayed on its own cluster of 32 NVMe drives acro
 **Industrial implication**
 Serving cost for long agent sessions may shift from "buy more HBM" to "train the model for the storage you can afford". It needs Hopper or newer GPUs with a supporting network card, or Huawei's Ascend 950. One post relaying the M4 blog claims 3x the throughput of Kimi K3.1 on an NVIDIA GB300, using an Ascend chip with half the HBM. Treat that as unverified.
 
+## Update 2026-12-11: the systems paper
+
+[MFlashKV paper](https://arxiv.org/abs/2612.09588) ([raw](../../raw/huggingface/2026-12-10-mflashkv-llm-model-and-storage-infrastructure-co-design-for.md)). On MiniMax-M4 (3T-parameter class) it keeps accuracy and HBM-level throughput with KV on SSD. Against Janus, a speculative prefetcher, it reports 1.5x to 1.8x output throughput and 48% to 52% lower latency per output token. Abstract only; vendor-measured.
+
 ## Relation to prior wiki
 
 - Extends [the 12-06 coverage of MiniMax M4's technical report](../daily-digest/2026-12/2026-12-06.md) (12-06), which claimed SSD-backed KV without a systems paper behind it.
