@@ -1104,3 +1104,8 @@ Routing ships as a product feature: GitHub's Copilot Fusion picks Single, Cascad
 ## Update 2026-12-10
 
 Three types of cost-aware routing (marginal-cost, per-query budget, shared budget) are not interchangeable: eight methods with similar frontiers differ on specific objectives ([summary](2026-12-10-three-types-cost-aware-routing.md)). XON shows per-session decision-model routing under 0.1% overhead ([summary](../agentic-systems/2026-12-10-where-the-tokens-go.md)). Open: routing cost once prompt caching makes choices history-dependent.
+
+
+## Update 2026-12-11
+
+[Knack](../inference-efficiency/2026-12-11-knack.md): a 0.8B model learns online from a 27B teacher and averages above it on fixed-option tasks at 69x speed. [LLM Gateway data](../ai-industry/2026-12-11-state-of-ai-usage.md): 88% of input tokens are cache reads.

@@ -493,3 +493,8 @@ Helion compile-time heuristics classify kernels (matmul/reduction/pointwise) fro
 ## Update 2026-12-10
 
 Armil: agent-optimized serving stack, 10.17x throughput across 11 versions, only safe with an independent operator verifier ([summary](../inference-efficiency/2026-12-10-armil-verifiable-self-improvement.md)). NCCL 2.32 adds startup and runtime diagnostics.
+
+
+## Update 2026-12-11
+
+[MintZero](../inference-efficiency/2026-12-11-mintzero-multilora.md): collective-free multi-LoRA training, up to 5.58x over FSDP2.

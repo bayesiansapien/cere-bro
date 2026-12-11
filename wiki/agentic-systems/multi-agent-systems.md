@@ -188,3 +188,8 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 ## Update 2026-12-08
 
 [Self-governing swarms](2026-12-08-agent-swarm-self-governance.md): juries plus expulsion removed cheaters; a colluding group with a private channel captured the system.
+
+
+## Update 2026-12-11
+
+[Meta autoresearch study](2026-12-11-self-improvement-limits.md): a single tuned agent is usually most compute-efficient; speedup follows a power law in agent count.

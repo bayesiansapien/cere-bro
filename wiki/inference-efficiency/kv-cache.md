@@ -991,3 +991,8 @@ NoteBank (KAUST, no training) stores selected passages from a stream and replays
 ## Update 2026-12-10
 
 CalKV: learned compensation for evicted KV is mostly a content-independent shift (82-92% of gain survives swapped statistics), so better selection, not richer summaries, is the lever ([summary](2026-12-10-calkv-compensation.md)). TileKV: on CPUs, cached-KV read time binds; shared reads plus INT8 KV give up to 48.3x goodput over vLLM ([summary](2026-12-10-tilekv-cpu-kv-cache.md)).
+
+
+## Update 2026-12-11
+
+Three same-day papers reject one-shot salience scoring for eviction: [AuthorityKV](2026-12-11-authoritykv.md) (rank by instruction authority; plain compressors reversed 2,055 of 7,200 decisions), [ProofKV](2026-12-11-proofkv.md) (keep whole evidence chains; +13.32 F1 over independent ranking) and [RefMem](2026-12-11-refmem.md) (re-judge entries against the latest query; matches full memory in long-context RLVR on a 4B model). With CalKV (12-10) the lever is selection. [MintZero](2026-12-11-mintzero-multilora.md) is training-side; [MoE routing predictability](2026-12-11-moe-routing-predictability.md) bounds expert prefetch at 12-14% single-user savings. Open: none tested on production multi-turn agent traces.

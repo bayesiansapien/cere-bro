@@ -2530,3 +2530,21 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-10] ingest | MGraph: finding what limits a training step | paper
 ## [2026-12-10] ingest | AutoResearch Arena: auditing research agents | paper
 ## [2026-12-10] ingest | Looped transformers keep scaling | paper
+
+## [2026-12-11] ingest | Daily digest, media zone and morning social stream | digest
+## [2026-12-11] ingest | AI-looking pull requests are rejected more | paper
+## [2026-12-11] ingest | The harness changes safety behaviour, not only cost | paper
+## [2026-12-11] ingest | MiniMax Code: the same model costs up to 3x more depending on the harness | paper
+## [2026-12-11] ingest | When the loop closes: reward training for small tool agents | paper
+## [2026-12-11] ingest | Two limits on self-improving agents | paper
+## [2026-12-11] ingest | LLM Gateway: the state of AI usage in 2026 | article
+## [2026-12-11] ingest | Nvidia will rent, not sell, to "regional" cloud providers | article
+## [2026-12-11] ingest | AuthorityKV: KV compression can change who the model obeys | paper
+## [2026-12-11] ingest | Knack: a 0.8B student that learns on the job and passes its teacher | article
+## [2026-12-11] ingest | MintZero: multi-LoRA training without GPUs waiting for each other | paper
+## [2026-12-11] ingest | MixLoop: one looped model, many price points | paper
+## [2026-12-11] ingest | How predictable is expert routing in MoE models? | paper
+## [2026-12-11] ingest | ProofKV: keep whole evidence chains, not the best individual tokens | paper
+## [2026-12-11] ingest | Refreshable Memory (RefMem): a KV cache that keeps re-deciding what to keep | paper
+## [2026-12-11] ingest | Xiaomi loops a 700B model (MiMiMo) | paper
+## [2026-12-11] ingest | Anthropic raises two risk ratings and delays pretraining | article

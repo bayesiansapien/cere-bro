@@ -2603,3 +2603,23 @@ Catalog of all pages. Updated on every ingest.
 - [MGraph: finding what limits a training step](hardware/2026-12-10-mgraph-training-observability.md): Speeding up one part of a large training run often does nothing, because the delay is somewhere else.
 - [AutoResearch Arena: auditing research agents](agentic-systems/2026-12-10-autoresearch-arena.md): One audited run made a sensitivity claim it had not supported, and changed its final estimator with no recorded retest.
 - [Looped transformers keep scaling](llms-foundation-models/2026-12-10-looped-transformers-scale-up.md): Run the same layers twice and you buy depth without buying parameters. Now people are doing it to a reported 700B model.
+
+## 2026-12-11
+
+- [Daily digest 2026-12-11](daily-digest/2026-12/2026-12-11.md): what to keep in the KV cache, depth from loops, and what the harness costs.
+- [AI-looking pull requests are rejected more](agentic-systems/2026-12-11-ai-looking-pull-requests.md): Across 13,614 pull requests in 166 Python projects, and a preregistered experiment with 83 developers, code that looked AI-written was rejected 31.8 points more often than a 17.3% baseline and got 25% fewer line comments.
+- [The harness changes safety behaviour, not only cost](agentic-systems/2026-12-11-harness-shifts-safety.md): Four models were run in three open-source harnesses and their vendor CLIs across five agent safety settings.
+- [MiniMax Code: the same model costs up to 3x more depending on the harness](agentic-systems/2026-12-11-minimax-code.md): One checkpoint on eight coding harnesses scored about the same at the top, with token cost per task varying nearly threefold.
+- [When the loop closes: reward training for small tool agents](agentic-systems/2026-12-11-rlvr-small-tool-agents.md): Seven variants of single-turn RLVR (reinforcement learning with automatically checked rewards) gave no gain over the supervised start.
+- [Two limits on self-improving agents](agentic-systems/2026-12-11-self-improvement-limits.md): Better harness editors do not keep getting better, and one tuned agent usually beats a team on compute.
+- [LLM Gateway: the state of AI usage in 2026](ai-industry/2026-12-11-state-of-ai-usage.md): One gateway's traffic, December 2025 to November 2026: open-weight models went from 4% to 70% of tokens but the three US frontier labs still answered 54% of requests.
+- [Nvidia will rent, not sell, to "regional" cloud providers](hardware/2026-12-11-nvidia-rent-not-sell.md): In House testimony on 12-10, Jensen Huang said Nvidia will stop selling AI systems to regional cloud providers and rent them instead, keeping ownership so it can verify where GPUs are and who uses them.
+- [AuthorityKV: KV compression can change who the model obeys](inference-efficiency/2026-12-11-authoritykv.md): Three common compressors flipped 2,055 of 7,200 decisions so the model followed a tool or user message over the system prompt.
+- [Knack: a 0.8B student that learns on the job and passes its teacher](inference-efficiency/2026-12-11-knack.md): A small ranker learns from a 27B teacher while serving, with no human labels, and averages higher than that teacher.
+- [MintZero: multi-LoRA training without GPUs waiting for each other](inference-efficiency/2026-12-11-mintzero-multilora.md): A frozen backbone means tenant jobs never need to synchronize across GPUs, worth up to 5.58x throughput.
+- [MixLoop: one looped model, many price points](inference-efficiency/2026-12-11-mixloop.md): Users pick how many loops they pay for, and one backbone serves them all at up to 2.36x the throughput of earlier systems.
+- [How predictable is expert routing in MoE models?](inference-efficiency/2026-12-11-moe-routing-predictability.md): About 90% of next-token routing is fixed by the past, but only 18% at 64 tokens ahead.
+- [ProofKV: keep whole evidence chains, not the best individual tokens](inference-efficiency/2026-12-11-proofkv.md): A popular method kept 90.5% of the gold evidence tokens and still scored only 14.3 F1, because no cache held a complete chain.
+- [Refreshable Memory (RefMem): a KV cache that keeps re-deciding what to keep](inference-efficiency/2026-12-11-refmem.md): A model that re-checks its stored context against the latest question trains on 3x longer inputs and serves up to 6x more requests.
+- [Xiaomi loops a 700B model (MiMiMo)](llms-foundation-models/2026-12-11-looped-700b-mimimo.md): A second pass through 22 layers adds 0.74% parameters and matches a copy of those layers that adds 38%.
+- [Anthropic raises two risk ratings and delays pretraining](responsible-ai/2026-12-11-anthropic-risk-update.md): Misalignment risk is still "low" but higher than in August, and automated AI research risk moves from "low" to "uncertain".

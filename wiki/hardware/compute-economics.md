@@ -657,3 +657,8 @@ SemiAnalysis: B300 and GB300 contract prices eased 10% month on month in Novembe
 ## Update 2026-12-10
 
 Nscale paused a West Virginia site Anthropic plans to use, citing financing, and dropped its Anyscale deal. Nvidia's 10-Q discloses a backstop for unsold neocloud capacity. Broadcom AI chip revenue rose 245% to $22.3B. [Digest](../daily-digest/2026-12/2026-12-10.md)
+
+
+## Update 2026-12-11
+
+[Nvidia rent-not-sell](2026-12-11-nvidia-rent-not-sell.md) for regional clouds (scope undefined). Nscale and SB Energy IPOs delayed. Meta reports software alone doubled GB300 pretraining throughput.

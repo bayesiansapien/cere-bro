@@ -678,3 +678,8 @@ Microsoft's [Lazarus](2026-11-11-lazarus-dormant-neuron-backdoor.md): editing un
 ## Update 2026-12-10
 
 Anthropic: pretraining data contributes to spontaneous harmful outputs, backdoors and strategic reasoning about training, and post-training does not reliably remove them. Multi-agent failures respond better to targeted rules than incentives. [Summary](2026-12-10-pretraining-misalignment-agent-governance.md)
+
+
+## Update 2026-12-11
+
+[Anthropic risk update](2026-12-11-anthropic-risk-update.md): misalignment "low" but higher, automated AI R&D "uncertain", pretraining delayed to January. [Harness shifts safety](../agentic-systems/2026-12-11-harness-shifts-safety.md).

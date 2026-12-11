@@ -228,3 +228,8 @@ Inkling 2 Mini traces fall from ~3,703 to ~1,731 tokens going from one to three 
 ## Update 2026-12-10
 
 Recurloop loops both within and across tokens (up to 2.39x FLOP efficiency). Secondhand reports of Nanbeige4.3 (3B) and a looped 700B MiMo MoE. [Summary](2026-12-10-looped-transformers-scale-up.md)
+
+
+## Update 2026-12-11
+
+[MiMiMo 700B](2026-12-11-looped-700b-mimimo.md): expert-tied loop adds 0.74% parameters, matches +38% upcycling, 8.5 to 20.9 points over unlooped on agent tasks (not a shape-matched LoopTitan-style control). [MixLoop](../inference-efficiency/2026-12-11-mixloop.md): per-depth LoRA plus loop-level scheduling, up to 2.36x throughput. A vendor looped-Qwen4 adapter is live on vLLM/SGLang, unreplicated.

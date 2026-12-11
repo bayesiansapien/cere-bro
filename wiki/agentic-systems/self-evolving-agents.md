@@ -447,3 +447,8 @@ Forgetting, quantified ([summary](2026-11-04-continual-harness-evolution-forgett
 ## Update 2026-12-08
 
 Safety cost measured: [leaks and delayed poisoning](../responsible-ai/2026-12-08-self-evolving-agent-leaks-and-poisoning.md). Memory evolution raised denied-data releases 1.7-3.2x without any attacker; enforced scope labels removed it.
+
+
+## Update 2026-12-11
+
+[Two limits](2026-12-11-self-improvement-limits.md): creator gains fluctuate and do not stack; executors still improve.

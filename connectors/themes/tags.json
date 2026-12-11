@@ -1606,6 +1606,27 @@
 "agent-routing",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-11-ai-looking-pull-requests.md": [
+"harness-engineering",
+"agent-evals"
+],
+"agentic-systems/2026-12-11-harness-shifts-safety.md": [
+"harness-engineering",
+"alignment-safety",
+"agent-evals"
+],
+"agentic-systems/2026-12-11-minimax-code.md": [
+"agent-cost",
+"harness-engineering"
+],
+"agentic-systems/2026-12-11-rlvr-small-tool-agents.md": [
+"rl-post-training",
+"tool-use"
+],
+"agentic-systems/2026-12-11-self-improvement-limits.md": [
+"self-improving-harness",
+"multi-agent"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -1987,6 +2008,11 @@
 "ai-industry/2026-11-28-trainium-bedrock-sap-openai-apple-blackwell-shanghai.md": [
 "fabs-semis",
 "compute-economics",
+"industry-business"
+],
+"ai-industry/2026-12-11-state-of-ai-usage.md": [
+"llm-routing",
+"kv-reuse",
 "industry-business"
 ],
 "ai-routing/2026-04-17-tracer-llm-routing.md": [
@@ -2987,6 +3013,10 @@
 "hardware/2026-12-10-semianalysis-vlsi2026.md": [
 "fabs-semis",
 "memory-supply"
+],
+"hardware/2026-12-11-nvidia-rent-not-sell.md": [
+"compute-economics",
+"industry-business"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5002,6 +5032,33 @@
 "kv-reuse",
 "kv-compression"
 ],
+"inference-efficiency/2026-12-11-authoritykv.md": [
+"kv-eviction",
+"alignment-safety"
+],
+"inference-efficiency/2026-12-11-knack.md": [
+"distillation",
+"serving-systems"
+],
+"inference-efficiency/2026-12-11-mintzero-multilora.md": [
+"training-efficiency",
+"serving-systems"
+],
+"inference-efficiency/2026-12-11-mixloop.md": [
+"serving-systems",
+"architectures"
+],
+"inference-efficiency/2026-12-11-moe-routing-predictability.md": [
+"moe-routing",
+"serving-systems"
+],
+"inference-efficiency/2026-12-11-proofkv.md": [
+"context-compression",
+"kv-eviction"
+],
+"inference-efficiency/2026-12-11-refmem.md": [
+"kv-eviction"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -5967,6 +6024,10 @@
 "llms-foundation-models/2026-12-10-looped-transformers-scale-up.md": [
 "architectures"
 ],
+"llms-foundation-models/2026-12-11-looped-700b-mimimo.md": [
+"architectures",
+"frontier-models"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6585,6 +6646,10 @@
 "responsible-ai/2026-12-10-pretraining-misalignment-agent-governance.md": [
 "alignment-safety",
 "scaling-laws"
+],
+"responsible-ai/2026-12-11-anthropic-risk-update.md": [
+"alignment-safety",
+"governance-policy"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",

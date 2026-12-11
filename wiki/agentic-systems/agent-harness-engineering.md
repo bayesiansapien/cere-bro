@@ -992,3 +992,8 @@ Cost evidence: a [minimal-change instruction](2026-12-08-over-engineering-minima
 ## Update 2026-12-10
 
 XON's study of a production coding agent (504 multi-turn sessions) found fixed optimizations cut a 12-turn session 51% on Opus 5.5, and a small decision model that routes to Sonnet finished a benchmark 65% cheaper than Claude Code on Opus. Single-turn gains of 40-61% fell to noise over full sessions. Anthropic's 12-08 playbook reports verification rituals (+23% cost) and a reviewer on every tool call (+89%) adding cost without accuracy. [Summary](2026-12-10-where-the-tokens-go.md)
+
+
+## Update 2026-12-11
+
+[MiniMax Code](2026-12-11-minimax-code.md): one checkpoint, eight harnesses, nearly 3x token cost spread; frozen prefix windows cut uncached input 95.9%. [Harness shifts safety](2026-12-11-harness-shifts-safety.md): up to 46 points. [Self-improvement limits](2026-12-11-self-improvement-limits.md): harness-editing gains do not compound across generations.
