@@ -2549,3 +2549,9 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-11] ingest | Xiaomi loops a 700B model (MiMiMo) | paper
 ## [2026-12-11] ingest | Anthropic raises two risk ratings and delays pretraining | article
 ## [2026-12-11] ingest | MFlashKV systems paper (gap-fill) | paper
+## [2026-12-12] ingest | KTransformers-FineTune | paper
+## [2026-12-12] ingest | EffiMem and EfficientStream | paper
+## [2026-12-12] ingest | Perdura and SearchEvo | paper
+## [2026-12-12] ingest | WeaveLayer (via X summary) | social
+## [2026-12-12] ingest | GPT-6.3 Astra | lab release
+## [2026-12-12] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit (no OAuth), linkedin, youtube, venturebeat; kurate ranking degenerate

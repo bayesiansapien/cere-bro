@@ -997,3 +997,7 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 ## Update 2026-12-11
 
 [MiniMax Code](2026-12-11-minimax-code.md): one checkpoint, eight harnesses, nearly 3x token cost spread; frozen prefix windows cut uncached input 95.9%. [Harness shifts safety](2026-12-11-harness-shifts-safety.md): up to 46 points. [Self-improvement limits](2026-12-11-self-improvement-limits.md): harness-editing gains do not compound across generations.
+
+## Update 2026-12-12
+
+[Perdura and SearchEvo](2026-12-12-perdura-searchevo-harness-state.md): Perdura keeps task state in the runtime and shows the model a projection, landing on the score-cost frontier in 7 of 8 settings (11 to 38% cheaper at equal score). SearchEvo evolves a search agent's harness behind three locked evaluation layers. Same direction as Freehand (12-03) and Anthropic's anti-patterns post (12-08): structure written for older models is a token tax on newer ones. Mini-Frontier-Lab (Meta FAIR) adds a gap: the best agent reaches the expert bar on 3.4% of open-ended research tasks, partly because it reruns the same idea about five times as often as it switches.

@@ -32,7 +32,7 @@ flowchart LR
 
 ## Relation to the wiki
 - Continues the KV eviction thread from RefMem and AuthorityKV (12-11 digest): eviction as a repeated, priced decision.
-- Hybrid-model detail (evict from attention layers only, leave state-space layers) connects to [KV cache](../inference-efficiency/) work on hybrid architectures.
+- Hybrid-model detail (evict from attention layers only, leave state-space layers) connects to [KV eviction](2026-05-12-make-each-token-count-kv-eviction.md) work on hybrid architectures.
 - Both are agent-memory papers first; neither tests a safety failure like AuthorityKV's instruction flip.
 
 **Research angle.** Disk-backed KV for streams raises the same question as MFlashKV (12-11): what is the break-even between re-encoding and an SSD read as context grows?
