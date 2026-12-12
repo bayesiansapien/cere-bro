@@ -1627,6 +1627,10 @@
 "self-improving-harness",
 "multi-agent"
 ],
+"agentic-systems/2026-12-12-perdura-searchevo-harness-state.md": [
+"harness-engineering",
+"self-improving-harness"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2013,6 +2017,11 @@
 "ai-industry/2026-12-11-state-of-ai-usage.md": [
 "llm-routing",
 "kv-reuse",
+"industry-business"
+],
+"ai-industry/2026-12-12-gpt-6-3-astra.md": [
+"frontier-models",
+"agent-cost",
 "industry-business"
 ],
 "ai-routing/2026-04-17-tracer-llm-routing.md": [
@@ -3017,6 +3026,10 @@
 "hardware/2026-12-11-nvidia-rent-not-sell.md": [
 "compute-economics",
 "industry-business"
+],
+"hardware/2026-12-12-weavelayer-agent-built-inference.md": [
+"serving-systems",
+"harness-engineering"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5058,6 +5071,15 @@
 ],
 "inference-efficiency/2026-12-11-refmem.md": [
 "kv-eviction"
+],
+"inference-efficiency/2026-12-12-effimem-efficientstream-kv-cost.md": [
+"kv-eviction",
+"kv-reuse",
+"context-compression"
+],
+"inference-efficiency/2026-12-12-ktransformers-finetune.md": [
+"training-efficiency",
+"accelerators"
 ],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
