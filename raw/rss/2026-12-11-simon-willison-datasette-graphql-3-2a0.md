@@ -1,0 +1,22 @@
+---
+source: farmer/rss
+feed: simon-willison
+farmed: 2026-12-12T17:23:52.009659+00:00
+title: datasette-graphql 3.2a0
+url: https://simonwillison.net/2026/Dec/11/datasette-graphql/
+published: 2026-12-11
+author: 
+---
+
+# datasette-graphql 3.2a0
+
+<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette-graphql/releases/tag/3.2a0">datasette-graphql 3.2a0</a></p>
+        <blockquote>
+<ul>
+<li>Optional integration with <a href="https://agent.datasette.io/">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href="https://github.com/simonw/datasette-graphql/pull/110">#110</a></li>
+</ul>
+</blockquote>
+<p>Demonstrated in <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">my latest advent video</a>.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/graphql">graphql</a></p>
