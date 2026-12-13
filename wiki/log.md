@@ -2555,3 +2555,9 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-12] ingest | WeaveLayer (via X summary) | social
 ## [2026-12-12] ingest | GPT-6.3 Astra | lab release
 ## [2026-12-12] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit (no OAuth), linkedin, youtube, venturebeat; kurate ranking degenerate
+## [2026-12-13] ingest | CUDA kernel safety audit | social
+## [2026-12-13] ingest | Qwen4 token cuts and looped adapters | social
+## [2026-12-13] ingest | GPT-6.3 Astra system card | rss
+## [2026-12-13] ingest | Datacenter labor and neocloud renting | newsletter
+## [2026-12-13] ingest | Harness cost and agent token traffic | social
+## [2026-12-13] digest | daily digest, social-stream morning, media zone finalized | gaps: labs stale, venturebeat blocked, reddit and linkedin empty, no bookmarks, kurate degenerate; HF had nothing new

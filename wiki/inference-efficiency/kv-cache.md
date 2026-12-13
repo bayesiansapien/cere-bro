@@ -1002,3 +1002,5 @@ The MFlashKV systems paper ([page](2026-12-08-msa2-mflashkv-ssd-kv-cache.md), 12
 ## Update 2026-12-12
 
 [EffiMem and EfficientStream](2026-12-12-effimem-efficientstream-kv-cost.md): history priced as a resource. EffiMem picks per-item fidelity and rewrite boundaries together (61 to 87% less execution time), EfficientStream evicts old chunks from attention layers only in hybrid models and parks them on disk (2.6x faster than rebuilding context). Third paper in two days, after RefMem and MFlashKV (12-11), treating eviction as a repeated scheduling decision.
+
+**2026-12-13 update:** OpenRouter data (via X) shows agent keys at 8.3x human token volume with over 90% of input read from cache, making cache-read pricing central to agent serving ([summary](../agentic-systems/2026-12-13-harness-cost-and-agent-token-traffic.md)).

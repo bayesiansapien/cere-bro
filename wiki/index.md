@@ -2628,3 +2628,8 @@ Catalog of all pages. Updated on every ingest.
 - [Perdura and SearchEvo: where the harness keeps state](agentic-systems/2026-12-12-perdura-searchevo-harness-state.md): Runtime-held state cuts cost 11 to 38%; a locked-evaluator harness evolves search agents.
 - [WeaveLayer: an inference engine built by coding agents](hardware/2026-12-12-weavelayer-agent-built-inference.md): NVIDIA paper claims +144% over vLLM on GB300 with one engineer directing agents (via social summary).
 - [GPT-6.3 Astra: the cost-per-task release](ai-industry/2026-12-12-gpt-6-3-astra.md): $4.40 versus $49.98 per task on Terminal-Bench 4.1, direct audio and video, 24-hour persistent mode.
+- [AI-written CUDA kernels pass tests but are unsafe](inference-efficiency/2026-12-13-cuda-kernel-safety-audit.md) — 5.9% of passing kernels had memory/thread bugs; safety gate costs 14% speed
+- [Qwen4-35B-A3B token cuts and looped adapters](inference-efficiency/2026-12-13-qwen4-token-cuts-and-looped-adapters.md) — trims, 16 experts, looped layers cut thinking tokens about half
+- [GPT-6.3 Astra system card](ai-industry/2026-12-13-astra-system-card-warnings.md) — exploit success 90%, ignored warnings 29%
+- [Datacenter labor and neocloud renting](hardware/2026-12-13-datacenter-labor-and-neocloud-renting.md) — SemiAnalysis labor model, Nvidia renting
+- [Harness cost and agent token traffic](agentic-systems/2026-12-13-harness-cost-and-agent-token-traffic.md) — 6.2x plain-agent cost, OpenRouter 8.3x agent tokens

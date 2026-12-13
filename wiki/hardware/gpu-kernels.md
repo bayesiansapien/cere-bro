@@ -498,3 +498,5 @@ Armil: agent-optimized serving stack, 10.17x throughput across 11 versions, only
 ## Update 2026-12-11
 
 [MintZero](../inference-efficiency/2026-12-11-mintzero-multilora.md): collective-free multi-LoRA training, up to 5.58x over FSDP2.
+
+**2026-12-13 update:** an NVIDIA audit found 5.9% of AI-written kernels that passed tests had memory or thread-safety bugs; per-round safety checks cut unsafe output 17 to 2 of 157 at a 14% speed cost ([summary](../inference-efficiency/2026-12-13-cuda-kernel-safety-audit.md)).
