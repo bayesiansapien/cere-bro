@@ -2633,3 +2633,6 @@ Catalog of all pages. Updated on every ingest.
 - [GPT-6.3 Astra system card](ai-industry/2026-12-13-astra-system-card-warnings.md) — exploit success 90%, ignored warnings 29%
 - [Datacenter labor and neocloud renting](hardware/2026-12-13-datacenter-labor-and-neocloud-renting.md) — SemiAnalysis labor model, Nvidia renting
 - [Harness cost and agent token traffic](agentic-systems/2026-12-13-harness-cost-and-agent-token-traffic.md) — 6.2x plain-agent cost, OpenRouter 8.3x agent tokens
+- [Activation Contexts](inference-efficiency/2026-12-14-activation-contexts.md) — latent channel from harness to frozen LLM, 9-19x fewer tokens
+- [Agent persistence, research and rule evals](agentic-systems/2026-12-14-agents-persistence-research-and-rules.md) — 3.4% expert-target rate, sequential-session drift, 38-53% rule adherence
+- [Two-speed memory supercycle](hardware/2026-12-14-two-speed-memory-supercycle.md) — DRAM tight, NAND prices falling, Broadcom $125B

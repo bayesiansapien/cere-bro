@@ -2561,3 +2561,6 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-13] ingest | Datacenter labor and neocloud renting | newsletter
 ## [2026-12-13] ingest | Harness cost and agent token traffic | social
 ## [2026-12-13] digest | daily digest, social-stream morning, media zone finalized | gaps: labs stale, venturebeat blocked, reddit and linkedin empty, no bookmarks, kurate degenerate; HF had nothing new
+## [2026-12-14] ingest | Activation Contexts | social + DAIR
+## [2026-12-14] ingest | Agent persistence, research and rule evals | social
+## [2026-12-14] ingest | Two-speed memory supercycle | newsletter
