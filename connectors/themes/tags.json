@@ -1635,6 +1635,10 @@
 "agent-cost",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-14-agents-persistence-research-and-rules.md": [
+"agent-evals",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -3042,6 +3046,10 @@
 "hardware/2026-12-13-datacenter-labor-and-neocloud-renting.md": [
 "compute-economics",
 "industry-business"
+],
+"hardware/2026-12-14-two-speed-memory-supercycle.md": [
+"memory-supply",
+"compute-economics"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5101,6 +5109,11 @@
 "test-time-compute",
 "moe-routing",
 "architectures"
+],
+"inference-efficiency/2026-12-14-activation-contexts.md": [
+"context-compression",
+"kv-reuse",
+"agent-cost"
 ],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
