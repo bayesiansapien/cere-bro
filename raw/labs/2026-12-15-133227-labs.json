@@ -1,0 +1,37 @@
+{
+ "captured": "2026-12-15T13:32:27.015752",
+ "errors": [
+  "Thinking Machines: feed returned no entries (HTTP 404)",
+  "Anthropic System Cards: no post links matched (layout change?)",
+  "Claude Blog: no post links matched (layout change?)",
+  "xAI News: no post links matched (layout change?)",
+  "DeepSeek News: HTTP 404"
+ ],
+ "items": [
+  {
+   "lab": "HF tencent",
+   "source": "hf",
+   "title": "tencent/LIVoice-Simul-4B",
+   "url": "https://huggingface.co/tencent/LIVoice-Simul-4B",
+   "published": "2026-12-14T11:42:36+00:00",
+   "uid": "hf:tencent/LIVoice-Simul-4B",
+   "card_url": "https://huggingface.co/tencent/LIVoice-Simul-4B/raw/main/README.md",
+   "tags": [
+    "onnx",
+    "safetensors",
+    "streaming_si",
+    "simultaneous-translation",
+    "speech-to-speech-translation",
+    "streaming",
+    "audio-to-audio",
+    "multilingual",
+    "zh",
+    "en",
+    "ja",
+    "ko"
+   ],
+   "content": "",
+   "kind": "model_release"
+  }
+ ]
+}
