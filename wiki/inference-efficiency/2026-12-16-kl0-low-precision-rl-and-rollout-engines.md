@@ -29,4 +29,4 @@
 - **New angle:** many RL stabilizers (clipping, importance sampling, token or sequence filtering, MoE routing replay) may compensate for kernel mismatch, not for RL itself. KL0 makes that testable.
 - Related: [GPU kernels](../hardware/gpu-kernels.md).
 
-Sources: [feed capture](../../raw/twitter/feed/2026-12-15-evening-230005-ranked.json), [labs](../../raw/labs/2026-12-15-012722-labs.md), [HF](../../raw/huggingface/2026-12-15-stochastic-rounding-enables-end-to-end-low-precision-asynchron.md).
+Sources: [feed capture](../../raw/twitter/feed/2026-12-15-evening-230005-ranked.json), [labs](../../raw/labs/2026-12-15-012722-labs.md), [HF](../../raw/huggingface/2026-12-15-stochastic-rounding-enables-end-to-end-low-precision-asynchr.md).

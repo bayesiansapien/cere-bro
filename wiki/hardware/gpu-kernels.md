@@ -2,6 +2,10 @@
 
 How AI computations are mapped to the specific instruction sets and memory hierarchies of GPU and accelerator hardware. Kernel optimization determines how efficiently a model actually runs — the gap between theoretical peak FLOPS and real throughput.
 
+## 2026-12-16: agent-written kernels get hardware-grounded metrics
+
+Dragstrip (2612.21036) shows pass rate hides usable speed: the top four agent configurations pass 95 to 97% of 258 OpenMP-to-CUDA ports but reach 10x on only 29 to 59%. Gimlet's Beyond Speedups (2612.15895) argues for scoring kernels as a fraction of speed-of-light, since a fused Conv3D kernel 4.6x faster than bf16 reached 4% of it. Infrathon (2611.11995) shows 24-hour agent runs keep improving and rankings change with budget. Related: [the 12-16 summary](../agentic-systems/2026-12-16-agents-optimizing-gpu-code-infrathon-dragstrip.md).
+
 ## 2026-09-17: the softmax becomes the critical path, which is what success at quantizing the matmuls looks like
 
 **[VC-Attention (09-17)](../inference-efficiency/2026-09-17-vc-attention-low-bit-value-smoothing.md)** (arxiv 2609.15810) contains a hardware observation that generalizes well past its video-diffusion setting. **Low-bit Tensor Cores accelerate only the two matrix multiplications in attention.** The softmax between them still needs a high-precision exponential and a conversion of the resulting probabilities into a low-bit format, both scalar operations. Once the matmuls have been quantized successfully, that scalar stage becomes the **longest stage in the pipeline** on datacenter GPUs. Their fix, **ExpCast-FP8**, maps log-domain scores directly to E4M3 probability codes with a single fused multiply-add, removing both the FP32 exponential and the format conversion.

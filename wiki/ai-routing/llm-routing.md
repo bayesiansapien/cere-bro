@@ -1109,3 +1109,7 @@ Three types of cost-aware routing (marginal-cost, per-query budget, shared budge
 ## Update 2026-12-11
 
 [Knack](../inference-efficiency/2026-12-11-knack.md): a 0.8B model learns online from a 27B teacher and averages above it on fixed-option tasks at 69x speed. [LLM Gateway data](../ai-industry/2026-12-11-state-of-ai-usage.md): 88% of input tokens are cache reads.
+
+## Update 2026-12-16
+
+**Routing split in two on the same day.** Perplexity reported that a strong model delegating subtasks to a cheap one (Gemini 4 Neon plus DeepSeek V4.1-Flash) scored 53.1% at $3.32 per task, matching Gemini alone at 53% and $6.32, while OpenRouter's Auto Router and TypeSafe's router on the same two models scored about 41% at about $7. Anthropic shipped Claude Enterprise Auto (beta), which picks Haiku, Sonnet or Opus and the reasoning effort from the first message, and CG-DIS reported prompt routers gain under 0.6 points over random for same-family models and replaced them with a confidence gate. Decision models (one-pass option scoring) reached frontier quality from Google (Gemini Decision 2, $0.10 per million input tokens) and NVIDIA (Nemotron 3.5 Decision, about 18 ms). Open question: nobody has compared delegation, production auto-routers and confidence gating on one benchmark. See [the 12-16 summary](2026-12-16-delegation-beats-routers-and-decision-models-go-frontier.md).

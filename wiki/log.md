@@ -2564,3 +2564,11 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-14] ingest | Activation Contexts | social + DAIR
 ## [2026-12-14] ingest | Agent persistence, research and rule evals | social
 ## [2026-12-14] ingest | Two-speed memory supercycle | newsletter
+## [2026-12-16] ingest | Delegation beats routers, Claude Auto, decision models go frontier | rss + labs + hf
+## [2026-12-16] ingest | Async Attention, BCA, LoopServe | hf + social
+## [2026-12-16] ingest | KL0, low-precision RL, rollout engines | social + hf + labs
+## [2026-12-16] ingest | Agents optimizing GPU code (Infrathon, Dragstrip) | hf + dair + social
+## [2026-12-16] ingest | DeepSeek-V4.1-Flash-1214 | labs
+## [2026-12-16] ingest | OpenAI Skydive | labs + newsletter
+## [2026-12-16] ingest | Nvidia China halt, rental plan, HBM repricing | rss + social
+## [2026-12-16] digest | daily digest (covers two US days, no 12-15 digest existed), social-stream morning, media zone | gaps: reddit empty, bookmarks 0, linkedin near-empty, morning X slot empty (feed used), venturebeat blocked, kurate degenerate

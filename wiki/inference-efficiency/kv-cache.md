@@ -1,5 +1,9 @@
 # KV Cache
 
+## Addendum, 2026-12-16: three ways to change what the cache holds or when it is read
+
+Async Attention (2612.13771) uses attention outputs one step late so the cache read overlaps later layers: 1.9 to 4.9x (dense GPU), 3.3 to 7.5x (sparse GPU) and at least 52 to 124x (sparse CPU) faster attention decode for 0.3 points of accuracy. Meta's BCA (2612.22625) lets cached keys absorb later context with an append-only cache, with full attention needing 15 to 26% more compute to match its loss. LoopServe serves looped models at 77 to 90% active GPU time, and OpKV shows deleting and quantizing a cache entry are different decisions (about 18x visual-KV compression at 95.67 to 101.97% success). With Activation Contexts (12-14) this makes three results in a week that restructure the cache instead of shrinking it. Infrathon also reports an agent lifting KV compression from 6.82x to 19.86x over a human codec. See [the 12-16 summary](2026-12-16-async-attention-bca-loopserve.md).
+
 ## Addendum, 2026-12-09: a second way to bound the cache, and the cache as a routing target
 
 **Amazon Ergo (served by NVIDIA, [summary](2026-12-09-ergo-vera-rubin-serving.md)) bounds the KV cache by architecture, where MiniMax M4 (12-08) bounded it by placement.** Three of Ergo's 64 layers in every four use a 512-token window, so only 16 layers keep a full-context cache. NVIDIA then adds a GPU and host-memory tier and Dynamo KV-aware routing (send each request to the worker already holding its context). The pattern from 09-12 holds: the frontier is placement and routing, not only compression. Neither Ergo nor MiniMax is compared against the other, so quality at 1M tokens is the open question. All throughput figures are NVIDIA's. **Also today:** [LoopMax](2026-12-09-loopmax-looped-speculative-decoding.md) drafts from a looped model's final-loop cache, the third paper in two weeks (after Final-Loop Mixtures and MoLT) to treat that cache as a shared asset.

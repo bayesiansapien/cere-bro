@@ -2636,3 +2636,10 @@ Catalog of all pages. Updated on every ingest.
 - [Activation Contexts](inference-efficiency/2026-12-14-activation-contexts.md) — latent channel from harness to frozen LLM, 9-19x fewer tokens
 - [Agent persistence, research and rule evals](agentic-systems/2026-12-14-agents-persistence-research-and-rules.md) — 3.4% expert-target rate, sequential-session drift, 38-53% rule adherence
 - [Two-speed memory supercycle](hardware/2026-12-14-two-speed-memory-supercycle.md) — DRAM tight, NAND prices falling, Broadcom $125B
+- [Delegation beats routers, Claude Auto, decision models go frontier](ai-routing/2026-12-16-delegation-beats-routers-and-decision-models-go-frontier.md) — Perplexity 53.1% at $3.32 vs routers 41%, Claude Enterprise Auto, CG-DIS, Gemini Decision 2
+- [Async Attention, BCA and LoopServe](inference-efficiency/2026-12-16-async-attention-bca-loopserve.md) — delayed attention 1.9-124x faster decode, append-only bidirectional cache, looped-model serving
+- [KL0, low-precision RL and rollout engines](inference-efficiency/2026-12-16-kl0-low-precision-rl-and-rollout-engines.md) — bitwise trainer/sampler parity, stochastic rounding for 4-bit RL, MLPerf RL rollout
+- [Agents optimizing GPU code](agentic-systems/2026-12-16-agents-optimizing-gpu-code-infrathon-dragstrip.md) — KV compression 6.82x to 19.86x, pass rate vs usable speedup
+- [DeepSeek-V4.1-Flash-1214](llms-foundation-models/2026-12-16-deepseek-v41-flash-1214.md) — open 550B MoE, Terminal-Bench 4.1 39.2 to 61.1, parallel tool calls
+- [OpenAI Skydive](agentic-systems/2026-12-16-openai-skydive-voice-computer-use.md) — voice computer use 10x+ faster, hours-per-week pricing
+- [Nvidia China halt, rental plan, HBM repricing](hardware/2026-12-16-nvidia-china-halt-rental-and-hbm-repricing.md) — four compliant chips paused, HBM contracts to roughly double

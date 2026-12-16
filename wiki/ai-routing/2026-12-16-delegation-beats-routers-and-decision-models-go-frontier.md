@@ -28,7 +28,7 @@
 
 ## How this relates to the wiki
 
-- **Confirms** the [three types of cost-aware routing](2026-12-10-three-types-cost-aware-routing.md) split: Perplexity's result is the "delegation inside the task" type beating the "dispatch per query" type.
+- **Extends** the [three types of cost-aware routing (12-10)](2026-12-10-three-types-cost-aware-routing.md), which showed two routers with the same quality-versus-cost curve behave differently under different kinds of budget. That paper only covers dispatching a query to one model. Perplexity adds a different structure, delegation inside a task, and reports it beating dispatch.
 - **Extends** [decision models, rerankers and the shared offset](2026-12-03-decision-models-rerankers-shared-offset.md) and [the 11-14 decision-model reliability result](2026-11-14-decision-models-reliability-depth-roles.md): decision models are now sold at frontier quality with the escalation use case named in the vendor posts.
 - **Tension, open:** the Claude Auto router is exactly the per-query dispatch Perplexity says loses, and CG-DIS says prompt features barely beat random for same-family pairs. Anthropic's Auto routes across tiers where the prompt does carry signal (grammar fix versus multi-step), so the claims may not conflict. Nobody has run Auto against delegation.
 - Concept page: [LLM routing](llm-routing.md).

@@ -6,6 +6,10 @@ Quantization is storing and computing a model's numbers at reduced precision: 16
 
 ---
 
+## 2026-12-16: low precision enters the RL training loop
+
+Stochastic rounding at each weight sync (2612.18291) lets RL post-training run end to end in NVFP4 and MXFP8: Inkling 2 Mini matches 16-bit training on held-out agentic terminal tasks with 2.75x less rollout weight memory and about 2x faster decode, because round-to-nearest erases small RL updates at 4 bits. Tinker's KL0 (identical trainer and sampler numerics) is the companion fix for kernel mismatch. Red Hat shipped Qwen4-35B-A3B in MXFP4xFP8 (Hopper, about 44% smaller on disk) and NVFP4 (Blackwell) builds, near-lossless against BF16. See [the 12-16 summary](2026-12-16-kl0-low-precision-rl-and-rollout-engines.md).
+
 ## 2026-09-17: the error budget inside an attention kernel gets measured, and it was on the value side the whole time
 
 **[VC-Attention (09-17)](2026-09-17-vc-attention-low-bit-value-smoothing.md)** (arxiv 2609.15810, MIT / Nunchux AI / CMU / Berkeley / Stanford, with Song Han) does the decomposition that two years of low-bit attention work skipped. Every prior method in this family (INT-FlashAttention, the SageAttention line, FlashAttention-3) attacks outliers in the **query and key** matrices with channel centering, scaling or Hadamard rotation. VC-Attention measures what is left afterwards and finds that on Wan2.2 the **value** term accounts for roughly **82% of the remaining output error**. The field optimized the smaller term.
