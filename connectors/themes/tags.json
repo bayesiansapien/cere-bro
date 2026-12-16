@@ -1639,6 +1639,16 @@
 "agent-evals",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-16-agents-optimizing-gpu-code-infrathon-dragstrip.md": [
+"gpu-kernels",
+"agent-evals",
+"kv-compression"
+],
+"agentic-systems/2026-12-16-openai-skydive-voice-computer-use.md": [
+"tool-use",
+"multimodal",
+"industry-business"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2483,6 +2493,11 @@
 "ai-routing/2026-12-10-three-types-cost-aware-routing.md": [
 "llm-routing"
 ],
+"ai-routing/2026-12-16-delegation-beats-routers-and-decision-models-go-frontier.md": [
+"agent-routing",
+"llm-routing",
+"industry-business"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -3050,6 +3065,11 @@
 "hardware/2026-12-14-two-speed-memory-supercycle.md": [
 "memory-supply",
 "compute-economics"
+],
+"hardware/2026-12-16-nvidia-china-halt-rental-and-hbm-repricing.md": [
+"memory-supply",
+"compute-economics",
+"fabs-semis"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5115,6 +5135,16 @@
 "kv-reuse",
 "agent-cost"
 ],
+"inference-efficiency/2026-12-16-async-attention-bca-loopserve.md": [
+"kv-eviction",
+"kv-compression",
+"serving-systems"
+],
+"inference-efficiency/2026-12-16-kl0-low-precision-rl-and-rollout-engines.md": [
+"training-efficiency",
+"quantization",
+"rl-post-training"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6083,6 +6113,10 @@
 "llms-foundation-models/2026-12-11-looped-700b-mimimo.md": [
 "architectures",
 "frontier-models"
+],
+"llms-foundation-models/2026-12-16-deepseek-v41-flash-1214.md": [
+"frontier-models",
+"tool-use"
 ],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
