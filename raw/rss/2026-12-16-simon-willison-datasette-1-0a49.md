@@ -1,0 +1,21 @@
+---
+source: farmer/rss
+feed: simon-willison
+farmed: 2026-12-17T05:05:08.738570+00:00
+title: "datasette 1.0a49"
+url: https://simonwillison.net/2026/Dec/16/datasette/
+published: 2026-12-16
+author: 
+---
+
+# datasette 1.0a49
+
+<p><strong>Release:</strong> <a href="https://github.com/simonw/datasette/releases/tag/1.0a49">datasette 1.0a49</a></p>
+        <p>I covered the biggest feature in this release in <a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">this advent video</a> a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.</p>
+<p>The release also features a new API explorer - <a href="https://latest.datasette.io/-/api">try that out here</a> - as well as an improved system for tracking and then debugging permission checks.</p>
+<p>Datasette tracks the 200 most recent permission checks that were performed, so users with the <code>permissions-debug</code> permission can debug permissions policies.</p>
+<p>This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible "edit" button or not.</p>
+<p>Datasette core now marks permission checks as "used" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new <a href="https://docs.datasette.io/en/latest/plugin_hooks.html#request-permission-checks-datasette-request-checks-status-code">request_permission_checks()</a> hook to take custom actions against the list of checks used during a request.</p>
+    
+    
+        <p>Tags: <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/annotated-release-notes">annotated-release-notes</a></p>
