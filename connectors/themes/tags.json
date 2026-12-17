@@ -3071,6 +3071,11 @@
 "compute-economics",
 "fabs-semis"
 ],
+"hardware/2026-12-17-chip-supply-and-compute-financing.md": [
+"fabs-semis",
+"compute-economics",
+"memory-supply"
+],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
 "training-efficiency"
@@ -5145,6 +5150,18 @@
 "quantization",
 "rl-post-training"
 ],
+"inference-efficiency/2026-12-17-delta-softmax-attention.md": [
+"kv-eviction",
+"architectures"
+],
+"inference-efficiency/2026-12-17-multi-teacher-on-policy-distillation.md": [
+"distillation",
+"rl-post-training"
+],
+"inference-efficiency/2026-12-17-serveroofline-and-infergen.md": [
+"serving-systems",
+"gpu-kernels"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6117,6 +6134,11 @@
 "llms-foundation-models/2026-12-16-deepseek-v41-flash-1214.md": [
 "frontier-models",
 "tool-use"
+],
+"llms-foundation-models/2026-12-17-looped-models-memory-and-pruning.md": [
+"architectures",
+"kv-compression",
+"pruning-sparsity"
 ],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
