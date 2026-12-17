@@ -2572,3 +2572,9 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-16] ingest | OpenAI Skydive | labs + newsletter
 ## [2026-12-16] ingest | Nvidia China halt, rental plan, HBM repricing | rss + social
 ## [2026-12-16] digest | daily digest (covers two US days, no 12-15 digest existed), social-stream morning, media zone | gaps: reddit empty, bookmarks 0, linkedin near-empty, morning X slot empty (feed used), venturebeat blocked, kurate degenerate
+## [2026-12-17] ingest | Looped models: shared KV cache and loop pruning | labs + social
+## [2026-12-17] ingest | Delta-Softmax Attention | hf
+## [2026-12-17] ingest | Multi-teacher on-policy distillation (Together) | labs
+## [2026-12-17] ingest | ServeRoofline and InferGen | hf
+## [2026-12-17] ingest | Chip supply and compute financing | rss + newsletter
+## [2026-12-17] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, bookmarks 0, linkedin no text, morning X slot empty (feed used), venturebeat blocked, kurate degenerate (all 1200), no alphaxiv overviews for Tier-1 papers

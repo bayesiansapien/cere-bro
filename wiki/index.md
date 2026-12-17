@@ -2643,3 +2643,8 @@ Catalog of all pages. Updated on every ingest.
 - [DeepSeek-V4.1-Flash-1214](llms-foundation-models/2026-12-16-deepseek-v41-flash-1214.md) — open 550B MoE, Terminal-Bench 4.1 39.2 to 61.1, parallel tool calls
 - [OpenAI Skydive](agentic-systems/2026-12-16-openai-skydive-voice-computer-use.md) — voice computer use 10x+ faster, hours-per-week pricing
 - [Nvidia China halt, rental plan, HBM repricing](hardware/2026-12-16-nvidia-china-halt-rental-and-hbm-repricing.md) — four compliant chips paused, HBM contracts to roughly double
+- [Looped models: shared KV and loop pruning](llms-foundation-models/2026-12-17-looped-models-memory-and-pruning.md) — IBM LPT 2-5x less context memory, CoreWeave late-loop pruning asymmetry
+- [Delta-Softmax Attention](inference-efficiency/2026-12-17-delta-softmax-attention.md) — key-selective KV erasure, 262K state 12x smaller
+- [Multi-teacher on-policy distillation (Together)](inference-efficiency/2026-12-17-multi-teacher-on-policy-distillation.md) — three experts to one student, $122, inherited reward hack
+- [ServeRoofline and InferGen](inference-efficiency/2026-12-17-serveroofline-and-infergen.md) — latency prediction under 7% error, model-agnostic inference compiler
+- [Chip supply and compute financing](hardware/2026-12-17-chip-supply-and-compute-financing.md) — TSMC Texas $22.6B, Apple-Micron $8.5B, SpaceX-Broadcom chip, Apollo/Goldman Nvidia financing

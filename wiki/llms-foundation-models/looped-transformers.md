@@ -233,3 +233,8 @@ Recurloop loops both within and across tokens (up to 2.39x FLOP efficiency). Sec
 ## Update 2026-12-11
 
 [MiMiMo 700B](2026-12-11-looped-700b-mimimo.md): expert-tied loop adds 0.74% parameters, matches +38% upcycling, 8.5 to 20.9 points over unlooped on agent tasks (not a shape-matched LoopTitan-style control). [MixLoop](../inference-efficiency/2026-12-11-mixloop.md): per-depth LoRA plus loop-level scheduling, up to 2.36x throughput. A vendor looped-Qwen4 adapter is live on vLLM/SGLang, unreplicated.
+
+
+## Update 2026-12-17
+
+IBM and Cornell's looped prediction transformer shares one KV cache across loops (loop 1 builds it, later loops read it plus a 64-token window): 2 to nearly 5x less context memory, perplexity still improving at 5 loops. CoreWeave's pruning study (secondhand) finds late loops are cheap to drop (about 0.1 points for the last 8 of 32) but skipping a block inside late loops costs up to 18.87 points. Berkeley adds speculation along loops. [Summary](2026-12-17-looped-models-memory-and-pruning.md)

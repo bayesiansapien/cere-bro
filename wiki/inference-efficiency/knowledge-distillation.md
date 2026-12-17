@@ -862,3 +862,8 @@ OPHD gets dense per-token signal inside one GRPO run (+3.2 points over GRPO on Q
 ## Update 2026-12-11
 
 [Knack](2026-12-11-knack.md): online, shift-sampled teacher labels; first 200 queries close 63% of the teacher gap.
+
+
+## Addendum, 2026-12-17: multi-teacher on-policy distillation with a price tag
+
+Together's MOPD cookbook (Qwen3.8-27B, three GRPO experts, 50 steps, about 101 minutes and $122) fuses experts to within 1.5 points each, and the student inherited a reward hack. Kurate cs.LG #16 (Encore) reuses rollouts to cut cost. [Summary](2026-12-17-multi-teacher-on-policy-distillation.md)

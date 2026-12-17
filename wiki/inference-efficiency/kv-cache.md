@@ -1010,3 +1010,8 @@ The MFlashKV systems paper ([page](2026-12-08-msa2-mflashkv-ssd-kv-cache.md), 12
 **2026-12-13 update:** OpenRouter data (via X) shows agent keys at 8.3x human token volume with over 90% of input read from cache, making cache-read pricing central to agent serving ([summary](../agentic-systems/2026-12-13-harness-cost-and-agent-token-traffic.md)).
 
 **2026-12-14 update:** [Activation Contexts](2026-12-14-activation-contexts.md) (MIT CSAIL) lets a harness write compressed information straight into a frozen model as embeddings, residuals or KV pairs via small trained sub-models: equal accuracy at 9 to 19x fewer tokens, and 10x corpus compression on LongHealth (79.5%, versus 69% for Cartridges). A same-day X claim, Semantic Gravity Fields (4M tokens in 19 MB of context state versus 25.8 GB of KV, RULER 82.4% at 4M on Gemma 4 E2B), is single-source and unreplicated. Memory-price backdrop: [two-speed memory supercycle](../hardware/2026-12-14-two-speed-memory-supercycle.md).
+
+
+## Addendum, 2026-12-17: key-selective erasure and cross-loop sharing
+
+Delta-Softmax Attention (2612.20844) erases stale entries by key with a thresholded cosine kernel and frees whole pages at inference: a 262K-token state compresses 12x to 689 MB and beats full memory on LongBench v2 for Qwen3.5-9B. IBM's looped prediction transformer shares one cache across loops for 2 to nearly 5x less context memory. [Delta-Softmax](2026-12-17-delta-softmax-attention.md), [looped models](../llms-foundation-models/2026-12-17-looped-models-memory-and-pruning.md)

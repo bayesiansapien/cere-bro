@@ -193,3 +193,8 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 ## Update 2026-12-11
 
 [Meta autoresearch study](2026-12-11-self-improvement-limits.md): a single tuned agent is usually most compute-efficient; speedup follows a power law in agent count.
+
+
+## Addendum, 2026-12-17: echo
+
+"More Agents, More Echo" (2612.24280, HF + posted by dair_ai on X): adding agents lowers accuracy when shared facts outvote the one agent holding the decisive fact. An 8-byte fingerprint back-channel raised Gemma from 30.0% to 93.8% with fewer tokens, and with 17 agents stayed above 91% while the default fell to 10.2%. CertMem (2612.24625) is the memory-side companion: return a value only if it holds in every preferred repair of conflicting facts.
