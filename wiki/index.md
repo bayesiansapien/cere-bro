@@ -2648,3 +2648,7 @@ Catalog of all pages. Updated on every ingest.
 - [Multi-teacher on-policy distillation (Together)](inference-efficiency/2026-12-17-multi-teacher-on-policy-distillation.md) — three experts to one student, $122, inherited reward hack
 - [ServeRoofline and InferGen](inference-efficiency/2026-12-17-serveroofline-and-infergen.md) — latency prediction under 7% error, model-agnostic inference compiler
 - [Chip supply and compute financing](hardware/2026-12-17-chip-supply-and-compute-financing.md) — TSMC Texas $22.6B, Apple-Micron $8.5B, SpaceX-Broadcom chip, Apollo/Goldman Nvidia financing
+- [Mistral 5 Nano and Flash](llms-foundation-models/2026-12-18-mistral-5-nano-flash.md) — open-weight MoE previews, Nano 6.7B active on one H100, 1M context
+- [Micron HBM sold out and Nvidia rev share](hardware/2026-12-18-micron-hbm-sold-out-and-nvidia-rev-share.md) — record quarter, 2027 HBM sold out, China contract pullback
+- [ScaleShift NVFP4 KV decode](inference-efficiency/2026-12-18-scaleshift-nvfp4-kv-decode.md) — 4-bit KV cache decode kernel, up to 1.50x on B200
+- [NavRSI and BOXBOX](agentic-systems/2026-12-18-navrsi-boxbox-cost-aware-harness.md) — self-improving harnesses scored on tokens and tool calls

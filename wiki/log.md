@@ -2578,3 +2578,8 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-17] ingest | ServeRoofline and InferGen | hf
 ## [2026-12-17] ingest | Chip supply and compute financing | rss + newsletter
 ## [2026-12-17] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, bookmarks 0, linkedin no text, morning X slot empty (feed used), venturebeat blocked, kurate degenerate (all 1200), no alphaxiv overviews for Tier-1 papers
+## [2026-12-18] ingest | Mistral 5 Nano and Flash | labs
+## [2026-12-18] ingest | Micron HBM sold out and Nvidia revenue share | x-feed + rss
+## [2026-12-18] ingest | ScaleShift NVFP4 KV decode | x-feed
+## [2026-12-18] ingest | NavRSI and BOXBOX cost-aware harnesses | hf + x-feed
+## [2026-12-18] digest | daily digest, social-stream morning, media zone finalized | gaps: morning X slot 0 tweets (feed used), bookmarks 0, reddit empty, youtube no AI, linkedin no text, venturebeat-ai feed empty, kurate degenerate (all 1200), dair no new picks
