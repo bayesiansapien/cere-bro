@@ -1,5 +1,9 @@
 # Model Pruning and Sparsity
 
+## Addendum, 2026-12-19: pick blocks by surviving learning ability
+
+[ICL depth pruning](2026-12-19-icl-depth-pruning.md): the set of layers removed matters more than the published criterion.
+
 **Concept page.** Removing things and keeping the result working: weights, attention entries, activations, experts, and training samples. This page exists because the wiki accumulated a dozen sources touching pruning and sparsity across four months with no page to hold the pattern, while pruning sits in the reader's core attention set. Created 2026-08-30.
 
 **The one-line state of knowledge:** *sparsity is easy to find and hard to spend.* Nearly every study finds that importance is wildly non-uniform, so a large fraction of any given structure can go. What decides whether that finding turns into a speedup is entirely whether the surviving pattern is one the hardware can schedule, and most of the field's headline sparsity ratios are in patterns that cannot be.

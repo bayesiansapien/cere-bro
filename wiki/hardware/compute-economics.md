@@ -1,5 +1,9 @@
 # Compute Economics (GPU pricing, utilization, and the durability of a chip)
 
+## Addendum, 2026-12-19: debt, fabs and tokens per megawatt
+
+Reported: $17B chip debt package for Anthropic, TSMC $22.6B Texas campus, Samsung $133B, Huawei targeting 2M+ Ascend chips in 2027 (memory permitting), OpenAI Jalapeno at 17x Nvidia tokens per provisioned MW in a self-submitted run.
+
 **Concept page.** How AI compute is priced, rented, financed, and depreciated, and what that does to who can train a model. This page exists because the wiki accumulated five separate sources on GPU price formation in under two weeks and had nowhere to put the pattern.
 
 The one-line state of knowledge as of 2026-08-14: **compute has moved from a capacity market to a scarcity market, prices are being set by auction rather than by contract, and the incidence falls hardest on the smallest trainers.**

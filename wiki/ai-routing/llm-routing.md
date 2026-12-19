@@ -1,5 +1,9 @@
 # LLM Routing
 
+## Addendum, 2026-12-19: overflow routing can spread cache collapse
+
+[Thrashing](../inference-efficiency/2026-12-19-prefix-cache-thrashing.md): load-aware escape routing cascaded a surge across 4 replicas (13.7x median latency vs per-replica caps). [Gemini Helium](../llms-foundation-models/2026-12-19-gemini-helium.md) beats its larger sibling on many card scores at $1.25 vs $1.51 per Arena task, so tier rules must be re-measured per release. Weir (2612.28028) adapts test-time search budgets to load, up to 2x SLO attainment.
+
 Routing in LLM systems means deciding which model (or no model) should handle a given query — with the goal of minimizing cost while meeting quality requirements.
 
 ## 2026-09-19: the router's own cost went to zero, and it took the vendor with it

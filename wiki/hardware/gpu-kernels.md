@@ -1,5 +1,9 @@
 # GPU Kernels and Accelerator Optimization
 
+## Addendum, 2026-12-19: model-written kernels
+
+[OpenAI x Etched](2026-12-19-openai-etched-model-written-kernels.md): 97% of roofline for a Kimi-K3 MLA kernel in 28 hours on an unseen architecture. Vendor-run, no absolute numbers. Anthropic is separately limiting its new models' kernel skill.
+
 How AI computations are mapped to the specific instruction sets and memory hierarchies of GPU and accelerator hardware. Kernel optimization determines how efficiently a model actually runs — the gap between theoretical peak FLOPS and real throughput.
 
 ## 2026-12-16: agent-written kernels get hardware-grounded metrics

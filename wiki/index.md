@@ -2652,3 +2652,18 @@ Catalog of all pages. Updated on every ingest.
 - [Micron HBM sold out and Nvidia rev share](hardware/2026-12-18-micron-hbm-sold-out-and-nvidia-rev-share.md) — record quarter, 2027 HBM sold out, China contract pullback
 - [ScaleShift NVFP4 KV decode](inference-efficiency/2026-12-18-scaleshift-nvfp4-kv-decode.md) — 4-bit KV cache decode kernel, up to 1.50x on B200
 - [NavRSI and BOXBOX](agentic-systems/2026-12-18-navrsi-boxbox-cost-aware-harness.md) — self-improving harnesses scored on tokens and tool calls
+
+## 2026-12-19
+
+- [2026-12-19-prefix-cache-thrashing](inference-efficiency/2026-12-19-prefix-cache-thrashing.md): Agent surges can thrash the prefix cache permanently; session caps fix it
+- [2026-12-19-communitykv-token-graph](inference-efficiency/2026-12-19-communitykv-token-graph.md): Graph-grouped sparse KV reads, 1.55x to 1.71x faster
+- [2026-12-19-espa-hierarchical-expert-cache](inference-efficiency/2026-12-19-espa-hierarchical-expert-cache.md): 1.6T MoE on a laptop via hierarchical expert caching
+- [2026-12-19-encore-depth-mopd-distillation](inference-efficiency/2026-12-19-encore-depth-mopd-distillation.md): Rollout reuse and depth-wise multi-teacher distillation
+- [2026-12-19-icl-depth-pruning](inference-efficiency/2026-12-19-icl-depth-pruning.md): Depth pruning scored by surviving in-context learning
+- [2026-12-19-openai-etched-model-written-kernels](hardware/2026-12-19-openai-etched-model-written-kernels.md): Models write near-roofline kernels for unseen chip
+- [2026-12-19-anthropic-pretraining-research-blocks](responsible-ai/2026-12-19-anthropic-pretraining-research-blocks.md): Anthropic blocks LLM pretraining research from next Opus
+- [2026-12-19-gemini-helium](llms-foundation-models/2026-12-19-gemini-helium.md): Cheaper Gemini, bio and cyber thresholds not ruled out
+- [2026-12-19-muse-glimmer-cascade3-intellect4](llms-foundation-models/2026-12-19-muse-glimmer-cascade3-intellect4.md): Three open agentic releases
+- [2026-12-19-digital-world-models-cloud](llms-foundation-models/2026-12-19-digital-world-models-cloud.md): Tiny cloud world models beat large forecasters
+- [2026-12-19-compaction-livelock-single-vs-multi-agent](agentic-systems/2026-12-19-compaction-livelock-single-vs-multi-agent.md): Compaction livelock, single vs multi-agent, unchecked state
+- [Daily digest 2026-12-19](daily-digest/2026-12/2026-12-19.md): cache reuse, model-written kernels, research blocks

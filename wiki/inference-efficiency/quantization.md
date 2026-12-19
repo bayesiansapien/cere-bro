@@ -1,5 +1,9 @@
 # Quantization
 
+## Addendum, 2026-12-19: 4-bit reasoning models think longer
+
+A Huawei paper (secondhand, via X) reports 4-bit Qwen3.6-27B writing 40% more tokens on GPQA because the stop-thinking token gets buried; forcing it at a budget cut output 23.6%. Measure tokens per answer, not only tokens per second.
+
 *Concept page. Created 2026-09-11, prompted by a lint gap: this wiki carries twelve dated quantization summary pages and had no page synthesizing them, and by [Why Does Post-Training Quantization Work? (09-11)](2026-09-11-why-post-training-quantization-works.md), the first entry that explains the mechanism rather than exploiting it.*
 
 Quantization is storing and computing a model's numbers at reduced precision: 16-bit weights become 8-bit, 4-bit, sometimes 2-bit or ternary. The saving is not primarily arithmetic. It is **bytes moved**, which is why quantization is the dominant lever on this wiki's cost pages: a decode step is overwhelmingly memory-bound, so halving the bit width roughly halves the time spent waiting on memory.

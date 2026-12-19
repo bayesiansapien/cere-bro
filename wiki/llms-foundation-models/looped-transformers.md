@@ -1,5 +1,9 @@
 # Looped Transformers / Iterative Latent Depth
 
+## Addendum, 2026-12-19: GLM 5.4 runs a shared block twice
+
+Z.ai calls GLM 5.4 its first flagship on a loop transformer: a shared 28-layer block run twice ([AWS](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)). Another production data point for depth by reuse.
+
 ## Addendum, 2026-12-09: the decode-latency objection gets an answer
 
 **[LoopMax](../inference-efficiency/2026-12-09-loopmax-looped-speculative-decoding.md) targets the standing objection that looped models decode slowly**, drafting from the model's own weights and final-loop cache for a reported 9.9x speedup. With Final-Loop Mixtures (12-08) and MoLT (11-27), that is three papers in two weeks reusing the final-loop cache. Still no frontier lab serves a looped model.

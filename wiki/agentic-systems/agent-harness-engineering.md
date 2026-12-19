@@ -1,5 +1,9 @@
 # Agent Harness Engineering (Loop, Harness, Graph)
 
+## Addendum, 2026-12-19: failures live in the scaffolding
+
+[Livelock, SAS vs MAS, unchecked state](2026-12-19-compaction-livelock-single-vs-multi-agent.md). Practical defaults: one tuned agent first, progress file outside the summary, verify state against source.
+
 ## Addendum, 2026-12-09: skip the model, and check calls from outside
 
 **Two harness-level moves landed together.** HarnessMM (Microsoft, as posted, unverified) compiles settled steps into a graph and reports 87.93% fewer tokens on HumanEval. In the other direction, the Chaperone paper found a rule in AGENTS.md was broken in 38% of runs, and [VerticalExploit](../agentic-systems/2026-12-09-verticalexploit-dejavubench.md) found 20% to 64% exploit rates with 1.5% disclosure. A Pragmatic Engineer history of the "software factory" suggests verification outlasts the loop. A Berkeley repost adds that harness choice alone can cost 5x for the same model.

@@ -1,5 +1,9 @@
 # Memory Hierarchy for AI (concept)
 
+## Addendum, 2026-12-19: experts across tiers on device
+
+[ESPA](../inference-efficiency/2026-12-19-espa-hierarchical-expert-cache.md) streams a 1.6T MoE on a 24 GB GPU laptop by caching experts across the hierarchy.
+
 The tiered memory system that modern AI — and especially agentic AI — runs on. The 2026 thesis: the binding constraint on AI infrastructure has shifted from compute (FLOPS) to memory (where state lives and how fast it moves). This page synthesizes what the wiki knows about each tier and how the research it tracks maps onto the hardware.
 
 ## Current State (as of 2026-09-08): a vendor has budgeted on-chip SRAM around the KV cache, and the first third-party TPU inference numbers land

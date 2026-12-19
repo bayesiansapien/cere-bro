@@ -1,5 +1,9 @@
 # Knowledge Distillation
 
+## Addendum, 2026-12-19: rollout reuse and depth supervision
+
+[Encore and Depth-MOPD](2026-12-19-encore-depth-mopd-distillation.md): up to 4.4x faster OPD by reuse; about 90% specialist-gap recovery with 39.7% less compute by layer selection. Open: do they stack?
+
 Transferring capabilities from a large teacher model to a smaller student model. On-policy distillation (OPD) trains the student on its own rollouts under token-level supervision from the teacher.
 
 ## Addendum, 2026-09-09: distillation became a national-security category, and the industry's most quotable figure immediately said it should not be

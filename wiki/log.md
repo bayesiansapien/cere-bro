@@ -2583,3 +2583,15 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-18] ingest | ScaleShift NVFP4 KV decode | x-feed
 ## [2026-12-18] ingest | NavRSI and BOXBOX cost-aware harnesses | hf + x-feed
 ## [2026-12-18] digest | daily digest, social-stream morning, media zone finalized | gaps: morning X slot 0 tweets (feed used), bookmarks 0, reddit empty, youtube no AI, linkedin no text, venturebeat-ai feed empty, kurate degenerate (all 1200), dair no new picks
+## [2026-12-19] ingest | Agent surges can thrash the prefix cache permanently; session caps fix it | inference-efficiency
+## [2026-12-19] ingest | Graph-grouped sparse KV reads, 1.55x to 1.71x faster | inference-efficiency
+## [2026-12-19] ingest | 1.6T MoE on a laptop via hierarchical expert caching | inference-efficiency
+## [2026-12-19] ingest | Rollout reuse and depth-wise multi-teacher distillation | inference-efficiency
+## [2026-12-19] ingest | Depth pruning scored by surviving in-context learning | inference-efficiency
+## [2026-12-19] ingest | Models write near-roofline kernels for unseen chip | hardware
+## [2026-12-19] ingest | Anthropic blocks LLM pretraining research from next Opus | responsible-ai
+## [2026-12-19] ingest | Cheaper Gemini, bio and cyber thresholds not ruled out | llms-foundation-models
+## [2026-12-19] ingest | Three open agentic releases | llms-foundation-models
+## [2026-12-19] ingest | Tiny cloud world models beat large forecasters | llms-foundation-models
+## [2026-12-19] ingest | Compaction livelock, single vs multi-agent, unchecked state | agentic-systems
+## [2026-12-19] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit 403 (no credentials), venturebeat 429, bookmarks 0, linkedin empty, morning X slot 0 (feed used)

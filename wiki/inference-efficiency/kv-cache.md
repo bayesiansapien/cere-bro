@@ -1,5 +1,9 @@
 # KV Cache
 
+## Addendum, 2026-12-19: cache reuse as a stability limit
+
+[Prefix-Cache Thrashing](2026-12-19-prefix-cache-thrashing.md) proves that above all-miss throughput, a surge can remove hits permanently under FCFS/LRU; session caps fix it. [CommunityKV](2026-12-19-communitykv-token-graph.md) reads 1.55x to 1.71x faster with graph-grouped sparse reads. Meta's Muse Glimmer 1.5 ships a compressed KV cache for 1M+ tokens in 32 GB. SkillZip Pro Max (2612.28833) notes fewer tokens can still cost more if cached prefixes break. Open: does smarter eviction or scheduling move the thrashing threshold?
+
 ## Addendum, 2026-12-16: three ways to change what the cache holds or when it is read
 
 Async Attention (2612.13771) uses attention outputs one step late so the cache read overlaps later layers: 1.9 to 4.9x (dense GPU), 3.3 to 7.5x (sparse GPU) and at least 52 to 124x (sparse CPU) faster attention decode for 0.3 points of accuracy. Meta's BCA (2612.22625) lets cached keys absorb later context with an append-only cache, with full attention needing 15 to 26% more compute to match its loss. LoopServe serves looped models at 77 to 90% active GPU time, and OpKV shows deleting and quantizing a cache entry are different decisions (about 18x visual-KV compression at 95.67 to 101.97% success). With Activation Contexts (12-14) this makes three results in a week that restructure the cache instead of shrinking it. Infrathon also reports an agent lifting KV compression from 6.82x to 19.86x over a human codec. See [the 12-16 summary](2026-12-16-async-attention-bca-loopserve.md).
