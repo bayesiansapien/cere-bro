@@ -1654,6 +1654,11 @@
 "agent-cost",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-19-compaction-livelock-single-vs-multi-agent.md": [
+"harness-engineering",
+"multi-agent",
+"context-compression"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -3085,6 +3090,10 @@
 "memory-supply",
 "compute-economics",
 "industry-business"
+],
+"hardware/2026-12-19-openai-etched-model-written-kernels.md": [
+"gpu-kernels",
+"accelerators"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5177,6 +5186,24 @@
 "gpu-kernels",
 "quantization"
 ],
+"inference-efficiency/2026-12-19-communitykv-token-graph.md": [
+"kv-eviction"
+],
+"inference-efficiency/2026-12-19-encore-depth-mopd-distillation.md": [
+"distillation",
+"training-efficiency"
+],
+"inference-efficiency/2026-12-19-espa-hierarchical-expert-cache.md": [
+"serving-systems",
+"accelerators"
+],
+"inference-efficiency/2026-12-19-icl-depth-pruning.md": [
+"pruning-sparsity"
+],
+"inference-efficiency/2026-12-19-prefix-cache-thrashing.md": [
+"kv-reuse",
+"serving-systems"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6159,6 +6186,18 @@
 "frontier-models",
 "architectures"
 ],
+"llms-foundation-models/2026-12-19-digital-world-models-cloud.md": [
+"scaling-laws",
+"compute-economics"
+],
+"llms-foundation-models/2026-12-19-gemini-helium.md": [
+"frontier-models",
+"llm-routing"
+],
+"llms-foundation-models/2026-12-19-muse-glimmer-cascade3-intellect4.md": [
+"frontier-models",
+"kv-compression"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6779,6 +6818,10 @@
 "scaling-laws"
 ],
 "responsible-ai/2026-12-11-anthropic-risk-update.md": [
+"alignment-safety",
+"governance-policy"
+],
+"responsible-ai/2026-12-19-anthropic-pretraining-research-blocks.md": [
 "alignment-safety",
 "governance-policy"
 ],
