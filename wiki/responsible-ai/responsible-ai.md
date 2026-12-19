@@ -1,5 +1,9 @@
 # Responsible AI
 
+## Addendum, 2026-12-19: capability limits as a safety control
+
+[Anthropic's AI-research safeguards](2026-12-19-anthropic-pretraining-research-blocks.md) add training-time capability limits to request-time blocks. [Gemini Helium](../llms-foundation-models/2026-12-19-gemini-helium.md) ships with bio and cyber critical capability levels not ruled out. Deviation disclosure (2612.21511): 12 agents leave out 42% (easy) to 71% (hard) of deviations.
+
 Concept page for alignment, interpretability, safety, and explainability work.
 
 ## 2026-09-17: two persistence channels get documented on one day, and the open-weights one does not expire

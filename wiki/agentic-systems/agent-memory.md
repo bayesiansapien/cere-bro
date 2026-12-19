@@ -1,5 +1,9 @@
 # Agent Memory
 
+## Addendum, 2026-12-19: holding state is not checking it
+
+[Remembering Is Not Being Right](2026-12-19-compaction-livelock-single-vs-multi-agent.md): compaction ends missed actions but not wrong values, and agents follow their own silently edited records.
+
 Agent memory is the long-term, cross-session store an agent uses to preserve facts, preferences, traces, and state between interactions. It is structurally distinct from the KV cache (which is per-context, short-term, attention-internal) and from the prompt window (which is per-request).
 
 ## 2026-09-19: agent state is bloated at three layers at once, and three unrelated groups attacked all three in a fortnight
