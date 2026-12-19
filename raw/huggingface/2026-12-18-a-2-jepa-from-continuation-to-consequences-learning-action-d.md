@@ -1,0 +1,12 @@
+---
+source: farmer/huggingface
+farmed: 2026-12-19T05:05:45Z
+arxiv_id: 2612.28528
+url: https://huggingface.co/papers/2612.28528
+arxiv_url: https://arxiv.org/abs/2612.28528
+date: 2026-12-18
+---
+
+# A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models
+
+Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A^2-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.
