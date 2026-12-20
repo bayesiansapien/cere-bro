@@ -452,3 +452,7 @@ Safety cost measured: [leaks and delayed poisoning](../responsible-ai/2026-12-08
 ## Update 2026-12-11
 
 [Two limits](2026-12-11-self-improvement-limits.md): creator gains fluctuate and do not stack; executors still improve.
+
+## 2026-12-20: drift and broken graders
+
+[Three checks](2026-12-20-agent-eval-drift-audit-promptharness.md): RSI-Drift (accuracy 91-100% to 41-60% after silent platform changes), RSI-Audit (best auditor 57.5% at $111), PS-Harness (guarded coding agent matches prompt optimizers).

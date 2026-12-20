@@ -8,6 +8,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-20-agent-eval-drift-audit-promptharness.md](agentic-systems/2026-12-20-agent-eval-drift-audit-promptharness.md) | Self-improving agents miss silent changes; unfair-test auditing; guarded prompt tuning |
 | [agent-harness-engineering.md](agentic-systems/agent-harness-engineering.md) | Concept: the harness/loop/graph layer around the model. Unifies research (code-as-harness, scaling-the-harness, LongHorizon, omarsar0's 5-30x cost benchmark) with the 2026-08 practitioner loop-engineering wave. Harness is the primary cost/design surface, not the model. |
 | [gui-agents.md](agentic-systems/gui-agents.md) | Concept: MLLM-based GUI agents, long-horizon challenges, key papers |
 | [agent-benchmarks.md](agentic-systems/agent-benchmarks.md) | Concept: benchmarks for agentic AI. OccuBench, GameWorld, MERRIN, explore/exploit |
@@ -26,6 +27,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-20-reinforce-k-async-rl.md](llms-foundation-models/2026-12-20-reinforce-k-async-rl.md) | REINFORCE-K: KL penalty stabilises asynchronous RL without kernel matching |
 | [rl-for-llms.md](llms-foundation-models/rl-for-llms.md) | Concept: RL for LLMs. RLHF, RLVR, PreRL, and reasoning model training |
 | [looped-transformers.md](llms-foundation-models/looped-transformers.md) | Concept: looped transformers / iterative latent depth as a scaling axis (LoopCoder-v2, LoopWM, Solve the Loop) |
 | [2026-04-16-prerl-rl-in-pretrain-space.md](llms-foundation-models/2026-04-16-prerl-rl-in-pretrain-space.md) | PreRL/DSRL: RL in pre-train space bypasses base model ceiling |
@@ -52,6 +54,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-20-dflash2-drafter-realignment.md](inference-efficiency/2026-12-20-dflash2-drafter-realignment.md) | Re-distilling a drafter after a fine-tune: 66.9 to 112.7 tok/s |
 | [knowledge-distillation.md](inference-efficiency/knowledge-distillation.md) | Concept: knowledge distillation, on-policy distillation, cross-tokenizer BLD |
 | [kv-cache.md](inference-efficiency/kv-cache.md) | Concept: KV cache. context dependency, reuse, compression, eviction |
 | [2026-05-02-nemotron-3-nano-omni-multimodal.md](inference-efficiency/2026-05-02-nemotron-3-nano-omni-multimodal.md) | Nemotron 3 Nano Omni: 30B multimodal with native audio; token-reduction for lower latency; FP4/FP8/BF16 released |
@@ -65,6 +68,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-20-reasoning-effort-code-review.md](ai-routing/2026-12-20-reasoning-effort-code-review.md) | High reasoning effort raises cost per bug under a comment cap |
 | [llm-routing.md](ai-routing/llm-routing.md) | Concept: LLM routing. surrogate models, parity gates, open problems |
 | [2026-04-17-tracer-llm-routing.md](ai-routing/2026-04-17-tracer-llm-routing.md) | TRACER: trace-driven surrogate routing; 100% coverage on 150-class benchmark |
 | [2026-05-01-ken-huang-ch14-routing-provider-abstraction.md](ai-routing/2026-05-01-ken-huang-ch14-routing-provider-abstraction.md) | Ch 14: Claude Code compile-time static routing vs Hermes runtime dynamic routing; fallback chains; stripSignatureBlocks; per-turn cheap routing |
@@ -74,6 +78,8 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-20-kernelrank.md](hardware/2026-12-20-kernelrank.md) | KernelRank: LLM-written kernels on GPU, Zhenwu and Ascend |
+| [2026-12-20-semiconductor-valuation-2027.md](hardware/2026-12-20-semiconductor-valuation-2027.md) | Chip share prices fell while earnings forecasts rose |
 | [gpu-kernels.md](hardware/gpu-kernels.md) | Concept: GPU kernel optimization, accelerator-specific tuning, NKI, memory hierarchy, AccelOpt, Nemotron, goodput |
 | [memory-hierarchy.md](hardware/memory-hierarchy.md) | Concept: AI memory tiers (SRAM → HBM → GDDR → DDR/LPDDR → CXL → SSD context); KV cache is the dominant memory traffic at long context; structural HBM shortage to 2030; KV-aware tiering as the open lever, the hardware dual of CLEAR's compute rationing |
 | [2026-04-21-semianalysis-gpu-cluster-goodput.md](hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md) | SemiAnalysis: gold vs silver tier neoclouds differ 6–21% in goodput; fault-tolerance tooling is fragmented and immature |
@@ -2667,3 +2673,10 @@ Catalog of all pages. Updated on every ingest.
 - [2026-12-19-digital-world-models-cloud](llms-foundation-models/2026-12-19-digital-world-models-cloud.md): Tiny cloud world models beat large forecasters
 - [2026-12-19-compaction-livelock-single-vs-multi-agent](agentic-systems/2026-12-19-compaction-livelock-single-vs-multi-agent.md): Compaction livelock, single vs multi-agent, unchecked state
 - [Daily digest 2026-12-19](daily-digest/2026-12/2026-12-19.md): cache reuse, model-written kernels, research blocks
+- [Daily digest 2026-12-20](daily-digest/2026-12/2026-12-20.md): drafter realignment, KernelRank, async RL, research-block backlash
+
+## responsible-ai (2026-12-20)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-20-research-block-backlash.md](responsible-ai/2026-12-20-research-block-backlash.md) | Backlash to Anthropic research safeguards |

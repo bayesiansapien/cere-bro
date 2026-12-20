@@ -299,3 +299,7 @@ DFlash is now the baseline everyone beats. [ChainFlow](2026-11-09-chainflow-spec
 
 ## Update 2026-12-06: pricing the drafter's retraining
 [Summary](2026-12-06-when-to-speculate-when-to-learn.md). A controller (vLLM, ported to SGLang) decides when to speculate, how much GPU time to spend training the drafter and when to stop, in output-token terms. Saturated throughput +18.0% to +87.7% over static speculation on three workloads, training duty cycle 16.0% to 6.7% on dense code. First result here that prices online drafter training against serving; complements DStreamer (12-05, drafter with no own KV cache) and the 09-09 online co-training line. vLLM v0.34 also moved suffix decoding fully onto the GPU (1.19x to 1.33x over the old version, up to 1.64x over no speculation on templated workloads).
+
+## 2026-12-20: fine-tuning drifts the drafter
+
+[Drafter realignment](2026-12-20-dflash2-drafter-realignment.md): a base-model DFlash2 drafter gave only +15% on a fine-tuned 35B MoE; re-distilled on the tuned model's traces it reached 112.7 tok/s from a 66.9 baseline (single-author, one DGX Spark, greedy). Second drafter failure mode after long-context decay (10-20 DLite).

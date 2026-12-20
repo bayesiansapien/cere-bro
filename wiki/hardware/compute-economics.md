@@ -666,3 +666,7 @@ Nscale paused a West Virginia site Anthropic plans to use, citing financing, and
 ## Update 2026-12-11
 
 [Nvidia rent-not-sell](2026-12-11-nvidia-rent-not-sell.md) for regional clouds (scope undefined). Nscale and SB Energy IPOs delayed. Meta reports software alone doubled GB300 pretraining throughput.
+
+## 2026-12-20: share prices against earnings
+
+[Valuation split](2026-12-20-semiconductor-valuation-2027.md): SOX -36% (6 Oct to 20 Nov) against Q4 semiconductor earnings forecast +131%; Micron guides about 87% gross margin.

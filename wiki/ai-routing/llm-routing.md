@@ -1122,3 +1122,7 @@ Three types of cost-aware routing (marginal-cost, per-query budget, shared budge
 ## Addendum, 2026-12-17: gating over time
 
 Salesforce's BLIP-Live-Jev uses a small always-on controller to decide when to speak and calls the larger answer model only when new evidence warrants it, the same gate-then-escalate cost shape as model routing applied to time ([Salesforce](https://www.salesforce.com/blog/blip-live-jev/)). Sakana's Fugu Max v2 and decision models (Nemotron 3.5 Decision, Gemini Decision 2) point the same way.
+
+## 2026-12-20: effort level as a routing axis
+
+[Effort under a comment cap](2026-12-20-reasoning-effort-code-review.md): high effort raised cost per matched bug 1.19x to 2.57x for five reviewers; low-effort Haiku 5.5 matched near Sonnet 5.5. Routers should choose (model, effort) pairs.

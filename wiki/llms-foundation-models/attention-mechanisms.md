@@ -275,3 +275,7 @@ SubQ Savant ([summary](2026-12-03-subq-savant-4m-sparse-attention.md)): first st
 ## Update 2026-12-08
 
 [MSA2](../inference-efficiency/2026-12-08-msa2-mflashkv-ssd-kv-cache.md) (shared key-value vector, lookahead indexer), [Level of Detail](../inference-efficiency/2026-12-08-level-of-detail-attention.md) (resolution instead of sparsity) and [Ling-3.2-flash](2026-12-08-ling-3-2-flash.md) (63 linear + 9 MLA layers) all attack long-context cost in attention itself.
+
+## 2026-12-20: no full attention in every layer
+
+Raschka's [roundup](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4): late-2026 open releases split about evenly between hybrids with some full attention and designs with none; none uses full attention in every layer. Compressed recurrent state saves memory but hurts exact recall.

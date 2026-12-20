@@ -687,3 +687,7 @@ Anthropic: pretraining data contributes to spontaneous harmful outputs, backdoor
 ## Update 2026-12-11
 
 [Anthropic risk update](2026-12-11-anthropic-risk-update.md): misalignment "low" but higher, automated AI R&D "uncertain", pretraining delayed to January. [Harness shifts safety](../agentic-systems/2026-12-11-harness-shifts-safety.md).
+
+## 2026-12-20: access to research help is now contested
+
+[Backlash](2026-12-20-research-block-backlash.md): Lambert argues the next-Opus research blocks concentrate knowledge and slow safety work. Separately, Neel Nanda left DeepMind warning that chain-of-thought monitoring may not last.

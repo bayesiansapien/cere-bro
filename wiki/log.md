@@ -2595,3 +2595,12 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-19] ingest | Tiny cloud world models beat large forecasters | llms-foundation-models
 ## [2026-12-19] ingest | Compaction livelock, single vs multi-agent, unchecked state | agentic-systems
 ## [2026-12-19] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit 403 (no credentials), venturebeat 429, bookmarks 0, linkedin empty, morning X slot 0 (feed used)
+
+## [2026-12-20] ingest | Drafter realignment after fine-tuning | newsletter
+## [2026-12-20] ingest | KernelRank | paper
+## [2026-12-20] ingest | REINFORCE-K | paper
+## [2026-12-20] ingest | Reasoning effort in code review | paper
+## [2026-12-20] ingest | Research-block backlash | blog
+## [2026-12-20] ingest | Semiconductor valuation 2027 | newsletter
+## [2026-12-20] ingest | Agent drift, audit and prompt harness | paper
+## [2026-12-20] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit 403, linkedin empty, venturebeat 429, 4 lab pages, TLDR AI not captured, bookmarks 0 new

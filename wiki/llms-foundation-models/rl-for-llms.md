@@ -311,3 +311,7 @@ Two results on RL's hidden costs. Training-inference mismatch ([summary](2026-11
 
 ## Update 2026-11-27: verifier asymmetry and when critics pay
 - [RL signal shorts](2026-11-27-rl-signal-shorts-nopo-splice-cfsql-critic.md): NOPO trains only on trusted failures when checks can falsify but not confirm; SPLICE builds local targets inside all-fail GRPO groups (+2.8 to +9.8 points on SWE-bench Verified and BrowseComp-Plus); counterfactual databases cut text-to-SQL reward hacks from 54.1% to 1.9% but one seed reversed the training result. Scale AI and CMU (1,200+ runs): PPO's critic leads at small batches, GRPO ties at 2,048; PPO at batch 128 matched GRPO at 512 for 91 vs 342 GPU-hours. Critics are a small-budget cost win.
+
+## 2026-12-20: tolerate the rollout mismatch
+
+[REINFORCE-K](2026-12-20-reinforce-k-async-rl.md): unclipped importance sampling plus a KL penalty toward engine log-probs matches kernel-matching (TII) without the port. Alternative to Zero-TIM's bitwise identity (11-17).
