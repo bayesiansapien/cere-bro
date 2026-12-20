@@ -1659,6 +1659,11 @@
 "multi-agent",
 "context-compression"
 ],
+"agentic-systems/2026-12-20-agent-eval-drift-audit-promptharness.md": [
+"self-improving-harness",
+"agent-evals",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2508,6 +2513,11 @@
 "llm-routing",
 "industry-business"
 ],
+"ai-routing/2026-12-20-reasoning-effort-code-review.md": [
+"test-time-compute",
+"agent-cost",
+"llm-routing"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -3094,6 +3104,16 @@
 "hardware/2026-12-19-openai-etched-model-written-kernels.md": [
 "gpu-kernels",
 "accelerators"
+],
+"hardware/2026-12-20-kernelrank.md": [
+"gpu-kernels",
+"accelerators",
+"agent-evals"
+],
+"hardware/2026-12-20-semiconductor-valuation-2027.md": [
+"fabs-semis",
+"compute-economics",
+"industry-business"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5204,6 +5224,11 @@
 "kv-reuse",
 "serving-systems"
 ],
+"inference-efficiency/2026-12-20-dflash2-drafter-realignment.md": [
+"speculative-decoding",
+"distillation",
+"accelerators"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6198,6 +6223,10 @@
 "frontier-models",
 "kv-compression"
 ],
+"llms-foundation-models/2026-12-20-reinforce-k-async-rl.md": [
+"rl-post-training",
+"training-efficiency"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6824,6 +6853,11 @@
 "responsible-ai/2026-12-19-anthropic-pretraining-research-blocks.md": [
 "alignment-safety",
 "governance-policy"
+],
+"responsible-ai/2026-12-20-research-block-backlash.md": [
+"governance-policy",
+"alignment-safety",
+"industry-business"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
