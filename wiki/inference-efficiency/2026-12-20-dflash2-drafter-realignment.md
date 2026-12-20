@@ -15,6 +15,7 @@ flowchart LR
   class G loop
   class D,V core
   class O exit
+  linkStyle 3 stroke:#2f9e44,stroke-width:2px
   classDef input fill:#d0ebff,stroke:#1971c2,color:#1b1b1b,stroke-width:2px
   classDef loop fill:#fff3bf,stroke:#f08c00,color:#1b1b1b,stroke-width:2px
   classDef core fill:#e5dbff,stroke:#6741d9,color:#1b1b1b,stroke-width:2px

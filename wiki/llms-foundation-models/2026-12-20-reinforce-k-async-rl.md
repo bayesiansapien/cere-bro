@@ -17,6 +17,7 @@ flowchart LR
   class IS core
   class KL loop
   class U exit
+  linkStyle 2,5 stroke:#f08c00,stroke-width:2px
   classDef input fill:#d0ebff,stroke:#1971c2,color:#1b1b1b,stroke-width:2px
   classDef loop fill:#fff3bf,stroke:#f08c00,color:#1b1b1b,stroke-width:2px
   classDef core fill:#e5dbff,stroke:#6741d9,color:#1b1b1b,stroke-width:2px

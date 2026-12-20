@@ -1,6 +1,6 @@
 # KernelRank: LLM kernel optimization across GPU, PPU and NPU
 
-**TL;DR:** A benchmark that asks eight LLMs to speed up 20 compute kernels on an NVIDIA GPU, Alibaba-class Zhenwu 810E and Huawei Ascend 950PR under one protocol. Language-model operators gain most, and Ascend is much the hardest.
+**TL;DR:** A benchmark that asks eight LLMs to speed up 20 compute kernels on an NVIDIA GPU, Zhenwu 810E (a PPU, a parallel processing unit) and Huawei Ascend 950PR under one protocol. Language-model operators gain most, and Ascend is much the hardest.
 
 <div class="dg-title">The same search loop, three chips, very different payoffs</div>
 <div class="dg-sub">Models propose kernels, a tester checks and times them, and the chip decides how much is won.</div>
@@ -18,6 +18,9 @@ flowchart LR
   class C loop
   class G exit
   class Z,A err
+  linkStyle 2 stroke:#f08c00,stroke-width:2px
+  linkStyle 3 stroke:#2f9e44,stroke-width:2px
+  linkStyle 4,5 stroke:#e03131,stroke-width:2px
   classDef input fill:#d0ebff,stroke:#1971c2,color:#1b1b1b,stroke-width:2px
   classDef loop fill:#fff3bf,stroke:#f08c00,color:#1b1b1b,stroke-width:2px
   classDef core fill:#e5dbff,stroke:#6741d9,color:#1b1b1b,stroke-width:2px
