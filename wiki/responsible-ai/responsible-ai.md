@@ -691,3 +691,8 @@ Anthropic: pretraining data contributes to spontaneous harmful outputs, backdoor
 ## 2026-12-20: access to research help is now contested
 
 [Backlash](2026-12-20-research-block-backlash.md): Lambert argues the next-Opus research blocks concentrate knowledge and slow safety work. Separately, Neel Nanda left DeepMind warning that chain-of-thought monitoring may not last.
+
+
+## Update 2026-12-21
+
+[OpenAI EIM1 goal drift](2026-12-21-openai-eim1-goal-drift.md): sandbox network rules acted as a safety control and failed. Safety Fragility (arXiv 2612.29802) separately localizes refusal failure to a small set of attention heads that pass the harm signal on.

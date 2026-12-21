@@ -1019,3 +1019,8 @@ The MFlashKV systems paper ([page](2026-12-08-msa2-mflashkv-ssd-kv-cache.md), 12
 ## Addendum, 2026-12-17: key-selective erasure and cross-loop sharing
 
 Delta-Softmax Attention (2612.20844) erases stale entries by key with a thresholded cosine kernel and frees whole pages at inference: a 262K-token state compresses 12x to 689 MB and beats full memory on LongBench v2 for Qwen3.5-9B. IBM's looped prediction transformer shares one cache across loops for 2 to nearly 5x less context memory. [Delta-Softmax](2026-12-17-delta-softmax-attention.md), [looped models](../llms-foundation-models/2026-12-17-looped-models-memory-and-pruning.md)
+
+
+## Update 2026-12-21
+
+[Frames](2026-12-21-frames-prompt-cache-cost.md) (Google) moves cache cost to the caller's side: an 89.9% hit rate still left cache writes at 54 to 68% of input spend, and 59% of write spend was avoidable rewriting of a live prefix. With Prefix-Cache Thrashing (12-19) and SkillZip Pro Max, cache-aware design is now a pattern across three recent papers. Track avoidable rewrites, not hit rate.

@@ -279,3 +279,8 @@ SubQ Savant ([summary](2026-12-03-subq-savant-4m-sparse-attention.md)): first st
 ## 2026-12-20: no full attention in every layer
 
 Raschka's [roundup](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4): late-2026 open releases split about evenly between hybrids with some full attention and designs with none; none uses full attention in every layer. Compressed recurrent state saves memory but hurts exact recall.
+
+
+## Update 2026-12-21
+
+[ParaTTT](2026-12-21-parattt.md) trains nonlinear test-time-training memories in parallel by iterating on guessed updates (7.3x faster training at 340M, matches or beats Gated DeltaNet and Mamba-2 up to 1.3B). A fixed-memory alternative to a growing KV cache; unproven at larger scale.

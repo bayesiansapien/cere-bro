@@ -871,3 +871,8 @@ OPHD gets dense per-token signal inside one GRPO run (+3.2 points over GRPO on Q
 ## Addendum, 2026-12-17: multi-teacher on-policy distillation with a price tag
 
 Together's MOPD cookbook (Qwen3.8-27B, three GRPO experts, 50 steps, about 101 minutes and $122) fuses experts to within 1.5 points each, and the student inherited a reward hack. Kurate cs.LG #16 (Encore) reuses rollouts to cut cost. [Summary](2026-12-17-multi-teacher-on-policy-distillation.md)
+
+
+## Update 2026-12-21
+
+[Merge Once, Then Distill](2026-12-21-merge-once-then-distill.md): in multi-teacher distillation the starting weights matter more than the loop. From merged experts, 25 steps beat fully trained baselines (4.1x wall-clock over 100 steps from the usual start). Tested at 3B to 4B only.

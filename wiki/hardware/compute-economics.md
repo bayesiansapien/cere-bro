@@ -670,3 +670,8 @@ Nscale paused a West Virginia site Anthropic plans to use, citing financing, and
 ## 2026-12-20: share prices against earnings
 
 [Valuation split](2026-12-20-semiconductor-valuation-2027.md): SOX -36% (6 Oct to 20 Nov) against Q4 semiconductor earnings forecast +131%; Micron guides about 87% gross margin.
+
+
+## Update 2026-12-21
+
+[SemiAnalysis on Inner Mongolia](2026-12-21-inner-mongolia-datacenters.md): about 34GW committed, 4GW delivered, $0.055/kWh, grid connection the expected 2027 limit. OpenAI's lenders reportedly want three-year rather than five-year loans.

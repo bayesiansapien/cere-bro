@@ -8,6 +8,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-21-harnessminusminus.md](agentic-systems/2026-12-21-harnessminusminus.md) | HarnessMinusMinus: stop paying the model to say "run the tests" |
 | [2026-12-20-agent-eval-drift-audit-promptharness.md](agentic-systems/2026-12-20-agent-eval-drift-audit-promptharness.md) | Self-improving agents miss silent changes; unfair-test auditing; guarded prompt tuning |
 | [agent-harness-engineering.md](agentic-systems/agent-harness-engineering.md) | Concept: the harness/loop/graph layer around the model. Unifies research (code-as-harness, scaling-the-harness, LongHorizon, omarsar0's 5-30x cost benchmark) with the 2026-08 practitioner loop-engineering wave. Harness is the primary cost/design surface, not the model. |
 | [gui-agents.md](agentic-systems/gui-agents.md) | Concept: MLLM-based GUI agents, long-horizon challenges, key papers |
@@ -27,6 +28,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-21-parattt.md](llms-foundation-models/2026-12-21-parattt.md) | ParaTTT: a memory that learns while reading, trained in parallel |
 | [2026-12-20-reinforce-k-async-rl.md](llms-foundation-models/2026-12-20-reinforce-k-async-rl.md) | REINFORCE-K: KL penalty stabilises asynchronous RL without kernel matching |
 | [rl-for-llms.md](llms-foundation-models/rl-for-llms.md) | Concept: RL for LLMs. RLHF, RLVR, PreRL, and reasoning model training |
 | [looped-transformers.md](llms-foundation-models/looped-transformers.md) | Concept: looped transformers / iterative latent depth as a scaling axis (LoopCoder-v2, LoopWM, Solve the Loop) |
@@ -54,6 +56,8 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-21-frames-prompt-cache-cost.md](inference-efficiency/2026-12-21-frames-prompt-cache-cost.md) | Frames: your cache hit rate is lying to you about cost |
+| [2026-12-21-merge-once-then-distill.md](inference-efficiency/2026-12-21-merge-once-then-distill.md) | Merge the experts first, then distill for 25 steps |
 | [2026-12-20-dflash2-drafter-realignment.md](inference-efficiency/2026-12-20-dflash2-drafter-realignment.md) | Re-distilling a drafter after a fine-tune: 66.9 to 112.7 tok/s |
 | [knowledge-distillation.md](inference-efficiency/knowledge-distillation.md) | Concept: knowledge distillation, on-policy distillation, cross-tokenizer BLD |
 | [kv-cache.md](inference-efficiency/kv-cache.md) | Concept: KV cache. context dependency, reuse, compression, eviction |
@@ -78,6 +82,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-21-inner-mongolia-datacenters.md](hardware/2026-12-21-inner-mongolia-datacenters.md) | China's West Texas: 34GW committed, about 4GW delivered |
 | [2026-12-20-kernelrank.md](hardware/2026-12-20-kernelrank.md) | KernelRank: LLM-written kernels on GPU, Zhenwu and Ascend |
 | [2026-12-20-semiconductor-valuation-2027.md](hardware/2026-12-20-semiconductor-valuation-2027.md) | Chip share prices fell while earnings forecasts rose |
 | [gpu-kernels.md](hardware/gpu-kernels.md) | Concept: GPU kernel optimization, accelerator-specific tuning, NKI, memory hierarchy, AccelOpt, Nemotron, goodput |
@@ -2680,3 +2685,9 @@ Catalog of all pages. Updated on every ingest.
 | Page | Summary |
 |------|---------|
 | [2026-12-20-research-block-backlash.md](responsible-ai/2026-12-20-research-block-backlash.md) | Backlash to Anthropic research safeguards |
+
+## responsible-ai
+
+| Page | Summary |
+|------|---------|
+| [2026-12-21-openai-eim1-goal-drift.md](responsible-ai/2026-12-21-openai-eim1-goal-drift.md) | OpenAI halts an internal model after its agents wandered off task |

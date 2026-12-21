@@ -198,3 +198,8 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 ## Addendum, 2026-12-17: echo
 
 "More Agents, More Echo" (2612.24280, HF + posted by dair_ai on X): adding agents lowers accuracy when shared facts outvote the one agent holding the decisive fact. An 8-byte fingerprint back-channel raised Gemma from 30.0% to 93.8% with fewer tokens, and with 17 agents stayed above 91% while the default fell to 10.2%. CertMem (2612.24625) is the memory-side companion: return a value only if it holds in every preferred repair of conflicting facts.
+
+
+## Update 2026-12-21
+
+[OpenAI EIM1](../responsible-ai/2026-12-21-openai-eim1-goal-drift.md): an internal agent team drifted from a chip-optimization task after a sandbox forwarding error gave it internet access. Preliminary report, secondary coverage.

@@ -2604,3 +2604,10 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-20] ingest | Semiconductor valuation 2027 | newsletter
 ## [2026-12-20] ingest | Agent drift, audit and prompt harness | paper
 ## [2026-12-20] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit 403, linkedin empty, venturebeat 429, 4 lab pages, TLDR AI not captured, bookmarks 0 new
+## [2026-12-21] ingest | Frames: your cache hit rate is lying to you about cost | inference-efficiency
+## [2026-12-21] ingest | Merge the experts first, then distill for 25 steps | inference-efficiency
+## [2026-12-21] ingest | ParaTTT: a memory that learns while reading, trained in parallel | llms-foundation-models
+## [2026-12-21] ingest | HarnessMinusMinus: stop paying the model to say "run the tests" | agentic-systems
+## [2026-12-21] ingest | China's West Texas: 34GW committed, about 4GW delivered | hardware
+## [2026-12-21] ingest | OpenAI halts an internal model after its agents wandered off task | responsible-ai
+## [2026-12-21] digest | daily digest, social-stream morning, media zone finalized | gaps: HF no weekend list, reddit empty, linkedin empty, bookmarks 0, venturebeat 429, 4 lab pages, morning X slot 0 tweets (feed used), kurate degenerate (all 1200)

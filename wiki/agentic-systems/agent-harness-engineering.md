@@ -1009,3 +1009,8 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 **2026-12-13 update:** surfaced via saved reading and the feed, "The End of Harness Engineering" (EPFL and Apple) reports a plain agent beating hand-built harnesses on MLE-bench but costing 6.2x more, while HarnessMM skips model calls via saved checks. See [harness cost](2026-12-13-harness-cost-and-agent-token-traffic.md).
 
 **2026-12-14 update:** Harness/model co-design moves below the text layer in [Activation Contexts](../inference-efficiency/2026-12-14-activation-contexts.md). Three evaluations show reset-per-task scoring overstates agents: [Mini-Frontier-Lab, No Reset, and process-rule adherence](2026-12-14-agents-persistence-research-and-rules.md) (best agent hits the expert target in 3.4% of research trials, agents write up to 60% fewer tokens in long sessions, rules are followed 38% to 53% of the time). Practical lesson: enforce rules in the runtime, do not rely on rule files.
+
+
+## Update 2026-12-21
+
+[HarnessMinusMinus](2026-12-21-harnessminusminus.md) removes model callbacks for already-decided actions (DeepSeek Harness 96.28k to 11.62k tokens per task, success up). [Frames](../inference-efficiency/2026-12-21-frames-prompt-cache-cost.md) adds that the prompt prefix is a harness-owned cost object.
