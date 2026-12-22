@@ -1668,6 +1668,10 @@
 "agent-cost",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-21-vharness-verified-kernel.md": [
+"harness-engineering",
+"verified-optimization"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -3117,6 +3121,11 @@
 "hardware/2026-12-20-semiconductor-valuation-2027.md": [
 "fabs-semis",
 "compute-economics",
+"industry-business"
+],
+"hardware/2026-12-21-gpt-ada-voyager-kernels-chips.md": [
+"gpu-kernels",
+"frontier-models",
 "industry-business"
 ],
 "hardware/2026-12-21-inner-mongolia-datacenters.md": [
@@ -5237,6 +5246,14 @@
 "distillation",
 "accelerators"
 ],
+"inference-efficiency/2026-12-21-agentic-cost-low-rank-compression.md": [
+"pruning-sparsity",
+"agent-evals"
+],
+"inference-efficiency/2026-12-21-agentic-inference-storage-tier.md": [
+"kv-reuse",
+"agent-cost"
+],
 "inference-efficiency/2026-12-21-frames-prompt-cache-cost.md": [
 "kv-reuse",
 "agent-cost"
@@ -5244,6 +5261,11 @@
 "inference-efficiency/2026-12-21-merge-once-then-distill.md": [
 "distillation",
 "training-efficiency"
+],
+"inference-efficiency/2026-12-21-turboreflect-program-level-reuse.md": [
+"kv-reuse",
+"kv-compression",
+"serving-systems"
 ],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
@@ -6878,6 +6900,10 @@
 "governance-policy",
 "alignment-safety",
 "industry-business"
+],
+"responsible-ai/2026-12-21-anthropic-speed-limit-pilot.md": [
+"alignment-safety",
+"governance-policy"
 ],
 "responsible-ai/2026-12-21-openai-eim1-goal-drift.md": [
 "alignment-safety",
