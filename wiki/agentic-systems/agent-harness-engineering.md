@@ -1014,3 +1014,7 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 ## Update 2026-12-21
 
 [HarnessMinusMinus](2026-12-21-harnessminusminus.md) removes model callbacks for already-decided actions (DeepSeek Harness 96.28k to 11.62k tokens per task, success up). [Frames](../inference-efficiency/2026-12-21-frames-prompt-cache-cost.md) adds that the prompt prefix is a harness-owned cost object.
+
+## Update 2026-12-22
+
+[vHarness](2026-12-21-vharness-verified-kernel.md) adds a correctness axis: a small formally verified kernel owns harness control state and blocks 52% of historical Pi and DeepSeek Harness bugs for about 1 ms per turn. Same week: Microsoft's Agensh 1.5 (16 self-organized agents beat 1 at equal agent-hours), Salesforce's swarm study (agents verify each other in under 9% of tasks), and MIT's Activation Contexts (harness writes latent values into a frozen model; 9 to 19x fewer tokens on retrieval QA).

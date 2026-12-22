@@ -512,3 +512,7 @@ Armil: agent-optimized serving stack, 10.17x throughput across 11 versions, only
 ## 2026-12-20: KernelRank across three accelerators
 
 [KernelRank](2026-12-20-kernelrank.md): language-model operators save 66.6% / 59.8% / 34.9% latency (GPU / Zhenwu / Ascend) over eager; first 20 candidates give about 90% of GPU gains. Tempers the portability of the 12-19 OpenAI-Etched result.
+
+## Update 2026-12-22
+
+OpenAI's [GPT-Ada via Voyager](2026-12-21-gpt-ada-voyager-kernels-chips.md) reports agent teams rewriting GPU kernels for Kimi K3.1-Pro on GB300 NVL72 and MI355X, with SemiAnalysis-validated benchmarks suggesting a $100M hardware bill could fall to as little as $28M for the same traffic. Self-reported and gated. The verification half is still open: CuVerFlo (arXiv 2612.29125) generates Rust CUDA kernels with Verus proofs and anti-cheating checks and solves 30 of 30 tasks in a small suite.

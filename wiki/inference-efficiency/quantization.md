@@ -403,3 +403,7 @@ The OPD mismatch paper ([summary](2026-11-11-opd-mismatch-budget.md)) is the fir
 ## Update 2026-12-10
 
 QScientist co-designs quantization schemes and GPU kernels per deployment, reporting 1.26x over MACaQ on RTX PRO 6000 and 1.23x over NVFP4 on H200 at matched accuracy. Rotated Fourier Surrogate replaces the straight-through estimator. [Summary](2026-12-10-quantization-scientist-rfs.md)
+
+## Update 2026-12-22
+
+[LACE](2026-12-21-agentic-cost-low-rank-compression.md) shows low-rank compression degrades agentic abilities (tool use, long-context reuse, interactive tasks) through distorted query/key attention, and AttnAlign (aligning attention to the full model) recovers much of it. Compression evaluated on single-turn benchmarks can look fine and still fail in multi-turn loops. Separately, LLM Compressor 0.16 (vLLM project) added expert pruning (RAZOR, AIMER, HOPE) and LUT-B codebook quantization.

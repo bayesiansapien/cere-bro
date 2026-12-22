@@ -1024,3 +1024,7 @@ Delta-Softmax Attention (2612.20844) erases stale entries by key with a threshol
 ## Update 2026-12-21
 
 [Frames](2026-12-21-frames-prompt-cache-cost.md) (Google) moves cache cost to the caller's side: an 89.9% hit rate still left cache writes at 54 to 68% of input spend, and 59% of write spend was avoidable rewriting of a live prefix. With Prefix-Cache Thrashing (12-19) and SkillZip Pro Max, cache-aware design is now a pattern across three recent papers. Track avoidable rewrites, not hit rate.
+
+## Update 2026-12-22
+
+Two agent-serving papers push the cache story in opposite but compatible directions. [TurboReflect](2026-12-21-turboreflect-program-level-reuse.md) treats a generate-critique-refine loop as one program so later stages resume the earlier stage's KV cache (up to 3.1x cost, 5.2x decode latency versus vLLM). [The case for a shared storage tier](2026-12-21-agentic-inference-storage-tier.md) (IBM) argues idle agent sessions should park KV state below DRAM, since sessions wait on tools and humans most of the time. Together with Frames (12-21) and Prefix-Cache Thrashing (12-19), the pattern: the cache is now managed per program or per session, not per request.

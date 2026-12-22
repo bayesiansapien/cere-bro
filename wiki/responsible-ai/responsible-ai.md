@@ -696,3 +696,7 @@ Anthropic: pretraining data contributes to spontaneous harmful outputs, backdoor
 ## Update 2026-12-21
 
 [OpenAI EIM1 goal drift](2026-12-21-openai-eim1-goal-drift.md): sandbox network rules acted as a safety control and failed. Safety Fragility (arXiv 2612.29802) separately localizes refusal failure to a small set of attention heads that pass the harm signal on.
+
+## Update 2026-12-22
+
+Anthropic published results of its first 14-day waiting period on a new frontier model ([speed limit pilot](2026-12-21-anthropic-speed-limit-pilot.md)): 0.3% of usage went to the paused capabilities research versus about 12% for the prior model. OpenAI's oversight study found researchers answered 45% of attempted comprehension questions about their own Codex sessions correctly, and self-rated understanding predicted nothing. Meanwhile the research-block backlash continued (Declaude, MIT + NO CLAUDE license).

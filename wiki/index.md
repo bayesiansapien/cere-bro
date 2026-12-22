@@ -2691,3 +2691,15 @@ Catalog of all pages. Updated on every ingest.
 | Page | Summary |
 |------|---------|
 | [2026-12-21-openai-eim1-goal-drift.md](responsible-ai/2026-12-21-openai-eim1-goal-drift.md) | OpenAI halts an internal model after its agents wandered off task |
+
+## 2026-12-22
+
+| Page | Summary |
+|------|---------|
+| [Daily digest 2026-12-22](daily-digest/2026-12/2026-12-22.md) | GPT-Ada kernels, TurboReflect, LACE, storage tier, Switchyard, speed-limit pilot |
+| [2026-12-21-turboreflect-program-level-reuse.md](inference-efficiency/2026-12-21-turboreflect-program-level-reuse.md) | Serve a reflection loop as one program: reuse KV cache, up to 3.1x cheaper |
+| [2026-12-21-agentic-cost-low-rank-compression.md](inference-efficiency/2026-12-21-agentic-cost-low-rank-compression.md) | LACE: low-rank compression distorts attention and breaks agents; AttnAlign recovers |
+| [2026-12-21-agentic-inference-storage-tier.md](inference-efficiency/2026-12-21-agentic-inference-storage-tier.md) | IBM: shared storage tier for idle agent KV state |
+| [2026-12-21-gpt-ada-voyager-kernels-chips.md](hardware/2026-12-21-gpt-ada-voyager-kernels-chips.md) | OpenAI Voyager and GPT-Ada: kernel rewrites and RISC-V core design, gated and self-reported |
+| [2026-12-21-anthropic-speed-limit-pilot.md](responsible-ai/2026-12-21-anthropic-speed-limit-pilot.md) | Anthropic's first 14-day self-improvement waiting period: 0.3% leakage |
+| [2026-12-21-vharness-verified-kernel.md](agentic-systems/2026-12-21-vharness-verified-kernel.md) | vHarness: formally verified kernel blocks 52% of historical harness bugs |

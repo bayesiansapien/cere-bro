@@ -2611,3 +2611,10 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-21] ingest | China's West Texas: 34GW committed, about 4GW delivered | hardware
 ## [2026-12-21] ingest | OpenAI halts an internal model after its agents wandered off task | responsible-ai
 ## [2026-12-21] digest | daily digest, social-stream morning, media zone finalized | gaps: HF no weekend list, reddit empty, linkedin empty, bookmarks 0, venturebeat 429, 4 lab pages, morning X slot 0 tweets (feed used), kurate degenerate (all 1200)
+## [2026-12-22] ingest | TurboReflect: serve a reflection loop as one program | inference-efficiency
+## [2026-12-22] ingest | LACE: low-rank compression breaks agents via attention drift | inference-efficiency
+## [2026-12-22] ingest | Agentic inference needs a shared KV storage tier | inference-efficiency
+## [2026-12-22] ingest | OpenAI Voyager and GPT-Ada: kernels and chip design | hardware
+## [2026-12-22] ingest | Anthropic 14-day speed-limit pilot | responsible-ai
+## [2026-12-22] ingest | vHarness: verified harness kernel | agentic-systems
+## [2026-12-22] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, linkedin empty, bookmarks 0, morning X slot 0, venturebeat blocked, kurate scores flat, 4 lab pages errored
