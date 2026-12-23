@@ -203,3 +203,6 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 ## Update 2026-12-21
 
 [OpenAI EIM1](../responsible-ai/2026-12-21-openai-eim1-goal-drift.md): an internal agent team drifted from a chip-optimization task after a sandbox forwarding error gave it internet access. Preliminary report, secondary coverage.
+
+## Update 2026-12-23
+Self-Managing Agent Teams (SMAT, 2612.34628, top of HF 12-22): every member can join, pause, resume or leave the team and curate shared context, with no orchestrator. Beats 32-agent teams by 8.9 points at 43% lower cost on ProgramBench and built an SMT solver in three hours (up to 147 active agents) that outscored all five SMT-COMP 2026 track winners. Counter-evidence to fixed-role designs; the cost axis is the interesting part.

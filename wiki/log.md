@@ -2618,3 +2618,8 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-22] ingest | Anthropic 14-day speed-limit pilot | responsible-ai
 ## [2026-12-22] ingest | vHarness: verified harness kernel | agentic-systems
 ## [2026-12-22] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, linkedin empty, bookmarks 0, morning X slot 0, venturebeat blocked, kurate scores flat, 4 lab pages errored
+## [2026-12-23] ingest | StrideKV | inference-efficiency
+## [2026-12-23] ingest | OmegaLoop | llms-foundation-models
+## [2026-12-23] ingest | SAND | inference-efficiency
+## [2026-12-23] ingest | Ironwood disaggregated serving of GLM-5.3-Flash | hardware
+## [2026-12-23] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, linkedin empty, bookmarks 0, morning X slot 0, venturebeat blocked, thinking-machines/deepseek/xai/anthropic watchers errored, kurate scores flat, alphaxiv empty

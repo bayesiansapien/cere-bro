@@ -2703,3 +2703,7 @@ Catalog of all pages. Updated on every ingest.
 | [2026-12-21-gpt-ada-voyager-kernels-chips.md](hardware/2026-12-21-gpt-ada-voyager-kernels-chips.md) | OpenAI Voyager and GPT-Ada: kernel rewrites and RISC-V core design, gated and self-reported |
 | [2026-12-21-anthropic-speed-limit-pilot.md](responsible-ai/2026-12-21-anthropic-speed-limit-pilot.md) | Anthropic's first 14-day self-improvement waiting period: 0.3% leakage |
 | [2026-12-21-vharness-verified-kernel.md](agentic-systems/2026-12-21-vharness-verified-kernel.md) | vHarness: formally verified kernel blocks 52% of historical harness bugs |
+| [2026-12-22-stridekv-periodic-kv-retrieval.md](inference-efficiency/2026-12-22-stridekv-periodic-kv-retrieval.md) | StrideKV: shared fixed-stride KV retrieval for batched long-context decode, +34 to 66% throughput |
+| [2026-12-22-omegaloop-deep-looping.md](llms-foundation-models/2026-12-22-omegaloop-deep-looping.md) | OmegaLoop: cross-loop residual training and loop-based speculative decoding |
+| [2026-12-22-sand-decide-when-to-think.md](inference-efficiency/2026-12-22-sand-decide-when-to-think.md) | SAND: reason only when two non-thinking drafts disagree, up to 41% fewer tokens |
+| [2026-12-22-ironwood-disaggregated-glm-serving.md](hardware/2026-12-22-ironwood-disaggregated-glm-serving.md) | Google/RadixArk: disaggregated P/D serving of GLM-5.3-Flash on Ironwood TPU, +15 to 62% per chip |

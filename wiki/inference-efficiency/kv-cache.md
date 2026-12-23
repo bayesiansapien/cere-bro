@@ -1028,3 +1028,7 @@ Delta-Softmax Attention (2612.20844) erases stale entries by key with a threshol
 ## Update 2026-12-22
 
 Two agent-serving papers push the cache story in opposite but compatible directions. [TurboReflect](2026-12-21-turboreflect-program-level-reuse.md) treats a generate-critique-refine loop as one program so later stages resume the earlier stage's KV cache (up to 3.1x cost, 5.2x decode latency versus vLLM). [The case for a shared storage tier](2026-12-21-agentic-inference-storage-tier.md) (IBM) argues idle agent sessions should park KV state below DRAM, since sessions wait on tools and humans most of the time. Together with Frames (12-21) and Prefix-Cache Thrashing (12-19), the pattern: the cache is now managed per program or per session, not per request.
+
+## Update 2026-12-23
+
+[StrideKV](2026-12-22-stridekv-periodic-kv-retrieval.md) attacks the offloaded-cache case: adaptive KV retrieval stops working at batch scale (correction rate 14% to 84% from B=1 to B=32) because per-request corrections do not align. A fixed stride shared across the batch (retrieve every second step) keeps accuracy within 0.6 points of ShadowKV and gains 34 to 66% decode throughput on A100. Pattern: scheduling and admission (this, Prefix-Cache Thrashing 12-19, TurboReflect 12-21) are now as active as compression.

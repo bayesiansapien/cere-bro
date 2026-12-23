@@ -263,3 +263,6 @@ The SIMPLE Law finds an energy optimum for reasoning: Intelligence per Joule pea
 
 ## Update 2026-11-24: the RL rollout cap becomes a learned limit
 Budget internalization (2611.26172): Qwen3.5-4B RL-trained at a 4K cap gains 34.8 AIME points at 4K and loses 30.2 vs base at 64K; same pattern across six checkpoints. Cause is length-censored training data. Any model's test-time scaling curve depends on its training budget. [Summary](../agentic-systems/2026-11-24-skill-decay-compaction-and-budget-internalization.md).
+
+## Update 2026-12-23
+[SAND](2026-12-22-sand-decide-when-to-think.md): 42 weight-edit/steering configurations failed to give non-thinking mode the benefit of reasoning, so SAND decodes two non-thinking drafts and reasons only on disagreement: 87 to 104% of the gap closed, up to 41% fewer tokens. Kimi K3.2 Flash (12-22) is the counter-example on the output side: it matches the Pro model's Intelligence Index score of 43 but averages 277K output tokens per task, eroding its $0.30 per million input price.

@@ -242,3 +242,7 @@ Recurloop loops both within and across tokens (up to 2.39x FLOP efficiency). Sec
 ## Update 2026-12-17
 
 IBM and Cornell's looped prediction transformer shares one KV cache across loops (loop 1 builds it, later loops read it plus a 64-token window): 2 to nearly 5x less context memory, perplexity still improving at 5 loops. CoreWeave's pruning study (secondhand) finds late loops are cheap to drop (about 0.1 points for the last 8 of 32) but skipping a block inside late loops costs up to 18.87 points. Berkeley adds speculation along loops. [Summary](2026-12-17-looped-models-memory-and-pruning.md)
+
+## Update 2026-12-23
+
+[OmegaLoop](2026-12-22-omegaloop-deep-looping.md) (4.8B MoE, 0.46B active): Cross-Loop Residual plus stochastic-depth supervision make accuracy rise monotonically with loops, and shallow loops then verify drafts for speculative decoding. A second paper, "Don't Restart the Loop" (2612.24815), carries hidden state across denoising steps in looped diffusion LMs (up to 1.3B) so the model loops less per step. The Information (12-22) calls OpenAI's gated GPT-Ada a likely production loop transformer.

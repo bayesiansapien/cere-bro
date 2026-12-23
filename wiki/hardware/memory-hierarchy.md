@@ -325,3 +325,6 @@ Tesla scrapped its AI4.5 self-driving chip after memory bandwidth problems, ten 
 VLSI 2026 (SemiAnalysis): SAIMEMORY's via-last 3D DRAM targets about 2x HBM bandwidth but has only run at 10 MHz. 1000-layer bonded NAND gives no cost reduction yet. [Summary](2026-12-10-semianalysis-vlsi2026.md)
 
 **2026-12-14 update:** The Semiconductor Newsletter's [two-speed memory supercycle](2026-12-14-two-speed-memory-supercycle.md): DRAM stays constrained through 2027 while NAND wafer contract prices began falling in November (TrendForce). Broadcom raised FY2027 AI revenue guidance to $125B, adding custom-accelerator memory demand.
+
+## Update 2026-12-23
+Ironwood TPU serving write-up ([summary](2026-12-22-ironwood-disaggregated-glm-serving.md)): the fused MoE kernel is sized by a VMEM budget (a 4-slot ring fits about 496 tokens at EP1 but 97 MiB at EP8 exceeds the 64 MiB wall), a concrete example of on-chip memory deciding kernel design.
