@@ -1,0 +1,19 @@
+---
+source: farmer/rss
+feed: simon-willison
+farmed: 2026-12-23T07:09:23.580998+00:00
+title: "datasette-export-database 0.3a3"
+url: https://simonwillison.net/2026/Dec/22/datasette-export-database/
+published: 2026-12-22
+author: 
+---
+
+# datasette-export-database 0.3a3
+
+<p><strong>Release:</strong> <a href="https://github.com/datasette/datasette-export-database/releases/tag/0.3a3">datasette-export-database 0.3a3</a></p>
+        <blockquote>
+<ul>
+<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href="https://github.com/datasette/datasette-export-database/issues/8">#8</a></li>
+</ul>
+</blockquote>
+<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>
