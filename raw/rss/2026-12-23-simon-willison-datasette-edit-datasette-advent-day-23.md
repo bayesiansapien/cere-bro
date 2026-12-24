@@ -1,0 +1,20 @@
+---
+source: farmer/rss
+feed: simon-willison
+farmed: 2026-12-24T05:04:32.149412+00:00
+title: "Datasette Edit (Datasette Advent Day 23)"
+url: https://simonwillison.net/2026/Dec/23/datasette-edit/
+published: 2026-12-23
+author: 
+---
+
+# Datasette Edit (Datasette Advent Day 23)
+
+<p><strong><a href="https://datasette.io/videos/day-23-datasette-edit">Datasette Edit (Datasette Advent Day 23)</a></strong></p>
+Datasette Edit (at <a href="https://edit.datasette.io/">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p>
+<p>Datasette Edit evolved from <a href="https://lite.datasette.io/">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>
+<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href="https://agent.datasette.io/">Datasette Agent</a> backend that runs against your existing <a href="https://openrouter.ai/">OpenRouter</a> account.</p>
+<p> 
+
+
+    <p>Tags: <a href="https://simonwillison.net/tags/projects">projects</a>, <a href="https://simonwillison.net/tags/youtube">youtube</a>, <a href="https://simonwillison.net/tags/datasette">datasette</a>, <a href="https://simonwillison.net/tags/webassembly">webassembly</a>, <a href="https://simonwillison.net/tags/pyodide">pyodide</a>, <a href="https://simonwillison.net/tags/datasette-lite">datasette-lite</a>, <a href="https://simonwillison.net/tags/openrouter">openrouter</a>, <a href="https://simonwillison.net/tags/datasette-agent">datasette-agent</a></p>
