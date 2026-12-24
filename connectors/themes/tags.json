@@ -1672,6 +1672,11 @@
 "harness-engineering",
 "verified-optimization"
 ],
+"agentic-systems/2026-12-23-intellect-4-harness-cotraining.md": [
+"harness-engineering",
+"rl-post-training",
+"gpu-kernels"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2526,6 +2531,11 @@
 "agent-cost",
 "llm-routing"
 ],
+"ai-routing/2026-12-23-workx-local-cloud-routing.md": [
+"llm-routing",
+"agent-routing",
+"agent-cost"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -3136,6 +3146,16 @@
 "serving-systems",
 "accelerators",
 "kv-reuse"
+],
+"hardware/2026-12-23-export-controls-modernization-act.md": [
+"fabs-semis",
+"governance-policy",
+"compute-economics"
+],
+"hardware/2026-12-23-rsi-kernel.md": [
+"self-improving-harness",
+"gpu-kernels",
+"harness-engineering"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5280,6 +5300,21 @@
 "kv-eviction",
 "kv-reuse"
 ],
+"inference-efficiency/2026-12-23-fusespec-self-speculative.md": [
+"speculative-decoding"
+],
+"inference-efficiency/2026-12-23-mopd-benchmark.md": [
+"distillation",
+"agent-evals"
+],
+"inference-efficiency/2026-12-23-nested-moe.md": [
+"moe-routing",
+"distillation"
+],
+"inference-efficiency/2026-12-23-zipsradamw-4bit-optimizer.md": [
+"quantization",
+"training-efficiency"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6286,6 +6321,15 @@
 "architectures",
 "speculative-decoding"
 ],
+"llms-foundation-models/2026-12-23-hy41-flash-agent-venus.md": [
+"frontier-models",
+"speculative-decoding",
+"agent-cost"
+],
+"llms-foundation-models/2026-12-23-loop-count-as-compute-dial.md": [
+"architectures",
+"test-time-compute"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6925,6 +6969,10 @@
 "responsible-ai/2026-12-21-openai-eim1-goal-drift.md": [
 "alignment-safety",
 "frontier-models"
+],
+"responsible-ai/2026-12-23-metr-anthropic-assessments.md": [
+"alignment-safety",
+"agent-evals"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
