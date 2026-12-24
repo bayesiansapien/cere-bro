@@ -1,0 +1,12 @@
+---
+source: farmer/huggingface
+farmed: 2026-12-24T05:04:31+00:00
+arxiv_id: 2612.34997
+url: https://huggingface.co/papers/2612.34997
+arxiv_url: https://arxiv.org/abs/2612.34997
+date: 2026-12-23
+---
+
+# Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution
+
+Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, assuming that passages receiving higher attention are more relevant. However, QK attention only reflects where the model looks and often favors passages that repeat query terms, whereas the information actually used to form the answer passes through the output-value (OV) circuit. In this work, we propose OVHead, a training-free reranking framework that measures how much each passage contributes to the model's answer through the OV circuit. At test time, OVHead prompts a frozen LLM to generate a brief answer, obtains an answer direction by comparing hidden states with and without the passages, and scores each passage using the positive OV projections of selected attention heads. Experiments across three open-weight LLMs on BEIR and BRIGHT-Pro show that OVHead consistently outperforms training-free baselines in both single-turn reranking and multi-round agentic search, and surpasses strong supervised rerankers on dense retrieval candidates. Overall, our findings show that measuring what an LLM uses, rather than where it looks, offers a faithful signal for training-free reranking.
