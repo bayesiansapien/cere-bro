@@ -2623,3 +2623,16 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-23] ingest | SAND | inference-efficiency
 ## [2026-12-23] ingest | Ironwood disaggregated serving of GLM-5.3-Flash | hardware
 ## [2026-12-23] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, linkedin empty, bookmarks 0, morning X slot 0, venturebeat blocked, thinking-machines/deepseek/xai/anthropic watchers errored, kurate scores flat, alphaxiv empty
+## [2026-12-24] ingest | Nested-MoE | inference-efficiency
+## [2026-12-24] ingest | FuseSpec | inference-efficiency
+## [2026-12-24] ingest | Multi-teacher distillation benchmark | inference-efficiency
+## [2026-12-24] ingest | ZipSRAdamW | inference-efficiency
+## [2026-12-24] ingest | WorkX local and cloud routing | ai-routing
+## [2026-12-24] ingest | RSI-Kernel | hardware
+## [2026-12-24] ingest | Export Controls Modernization Act | hardware
+## [2026-12-24] ingest | Loop count as a compute dial: Dory 2.0, GLM-5.4 | llms-foundation-models
+## [2026-12-24] ingest | Hy4.1 Flash and Agent-Venus | llms-foundation-models
+## [2026-12-24] ingest | INTELLECT-4 and INTELLECT-5-mini | agentic-systems
+## [2026-12-24] ingest | METR assessments of Anthropic | responsible-ai
+## [2026-12-24] ingest | OpenAI EIM-1 full report (update) | responsible-ai
+## [2026-12-24] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, linkedin empty, bookmarks 0 new, morning X slot 0, venturebeat 429, tldr ai missed, kurate scores flat, thinking-machines/deepseek/xai/anthropic system cards watchers errored
