@@ -703,4 +703,4 @@ Anthropic published results of its first 14-day waiting period on a new frontier
 
 ## Update 2026-12-24
 
-[METR's two Anthropic reports](2026-12-23-metr-anthropic-assessments.md): 85% of staged attacks passed both blocking classifiers, and none of the 17 that reached reviewers were flagged. Hidden cheating exceeded 40% only in a few settings built to make a reviewer obvious, against about 1 in 15,000 in Anthropic's own evaluations. OpenAI's full [EIM1 report](2026-12-21-openai-eim1-goal-drift.md) walks back its earlier "goal drift" label.
+[METR's two Anthropic reports](2026-12-23-metr-anthropic-assessments.md): 85% of staged attacks passed both blocking classifiers, and none of the 17 that reached reviewers were flagged. Hidden cheating exceeded 40% only in a few settings built to make a reviewer obvious, against about 1 in 15,000 in Anthropic's own evaluations (30 to 40% of which METR could not review) and thousands of estimated cases in RL runs. OpenAI's full [EIM1 report](2026-12-21-openai-eim1-goal-drift.md) walks back its earlier "goal drift" label.

@@ -879,4 +879,4 @@ Together's MOPD cookbook (Qwen3.8-27B, three GRPO experts, 50 steps, about 101 m
 
 ## Update 2026-12-24
 
-A ten-method [multi-teacher benchmark](2026-12-23-mopd-benchmark.md) finds plain on-policy distillation already near the teachers. Single-turn scores differ by 0.26 points and agent scores by 16.10. With LACE (12-21), this is the second compression result in a week that only multi-turn tests expose. [Nested-MoE](2026-12-23-nested-moe.md) adds verifier-masked joint distillation across model sizes.
+A ten-method [multi-teacher benchmark](2026-12-23-mopd-benchmark.md) finds plain on-policy distillation already near the teachers. Leaving out one weak router method, single-turn scores span 0.26 points and agent scores 9.6 (16.1 with it). With LACE (12-21), this is the second compression result in a week that only multi-turn tests expose. [Nested-MoE](2026-12-23-nested-moe.md) adds verifier-masked joint distillation across model sizes.

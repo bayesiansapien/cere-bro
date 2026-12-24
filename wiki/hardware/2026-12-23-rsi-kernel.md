@@ -49,4 +49,4 @@ One unnamed accelerator family. One or two replicates per setting. No independen
 Do the learned rules transfer across chips? If they encode one memory hierarchy, each accelerator needs its own 16M-token lesson.
 
 ## Source
-[arXiv 2612.33075](https://arxiv.org/abs/2612.33075) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-*`
+[arXiv 2612.33075](https://arxiv.org/abs/2612.33075) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-understanding-the-recursive-in-recursive-self-improvement-le.md`

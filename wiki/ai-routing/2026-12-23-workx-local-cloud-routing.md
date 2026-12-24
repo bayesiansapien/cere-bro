@@ -54,4 +54,4 @@ Nine conversations is tiny, and they are simulated. The router looks at the curr
 Train the router on trajectory outcome: predicted future cloud tokens and final score, given that this turn runs locally.
 
 ## Source
-[arXiv 2612.36899](https://arxiv.org/abs/2612.36899) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-*`
+[arXiv 2612.36899](https://arxiv.org/abs/2612.36899) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-workx-a-privacy-first-and-cost-efficient-ai-assistant.md`

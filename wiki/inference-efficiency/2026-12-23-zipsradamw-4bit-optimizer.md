@@ -15,4 +15,4 @@ Single author, single GPU or node. No global gradient clipping in step-in-backwa
 Training-side companion to the [quantization](quantization.md) page, which is mostly about inference. Kurate lists it at cs.LG #6, but every Kurate score was identical this window, so that rank carries no information.
 
 ## Source
-[arXiv 2612.32866](https://arxiv.org/abs/2612.32866) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-*`
+[arXiv 2612.32866](https://arxiv.org/abs/2612.32866) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-zipsradamw-masterless-4-bit-adamw-via-emb32-ln32-protection.md`

@@ -2715,7 +2715,7 @@ Catalog of all pages. Updated on every ingest.
 | [Daily digest 2026-12-24](daily-digest/2026-12/2026-12-24.md) | Nested-MoE, FuseSpec, WorkX, loop count as a dial, RSI-Kernel, chip export act, METR reports |
 | [2026-12-23-nested-moe.md](inference-efficiency/2026-12-23-nested-moe.md) | Nested-MoE: eight sizes from one checkpoint, half capacity keeps 93 to 98.4% |
 | [2026-12-23-fusespec-self-speculative.md](inference-efficiency/2026-12-23-fusespec-self-speculative.md) | FuseSpec: verify and draft in one pass, 2.90 to 3.63x at concurrency one |
-| [2026-12-23-mopd-benchmark.md](inference-efficiency/2026-12-23-mopd-benchmark.md) | Ten multi-teacher distillation methods tie on single turns, split by 16 points on agents |
+| [2026-12-23-mopd-benchmark.md](inference-efficiency/2026-12-23-mopd-benchmark.md) | Nine of ten multi-teacher distillation methods tie on single turns, spread by 9.6 points on agents |
 | [2026-12-23-zipsradamw-4bit-optimizer.md](inference-efficiency/2026-12-23-zipsradamw-4bit-optimizer.md) | 4-bit AdamW with no full-precision master copy, 3.10 to 3.70 bytes per parameter |
 | [2026-12-23-workx-local-cloud-routing.md](ai-routing/2026-12-23-workx-local-cloud-routing.md) | WorkX: per-turn laptop or cloud routing, 42.61% fewer cloud tokens, 9-point quality loss |
 | [2026-12-23-rsi-kernel.md](hardware/2026-12-23-rsi-kernel.md) | RSI-Kernel: agent learns reusable search rules for kernel optimization |

@@ -49,4 +49,4 @@ Needs a deterministic verifier. Every layer keeps the same expert count. Weights
 Per-request size selection is the open step. The family is already nested, so a router could choose a prefix length per query without loading a second model.
 
 ## Source
-[arXiv 2612.37744](https://arxiv.org/abs/2612.37744) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-*`
+[arXiv 2612.37744](https://arxiv.org/abs/2612.37744) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-nested-moe-learning-a-model-family-across-memory-budgets-fro.md`

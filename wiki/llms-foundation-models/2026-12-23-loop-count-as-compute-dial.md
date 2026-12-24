@@ -1,6 +1,6 @@
 # Loop count as a compute dial: Dory 2.0, GLM-5.4 and looped self-assessment
 
-**TL;DR.** A looped transformer runs the same layers several times, adding depth without adding weights. Three releases now measure what that buys. NVIDIA exposes loop count per request, Z.ai ships a 754B looped flagship as open weights, and a study finds extra loops also make a model better at knowing when it is wrong.
+**TL;DR.** A looped transformer runs the same layers several times, adding depth without adding weights. Three releases now measure what that buys. NVIDIA exposes loop count per request, Z.ai ships a 754B looped flagship as open weights, and a study finds extra loops also make a model's confidence better calibrated.
 
 <div class="dg-title">Loop count becomes a dial you set per request</div>
 <div class="dg-sub">The weights stay the same size. Only the number of passes changes.</div>
@@ -48,7 +48,7 @@ flowchart LR
 
 ## Looping and self-assessment (2612.36998)
 - Tested on VarLoop (26.4B total, 3.4B active) at one to five loops and three reasoning efforts.
-- Going from one loop to two costs 8.6% more and cuts calibration error (ECE, the gap between stated confidence and accuracy) by 6.3 points.
+- Going from one loop to two costs 8.6% more and cuts calibration error (ECE, the gap between stated confidence and accuracy) by 6.3 points. AUROC, the ability to rank right answers above wrong ones, rises only 1.3 points.
 - Five loops at low effort and one loop at high effort cost about the same. Five loops are better calibrated (22.3 against 30.3).
 - Longer written reasoning can raise confidence in wrong answers. The model stays overconfident throughout.
 - Cost is estimated as tokens times layers, not measured latency.
@@ -59,7 +59,7 @@ flowchart LR
 - Concept page: [looped transformers](looped-transformers.md). Confidence links to [LLM routing](../ai-routing/llm-routing.md).
 
 ## Research angle
-Better confidence at the second loop is a routing signal. Run two loops, then spend loops three and four only when confidence is low.
+Test two-loop confidence as a routing signal: spend loops three and four only when confidence is low. The 1.3-point AUROC gain suggests it may be weak, since escalation depends on ranking, not calibration.
 
 ## Source
 [Dory 2.0 card](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16) · [paper](https://arxiv.org/abs/2610.12582) · [GLM-5.4 card](https://huggingface.co/zai-org/GLM-5.4) · [self-assessment paper](https://arxiv.org/abs/2612.36998) · [Turing Post thread](https://x.com/TheTuringPost/status/2135927402740281722)

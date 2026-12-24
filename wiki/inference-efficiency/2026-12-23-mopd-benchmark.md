@@ -1,9 +1,9 @@
-# Multi-teacher distillation: ten methods tie, until the task has many turns (2612.36522)
+# Multi-teacher distillation: nine of ten methods tie, until the task has many turns (2612.36522)
 
-**TL;DR.** A controlled comparison of ten ways to merge six specialist teachers into one student by on-policy distillation (the student writes, a teacher scores each token). The plain method is already near the teachers. The variants look identical on single-turn tests and split by 16 points on agent tasks.
+**TL;DR.** A controlled comparison of ten ways to merge six specialist teachers into one student by on-policy distillation (the student writes, a teacher scores each token). The plain method is already near the teachers. Nine of the ten look identical on single-turn tests, then spread by 9.6 points on agent tasks.
 
 <div class="dg-title">Six teachers, one student, and a failure you only see over many turns</div>
-<div class="dg-sub">Single-turn tests rate almost every method the same.</div>
+<div class="dg-sub">Nine of ten methods look the same on single-turn tests.</div>
 
 ```mermaid
 flowchart LR
@@ -11,7 +11,7 @@ flowchart LR
   S["Student<br/><small>2B, 4B or 9B</small>"] --> L
   L --> M["Merged student<br/><small>one model, six skills</small>"]
   M -->|"one turn"| A["Math, code, instructions<br/><small>0.26-point spread</small>"]
-  M -->|"many turns"| B["Agent tasks<br/><small>16.10-point spread</small>"]
+  M -->|"many turns"| B["Agent tasks<br/><small>9.6-point spread</small>"]
   class T,S input
   class L loop
   class M core
@@ -31,7 +31,7 @@ flowchart LR
 ## Results
 - 2B, 4B and 9B students, 14 benchmarks, 450 checkpoint evaluations, 12,915.4 TPU-hours.
 - **Single turn:** three-scale means span 0.26 points across all methods except MOPD-Router.
-- **Agent tasks** (ALFWorld, WebShop, Search-QA): means span 16.10 points, from 40.55% to 56.65%.
+- **Agent tasks** (ALFWorld, WebShop, Search-QA): the same nine methods span 9.6 points, from 47.05% (vOPD) to 56.65%. Including MOPD-Router (40.55%), the paper reports 16.10.
 - **Collapse is sudden.** The 2B EOPD student reached 84.52% on WebShop at step 80 and scored 0.00% at step 300, because it stopped writing required brackets.
 - **Candidate support matters.** Training only on the teacher's top tokens left the 2B student at 12.25% on Search-QA, below its untrained 13.74%. Using the student's own top tokens gave 32.54%.
 - **Speed differs.** AOPD learns fastest over the run but ranks fifth at the end.
@@ -45,4 +45,4 @@ flowchart LR
 - Concept page: [knowledge distillation](knowledge-distillation.md).
 
 ## Source
-[arXiv 2612.36522](https://arxiv.org/abs/2612.36522) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-*`
+[arXiv 2612.36522](https://arxiv.org/abs/2612.36522) · raw: HuggingFace daily papers, `raw/huggingface/2026-12-23-benchmarking-multi-teacher-on-policy-distillation-for-practi.md`
