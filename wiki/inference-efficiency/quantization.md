@@ -407,3 +407,7 @@ QScientist co-designs quantization schemes and GPU kernels per deployment, repor
 ## Update 2026-12-22
 
 [LACE](2026-12-21-agentic-cost-low-rank-compression.md) shows low-rank compression degrades agentic abilities (tool use, long-context reuse, interactive tasks) through distorted query/key attention, and AttnAlign (aligning attention to the full model) recovers much of it. Compression evaluated on single-turn benchmarks can look fine and still fail in multi-turn loops. Separately, LLM Compressor 0.16 (vLLM project) added expert pruning (RAZOR, AIMER, HOPE) and LUT-B codebook quantization.
+
+## Update 2026-12-24
+
+[ZipSRAdamW](2026-12-23-zipsradamw-4bit-optimizer.md) removes the full-precision master weights from 4-bit AdamW using unbiased stochastic rounding: 3.10 to 3.70 bytes per parameter against 12.0 for FP32 AdamW. Single author, single node.

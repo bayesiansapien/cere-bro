@@ -876,3 +876,7 @@ Together's MOPD cookbook (Qwen3.8-27B, three GRPO experts, 50 steps, about 101 m
 ## Update 2026-12-21
 
 [Merge Once, Then Distill](2026-12-21-merge-once-then-distill.md): in multi-teacher distillation the starting weights matter more than the loop. From merged experts, 25 steps beat fully trained baselines (4.1x wall-clock over 100 steps from the usual start). Tested at 3B to 4B only.
+
+## Update 2026-12-24
+
+A ten-method [multi-teacher benchmark](2026-12-23-mopd-benchmark.md) finds plain on-policy distillation already near the teachers. Single-turn scores differ by 0.26 points and agent scores by 16.10. With LACE (12-21), this is the second compression result in a week that only multi-turn tests expose. [Nested-MoE](2026-12-23-nested-moe.md) adds verifier-masked joint distillation across model sizes.

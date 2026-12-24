@@ -303,3 +303,7 @@ DFlash is now the baseline everyone beats. [ChainFlow](2026-11-09-chainflow-spec
 ## 2026-12-20: fine-tuning drifts the drafter
 
 [Drafter realignment](2026-12-20-dflash2-drafter-realignment.md): a base-model DFlash2 drafter gave only +15% on a fine-tuned 35B MoE; re-distilled on the tuned model's traces it reached 112.7 tok/s from a 66.9 baseline (single-author, one DGX Spark, greedy). Second drafter failure mode after long-context decay (10-20 DLite).
+
+## Update 2026-12-24
+
+[FuseSpec](2026-12-23-fusespec-self-speculative.md) verifies the current draft and writes the next one in a single target pass, using a LoRA active only on drafting rows. It averages 2.90 to 3.63x over plain decoding on 8B to 27B targets, and its lead over DSpark grows with context length. Measured at concurrency one only. Third self-drafting design this month after LoopMax (12-09) and OmegaLoop (12-22).

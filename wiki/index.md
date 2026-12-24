@@ -2707,3 +2707,20 @@ Catalog of all pages. Updated on every ingest.
 | [2026-12-22-omegaloop-deep-looping.md](llms-foundation-models/2026-12-22-omegaloop-deep-looping.md) | OmegaLoop: cross-loop residual training and loop-based speculative decoding |
 | [2026-12-22-sand-decide-when-to-think.md](inference-efficiency/2026-12-22-sand-decide-when-to-think.md) | SAND: reason only when two non-thinking drafts disagree, up to 41% fewer tokens |
 | [2026-12-22-ironwood-disaggregated-glm-serving.md](hardware/2026-12-22-ironwood-disaggregated-glm-serving.md) | Google/RadixArk: disaggregated P/D serving of GLM-5.3-Flash on Ironwood TPU, +15 to 62% per chip |
+
+## 2026-12-24
+
+| Page | Summary |
+|------|---------|
+| [Daily digest 2026-12-24](daily-digest/2026-12/2026-12-24.md) | Nested-MoE, FuseSpec, WorkX, loop count as a dial, RSI-Kernel, chip export act, METR reports |
+| [2026-12-23-nested-moe.md](inference-efficiency/2026-12-23-nested-moe.md) | Nested-MoE: eight sizes from one checkpoint, half capacity keeps 93 to 98.4% |
+| [2026-12-23-fusespec-self-speculative.md](inference-efficiency/2026-12-23-fusespec-self-speculative.md) | FuseSpec: verify and draft in one pass, 2.90 to 3.63x at concurrency one |
+| [2026-12-23-mopd-benchmark.md](inference-efficiency/2026-12-23-mopd-benchmark.md) | Ten multi-teacher distillation methods tie on single turns, split by 16 points on agents |
+| [2026-12-23-zipsradamw-4bit-optimizer.md](inference-efficiency/2026-12-23-zipsradamw-4bit-optimizer.md) | 4-bit AdamW with no full-precision master copy, 3.10 to 3.70 bytes per parameter |
+| [2026-12-23-workx-local-cloud-routing.md](ai-routing/2026-12-23-workx-local-cloud-routing.md) | WorkX: per-turn laptop or cloud routing, 42.61% fewer cloud tokens, 9-point quality loss |
+| [2026-12-23-rsi-kernel.md](hardware/2026-12-23-rsi-kernel.md) | RSI-Kernel: agent learns reusable search rules for kernel optimization |
+| [2026-12-23-export-controls-modernization-act.md](hardware/2026-12-23-export-controls-modernization-act.md) | S. 6088: chipmaking tools, remote GPU rental and distillation controls |
+| [2026-12-23-loop-count-as-compute-dial.md](llms-foundation-models/2026-12-23-loop-count-as-compute-dial.md) | Dory 2.0, GLM-5.4 and looped self-assessment |
+| [2026-12-23-hy41-flash-agent-venus.md](llms-foundation-models/2026-12-23-hy41-flash-agent-venus.md) | Tencent Hy4.1 Flash and Ant Agent-Venus |
+| [2026-12-23-intellect-4-harness-cotraining.md](agentic-systems/2026-12-23-intellect-4-harness-cotraining.md) | INTELLECT-4 harness co-training and INTELLECT-5-mini |
+| [2026-12-23-metr-anthropic-assessments.md](responsible-ai/2026-12-23-metr-anthropic-assessments.md) | METR control and alignment reports on Anthropic |

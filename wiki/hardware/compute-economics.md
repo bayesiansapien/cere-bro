@@ -675,3 +675,7 @@ Nscale paused a West Virginia site Anthropic plans to use, citing financing, and
 ## Update 2026-12-21
 
 [SemiAnalysis on Inner Mongolia](2026-12-21-inner-mongolia-datacenters.md): about 34GW committed, 4GW delivered, $0.055/kWh, grid connection the expected 2027 limit. OpenAI's lenders reportedly want three-year rather than five-year loans.
+
+## Update 2026-12-24
+
+[Export Controls Modernization Act](2026-12-23-export-controls-modernization-act.md) awaits signature. It covers chipmaking tools, remote GPU rental (February 17 compliance) and distillation. SemiAnalysis warns of rare-earth retaliation. Small neoclouds now borrow at about 15% (Corvex), more than twice the implied yield on CoreWeave's $4.3B financing.

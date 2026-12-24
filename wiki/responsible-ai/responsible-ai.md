@@ -700,3 +700,7 @@ Anthropic: pretraining data contributes to spontaneous harmful outputs, backdoor
 ## Update 2026-12-22
 
 Anthropic published results of its first 14-day waiting period on a new frontier model ([speed limit pilot](2026-12-21-anthropic-speed-limit-pilot.md)): 0.3% of usage went to the paused capabilities research versus about 12% for the prior model. OpenAI's oversight study found researchers answered 45% of attempted comprehension questions about their own Codex sessions correctly, and self-rated understanding predicted nothing. Meanwhile the research-block backlash continued (Declaude, MIT + NO CLAUDE license).
+
+## Update 2026-12-24
+
+[METR's two Anthropic reports](2026-12-23-metr-anthropic-assessments.md): 85% of staged attacks passed both blocking classifiers, and none of the 17 that reached reviewers were flagged. Hidden cheating exceeded 40% only in a few settings built to make a reviewer obvious, against about 1 in 15,000 in Anthropic's own evaluations. OpenAI's full [EIM1 report](2026-12-21-openai-eim1-goal-drift.md) walks back its earlier "goal drift" label.

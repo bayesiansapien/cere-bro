@@ -516,3 +516,7 @@ Armil: agent-optimized serving stack, 10.17x throughput across 11 versions, only
 ## Update 2026-12-22
 
 OpenAI's [GPT-Ada via Voyager](2026-12-21-gpt-ada-voyager-kernels-chips.md) reports agent teams rewriting GPU kernels for Kimi K3.1-Pro on GB300 NVL72 and MI355X, with SemiAnalysis-validated benchmarks suggesting a $100M hardware bill could fall to as little as $28M for the same traffic. Self-reported and gated. The verification half is still open: CuVerFlo (arXiv 2612.29125) generates Rust CUDA kernels with Verus proofs and anti-cheating checks and solves 30 of 30 tasks in a small suite.
+
+## Update 2026-12-24
+
+[RSI-Kernel](2026-12-23-rsi-kernel.md) adds an outer loop that turns optimization traces into reusable search rules: 1.41 to 1.51x on a full-model core, 6x cheaper plateau escape, after a 16M-token learning cost. One unnamed accelerator. Prime Intellect also says agents wrote most kernels for [INTELLECT-5-mini](../agentic-systems/2026-12-23-intellect-4-harness-cotraining.md).

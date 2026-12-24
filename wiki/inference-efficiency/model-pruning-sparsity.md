@@ -324,3 +324,7 @@ Training-free MoE expert pruning (2610.41366): whether survivors' gates are reno
 - **Millie 2** ([summary](2026-12-04-millie-2-177b-on-phones.md)): expert choice biased toward experts already in RAM; only shared quantization scales are trained under that constraint.
 - **XSP** ([serving shorts](2026-12-04-serving-shorts-megakernels-pd-split-xsp.md)): training-free structural pruning for DiTs (low-rank AdaLN -98.2%, DP-chosen FFN widths, least-squares repair); MiniMax-H3-Image 33B to 16B.
 - Pattern: after Model Carving (11-24) and the FFN-PCA result (11-26) said "allocate by measured demand," KEEP and Millie 2 measure demand at request and layer time.
+
+## Update 2026-12-24
+
+[Nested-MoE](2026-12-23-nested-moe.md) turns one mixture-of-experts checkpoint into eight nested sizes. At half capacity, seven backbones keep 93.0 to 98.4% of teacher score. This is in tension with KEEP (12-04), which found static expert pruning fails past about 50% because important experts vary by prompt. Recovery distillation is the main difference, and there is no head-to-head yet.

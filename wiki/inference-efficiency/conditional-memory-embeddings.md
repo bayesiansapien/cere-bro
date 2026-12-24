@@ -86,3 +86,7 @@ The tidy story would be "memory stores facts, experts reason." The ablations say
 ## 2026-11-20: a third route, share one table
 
 [Chorus (2611.23386)](2026-11-20-chorus-shared-ngram-embeddings.md): one shared n-gram table read per layer through a hidden-state-dependent rescale plus a layer projection. 1.2B table parameters beat Engram and FactorEngram at 9.6B (87% smaller), across 20M to 9.6B; Ember optimizer cuts table optimizer memory 99.2%. Alongside prefetch (Engram) and compress (CP, OPTIC), Chorus removes per-layer duplication at design time. Token-ID addressing (and so prefetch) is preserved for the raw row.
+
+## Update 2026-12-24
+
+[Hy4.1 Flash](../llms-foundation-models/2026-12-23-hy41-flash-agent-venus.md) puts 63.5B of its 220B parameters in an Engram n-gram lookup table and runs about 12B per token.

@@ -246,3 +246,7 @@ IBM and Cornell's looped prediction transformer shares one KV cache across loops
 ## Update 2026-12-23
 
 [OmegaLoop](2026-12-22-omegaloop-deep-looping.md) (4.8B MoE, 0.46B active): Cross-Loop Residual plus stochastic-depth supervision make accuracy rise monotonically with loops, and shallow loops then verify drafts for speculative decoding. A second paper, "Don't Restart the Loop" (2612.24815), carries hidden state across denoising steps in looped diffusion LMs (up to 1.3B) so the model loops less per step. The Information (12-22) calls OpenAI's gated GPT-Ada a likely production loop transformer.
+
+## Update 2026-12-24
+
+[Loop count as a compute dial](2026-12-23-loop-count-as-compute-dial.md): Dory 2.0 4B exposes one to four loops per request, with most of the gain at the second (AIME 2025 74.8 to 91.4). GLM-5.4 ships a 754B looped flagship as open weights. A VarLoop study finds a second loop cuts calibration error by 6.3 points for 8.6% more estimated cost. OmegaLoop evidence at 7B or more active parameters is still missing.

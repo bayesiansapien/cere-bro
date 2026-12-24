@@ -1018,3 +1018,7 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 ## Update 2026-12-22
 
 [vHarness](2026-12-21-vharness-verified-kernel.md) adds a correctness axis: a small formally verified kernel owns harness control state and blocks 52% of historical Pi and DeepSeek Harness bugs for about 1 ms per turn. Same week: Microsoft's Agensh 1.5 (16 self-organized agents beat 1 at equal agent-hours), Salesforce's swarm study (agents verify each other in under 9% of tasks), and MIT's Activation Contexts (harness writes latent values into a frozen model; 9 to 19x fewer tokens on retrieval QA).
+
+## Update 2026-12-24
+
+[INTELLECT-4](2026-12-23-intellect-4-harness-cotraining.md), trained in its own harness, scores 71.6% at $0.067 per episode there and 66.7% at $0.192 in Claude Code with the same weights. Microsoft's Boxbox lets a coding agent pause and rewrite its harness mid-task, without production safeguards ([The Decoder](https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/)).
