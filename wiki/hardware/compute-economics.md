@@ -679,3 +679,7 @@ Nscale paused a West Virginia site Anthropic plans to use, citing financing, and
 ## Update 2026-12-24
 
 [Export Controls Modernization Act](2026-12-23-export-controls-modernization-act.md) awaits signature. It covers chipmaking tools, remote GPU rental (February 17 compliance) and distillation. SemiAnalysis warns of rare-earth retaliation. Small neoclouds now borrow at about 15% (Corvex), more than twice the implied yield on CoreWeave's $4.3B financing.
+
+## Update 2026-12-25
+
+[LLM agents beat commercial EDA tools from scratch](2026-12-25-agent-written-eda-tools.md): An agent given design files and a C++ compiler wrote its own chip layout tools and refined them using checker scores. Reported to beat OpenROAD and a commercial tool on all five metrics across 7 RISC-V designs at 2 process nodes. Caveat: Seven small designs are far from a production chip. Read from the abstract and feed summary only.

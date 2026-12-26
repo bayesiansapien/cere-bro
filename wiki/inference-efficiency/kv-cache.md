@@ -1036,3 +1036,7 @@ Two agent-serving papers push the cache story in opposite but compatible directi
 ## Update 2026-12-26
 
 Three results frame the cache as state with a price. [2KB Token](2026-12-25-2kb-token-shared-kv-code.md) shares one int4 code across all layers (64-72x) and attends to it directly. [ReSink](2026-12-25-resink-hybrid-attention-sinks.md) shows eviction with retained recurrent state strips attention sinks in hybrid models and loops them. Unverified community claims: a flat 27 MB cache on a 35B model ([repo](https://github.com/Symbolia-Assurance/hybrid-cls-v2)) and Fermion-KV up to 5x.
+
+## Update 2026-12-25
+
+[MFlashKV: full KV history on one SSD, index on one GPU](2026-12-25-mflashkv-ssd-kv-offload.md): Qwen4-35B-A3B's sparse attention reads very few past blocks per step. MFlashKV keeps the whole KV cache on an NVMe drive and fetches pages three layers ahead. 905 tok/s aggregate for 16 requests of 1M tokens each on one RTX 5090 (56.6 tok/s each). Caveat: Team-reported aggregate throughput after warmup. It relies on a model with sparse attention layers and a fine-tuned indexer.

@@ -414,4 +414,4 @@ QScientist co-designs quantization schemes and GPU kernels per deployment, repor
 
 ## Update 2026-12-26
 
-[VECD-MoE](2026-12-24-vecd-moe-quantized-self-speculation.md) corrects 4-bit expert error at run time and reallocates precision by routing rank. Community claims of ternary Qwen3.8-27B (6.16 GB) keep circulating with no independent evals.
+[VECD-MoE](2026-12-25-vecd-moe-runtime-quantization-compensation.md) corrects 4-bit expert error at run time and reallocates precision by routing rank. Community claims of ternary Qwen3.8-27B (6.16 GB) keep circulating with no independent evals.

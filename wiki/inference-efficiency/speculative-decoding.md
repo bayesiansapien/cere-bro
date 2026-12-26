@@ -318,4 +318,4 @@ DFlash is now the baseline everyone beats. [ChainFlow](2026-11-09-chainflow-spec
 
 ## Update 2026-12-26
 
-[VECD-MoE](2026-12-24-vecd-moe-quantized-self-speculation.md): in 4-bit MoE self-speculation about 90% of the leftover acceptance gap is expert numerical error, fixable online. Ling-3.3-flash ships a [DSpark drafter](../llms-foundation-models/2026-12-24-ling-33-flash.md) on day one, and a [DFlash2 drafter for GLM-5.4](https://huggingface.co/RedHatAI/GLM-5.4-DFlash2) reports 6.4 accepted length on GSM8K.
+[VECD-MoE](2026-12-25-vecd-moe-runtime-quantization-compensation.md): in 4-bit MoE self-speculation about 90% of the leftover acceptance gap is expert numerical error, fixable online. Ling-3.3-flash ships a [DSpark drafter](../llms-foundation-models/2026-12-24-ling-33-flash.md) on day one, and a [DFlash2 drafter for GLM-5.4](https://huggingface.co/RedHatAI/GLM-5.4-DFlash2) reports 6.4 accepted length on GSM8K.
