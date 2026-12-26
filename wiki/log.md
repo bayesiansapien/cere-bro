@@ -2646,3 +2646,13 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-25] ingest | Is AI Becoming an Expert Reasoner? Reasoning token efficiency over time | llms-foundation-models
 ## [2026-12-25] ingest | LiveGeneBench: agents on prospective human genetics discovery | agentic-systems
 ## [2026-12-25] digest | daily digest | gaps: reddit 403, linkedin empty, venturebeat empty, 0 bookmarks, morning X slot 0, several lab watchers
+## [2026-12-26] ingest | 2KB Token | inference-efficiency
+## [2026-12-26] ingest | ReSink | inference-efficiency
+## [2026-12-26] ingest | VECD-MoE | inference-efficiency
+## [2026-12-26] ingest | Ling-3.3-flash | llms-foundation-models
+## [2026-12-26] ingest | CalibFlow and DESA | inference-efficiency
+## [2026-12-26] ingest | Async RL node balance | inference-efficiency
+## [2026-12-26] ingest | EpiC | inference-efficiency
+## [2026-12-26] ingest | RSIBench and RSI-Galaxy | agentic-systems
+## [2026-12-26] ingest | PAWL | agentic-systems
+## [2026-12-26] ingest | Agents building EDA tools | hardware

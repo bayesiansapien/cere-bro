@@ -1032,3 +1032,7 @@ Two agent-serving papers push the cache story in opposite but compatible directi
 ## Update 2026-12-23
 
 [StrideKV](2026-12-22-stridekv-periodic-kv-retrieval.md) attacks the offloaded-cache case: adaptive KV retrieval stops working at batch scale (correction rate 14% to 84% from B=1 to B=32) because per-request corrections do not align. A fixed stride shared across the batch (retrieve every second step) keeps accuracy within 0.6 points of ShadowKV and gains 34 to 66% decode throughput on A100. Pattern: scheduling and admission (this, Prefix-Cache Thrashing 12-19, TurboReflect 12-21) are now as active as compression.
+
+## Update 2026-12-26
+
+Three results frame the cache as state with a price. [2KB Token](2026-12-25-2kb-token-shared-kv-code.md) shares one int4 code across all layers (64-72x) and attends to it directly. [ReSink](2026-12-25-resink-hybrid-attention-sinks.md) shows eviction with retained recurrent state strips attention sinks in hybrid models and loops them. Unverified community claims: a flat 27 MB cache on a 35B model ([repo](https://github.com/Symbolia-Assurance/hybrid-cls-v2)) and Fermion-KV up to 5x.

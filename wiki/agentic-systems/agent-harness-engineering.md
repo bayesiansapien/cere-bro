@@ -1030,3 +1030,7 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 ## Update 2026-12-25
 
 [Session Master Kit: running a long-lived coding loop across sessions](2026-12-25-session-master-kit.md): An open-source kit keeps one planning session and many workers going across context limits, with an append-only ledger for decisions. Average main-session context per request fell from about 380k to 185k tokens between two periods. Caveat: One developer, before-and-after comparison, no control.
+
+## Update 2026-12-26
+
+[RSIBench and RSI-Galaxy](2026-12-25-rsibench-rsi-galaxy.md): harness self-edits help but transfer unevenly, so held-out tests are required. [PAWL](2026-12-23-pawl-skill-lock-in.md) removes harmful skills using random withholding. Handoffs lose state: [2612.40097](https://arxiv.org/abs/2612.40097) finds agents reverse 32.7% of full-record decisions.

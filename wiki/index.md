@@ -2754,3 +2754,16 @@ Catalog of all pages. Updated on every ingest.
 | Page | Summary |
 |---|---|
 | [2026-12-25](daily-digest/2026-12/2026-12-25.md) | Runtime quantization repair, async RL node ratio, looped models, export act |
+
+## Added 2026-12-26
+
+- [2KB Token](inference-efficiency/2026-12-25-2kb-token-shared-kv-code.md): one shared int4 code for all layers' KV, 64-72x
+- [ReSink](inference-efficiency/2026-12-25-resink-hybrid-attention-sinks.md): training-free fix for hybrid-model loops after KV eviction
+- [VECD-MoE](inference-efficiency/2026-12-24-vecd-moe-quantized-self-speculation.md): online error compensation for 4-bit MoE self-speculation
+- [Ling-3.3-flash](llms-foundation-models/2026-12-24-ling-33-flash.md): 560B hybrid-linear MoE with DSpark drafter
+- [CalibFlow and DESA](inference-efficiency/2026-12-25-calibflow-desa-model-merging.md): activation- and budget-aware model merging
+- [Async RL node balance](inference-efficiency/2026-12-24-async-rl-node-balance.md): node ratio matters more than staleness caps
+- [EpiC](inference-efficiency/2026-12-25-epic-self-distillation.md): self-distillation driven by the reflection gap
+- [RSIBench and RSI-Galaxy](agentic-systems/2026-12-25-rsibench-rsi-galaxy.md): self-improving harnesses and held-out transfer
+- [PAWL](agentic-systems/2026-12-23-pawl-skill-lock-in.md): removing harmful self-learned skills
+- [Agents building EDA tools](hardware/2026-12-25-agents-build-eda-tools.md): MetaEDA-Bench and agent-written chip tools

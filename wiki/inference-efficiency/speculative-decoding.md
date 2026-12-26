@@ -315,3 +315,7 @@ DFlash is now the baseline everyone beats. [ChainFlow](2026-11-09-chainflow-spec
 ## Update 2026-12-25
 
 [GLM-5.4-DFlash2: a released drafter for the looped 754B flagship](2026-12-25-glm-54-dflash2-drafter.md): Red Hat released a 1.92B draft model for GLM-5.4, trained with the vLLM project's Speculators library. It proposes seven tokens per step. Mean acceptance length 6.41 on GSM8K, 5.98 on HumanEval, 3.87 on MT-Bench. Caveat: These are acceptance figures, not end-to-end speedups.
+
+## Update 2026-12-26
+
+[VECD-MoE](2026-12-24-vecd-moe-quantized-self-speculation.md): in 4-bit MoE self-speculation about 90% of the leftover acceptance gap is expert numerical error, fixable online. Ling-3.3-flash ships a [DSpark drafter](../llms-foundation-models/2026-12-24-ling-33-flash.md) on day one, and a [DFlash2 drafter for GLM-5.4](https://huggingface.co/RedHatAI/GLM-5.4-DFlash2) reports 6.4 accepted length on GSM8K.
