@@ -307,3 +307,11 @@ DFlash is now the baseline everyone beats. [ChainFlow](2026-11-09-chainflow-spec
 ## Update 2026-12-24
 
 [FuseSpec](2026-12-23-fusespec-self-speculative.md) verifies the current draft and writes the next one in a single target pass, using a LoRA active only on drafting rows. It averages 2.90 to 3.63x over plain decoding on 8B to 27B targets, and its lead over DSpark grows with context length. Measured at concurrency one only. Third self-drafting design this month after LoopMax (12-09) and OmegaLoop (12-22).
+
+## Update 2026-12-25
+
+[VECD-MoE: repairing low-bit experts at runtime in MoE self-speculative decoding](2026-12-25-vecd-moe-runtime-quantization-compensation.md): MoE (mixture-of-experts) models can draft with low-bit copies of their own experts and verify with full-precision weights. Low-bit drafts get fewer tokens accepted. This paper finds about 90% of the remaining gap is arithmetic error inside the experts, not wrong routing, and patches it at runtime from what the verifier computes. VECD-MoE keeps a temporary low-rank correction per expert. It cuts draft-to-target KL divergence by 48 to 50% with zero permanent extra bits. Caveat: Diagnostic and headline results are on Granite-3.1-3B-A800M. No wall-clock speedup over a separate drafter is in the abstract.
+
+## Update 2026-12-25
+
+[GLM-5.4-DFlash2: a released drafter for the looped 754B flagship](2026-12-25-glm-54-dflash2-drafter.md): Red Hat released a 1.92B draft model for GLM-5.4, trained with the vLLM project's Speculators library. It proposes seven tokens per step. Mean acceptance length 6.41 on GSM8K, 5.98 on HumanEval, 3.87 on MT-Bench. Caveat: These are acceptance figures, not end-to-end speedups.

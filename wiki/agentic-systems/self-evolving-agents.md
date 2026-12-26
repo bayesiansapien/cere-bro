@@ -456,3 +456,7 @@ Safety cost measured: [leaks and delayed poisoning](../responsible-ai/2026-12-08
 ## 2026-12-20: drift and broken graders
 
 [Three checks](2026-12-20-agent-eval-drift-audit-promptharness.md): RSI-Drift (accuracy 91-100% to 41-60% after silent platform changes), RSI-Audit (best auditor 57.5% at $111), PS-Harness (guarded coding agent matches prompt optimizers).
+
+## Update 2026-12-25
+
+[Skill Lock-In and PAWL: retiring harmful skills in self-evolving libraries](2026-12-25-pawl-skill-lock-in.md): Agents that save their own skills can keep harmful ones, because sparse use and lenient judges hide the harm. PAWL randomly withholds skills to build a matched no-skill baseline. Retires 16 of 18 planted harmful skills against 2 for a success-count baseline, in one optimistic-feedback setting. Caveat: Harmful skills are planted, and the judges are simulated in part.

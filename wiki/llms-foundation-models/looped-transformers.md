@@ -250,3 +250,7 @@ IBM and Cornell's looped prediction transformer shares one KV cache across loops
 ## Update 2026-12-24
 
 [Loop count as a compute dial](2026-12-23-loop-count-as-compute-dial.md): Dory 2.0 4B exposes one to four loops per request, with most of the gain at the second (AIME 2025 74.8 to 91.4). GLM-5.4 ships a 754B looped flagship as open weights. A VarLoop study finds a second loop cuts calibration error by 6.3 points for 8.6% more estimated cost. OmegaLoop evidence at 7B or more active parameters is still missing.
+
+## Update 2026-12-25
+
+[Polyphase Looped Language Models](2026-12-25-polyphase-looped-language-models.md): Looped models repeat one block of layers so the hidden state settles before decoding. That state is a single guess. Polyphase models compute K states around it in one pass and average their next-token distributions. From 140M to 1.3B parameters: lower validation loss and higher LAMBADA than Parcae at equal parameters and tokens. Caveat: Nothing above 1.3B parameters.

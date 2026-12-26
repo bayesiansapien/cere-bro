@@ -266,3 +266,7 @@ Budget internalization (2611.26172): Qwen3.5-4B RL-trained at a 4K cap gains 34.
 
 ## Update 2026-12-23
 [SAND](2026-12-22-sand-decide-when-to-think.md): 42 weight-edit/steering configurations failed to give non-thinking mode the benefit of reasoning, so SAND decodes two non-thinking drafts and reasons only on disagreement: 87 to 104% of the gap closed, up to 41% fewer tokens. Kimi K3.2 Flash (12-22) is the counter-example on the output side: it matches the Pro model's Intelligence Index score of 43 but averages 277K output tokens per task, eroding its $0.30 per million input price.
+
+## Update 2026-12-25
+
+[Is AI Becoming an Expert Reasoner? Reasoning token efficiency over time](../llms-foundation-models/2026-12-25-reasoning-token-efficiency.md): The paper measures tokens per correct solution against the shortest published human solution, across 15 frontier models. Tokens per correct solution fell 8.5x from o1 to GPT-6-Astra and 4.8x from Opus 4.5 to Fable 5.1, with accuracy up. Caveat: 40 competition problems. Proprietary reasoning traces are hidden.

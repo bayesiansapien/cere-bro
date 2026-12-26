@@ -1022,3 +1022,11 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 ## Update 2026-12-24
 
 [INTELLECT-4](2026-12-23-intellect-4-harness-cotraining.md), trained in its own harness, scores 71.6% at $0.067 per episode there and 66.7% at $0.192 in Claude Code with the same weights. Microsoft's Boxbox lets a coding agent pause and rewrite its harness mid-task, without production safeguards ([The Decoder](https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/)).
+
+## Update 2026-12-25
+
+[The Harness: code first, learned policy second, language model last](2026-12-25-the-harness-code-first.md): One harness turns a foundation model into a policy for robots, desktops and games. Each decision is tried by code, then by a learned policy, then by the language model. 59.4% on OSWorld, 13 points above the underlying GUI policy. Caveat: The Minecraft result is a single run. Token cost per task is not in the abstract.
+
+## Update 2026-12-25
+
+[Session Master Kit: running a long-lived coding loop across sessions](2026-12-25-session-master-kit.md): An open-source kit keeps one planning session and many workers going across context limits, with an append-only ledger for decisions. Average main-session context per request fell from about 380k to 185k tokens between two periods. Caveat: One developer, before-and-after comparison, no control.

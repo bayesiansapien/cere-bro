@@ -2636,3 +2636,13 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-24] ingest | METR assessments of Anthropic | responsible-ai
 ## [2026-12-24] ingest | OpenAI EIM-1 full report (update) | responsible-ai
 ## [2026-12-24] digest | daily digest, social-stream morning, media zone finalized | gaps: reddit empty, linkedin empty, bookmarks 0 new, morning X slot 0, venturebeat 429, tldr ai missed, kurate scores flat, thinking-machines/deepseek/xai/anthropic system cards watchers errored
+## [2026-12-25] ingest | VECD-MoE: repairing low-bit experts at runtime in MoE self-speculative decoding | inference-efficiency
+## [2026-12-25] ingest | GLM-5.4-DFlash2: a released drafter for the looped 754B flagship | inference-efficiency
+## [2026-12-25] ingest | Polyphase Looped Language Models | llms-foundation-models
+## [2026-12-25] ingest | Asynchronous RL Done Right: balance the nodes before bounding staleness | inference-efficiency
+## [2026-12-25] ingest | The Harness: code first, learned policy second, language model last | agentic-systems
+## [2026-12-25] ingest | Skill Lock-In and PAWL: retiring harmful skills in self-evolving libraries | agentic-systems
+## [2026-12-25] ingest | Session Master Kit: running a long-lived coding loop across sessions | agentic-systems
+## [2026-12-25] ingest | Is AI Becoming an Expert Reasoner? Reasoning token efficiency over time | llms-foundation-models
+## [2026-12-25] ingest | LiveGeneBench: agents on prospective human genetics discovery | agentic-systems
+## [2026-12-25] digest | daily digest | gaps: reddit 403, linkedin empty, venturebeat empty, 0 bookmarks, morning X slot 0, several lab watchers

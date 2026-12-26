@@ -2724,3 +2724,33 @@ Catalog of all pages. Updated on every ingest.
 | [2026-12-23-hy41-flash-agent-venus.md](llms-foundation-models/2026-12-23-hy41-flash-agent-venus.md) | Tencent Hy4.1 Flash and Ant Agent-Venus |
 | [2026-12-23-intellect-4-harness-cotraining.md](agentic-systems/2026-12-23-intellect-4-harness-cotraining.md) | INTELLECT-4 harness co-training and INTELLECT-5-mini |
 | [2026-12-23-metr-anthropic-assessments.md](responsible-ai/2026-12-23-metr-anthropic-assessments.md) | METR control and alignment reports on Anthropic |
+
+## inference-efficiency (2026-12-25)
+
+| Page | Summary |
+|---|---|
+| [2026-12-25-vecd-moe-runtime-quantization-compensation.md](inference-efficiency/2026-12-25-vecd-moe-runtime-quantization-compensation.md) | VECD-MoE: repairing low-bit experts at runtime in MoE self-speculative decoding |
+| [2026-12-25-glm-54-dflash2-drafter.md](inference-efficiency/2026-12-25-glm-54-dflash2-drafter.md) | GLM-5.4-DFlash2: a released drafter for the looped 754B flagship |
+| [2026-12-25-async-rl-node-ratio.md](inference-efficiency/2026-12-25-async-rl-node-ratio.md) | Asynchronous RL Done Right: balance the nodes before bounding staleness |
+
+## llms-foundation-models (2026-12-25)
+
+| Page | Summary |
+|---|---|
+| [2026-12-25-polyphase-looped-language-models.md](llms-foundation-models/2026-12-25-polyphase-looped-language-models.md) | Polyphase Looped Language Models |
+| [2026-12-25-reasoning-token-efficiency.md](llms-foundation-models/2026-12-25-reasoning-token-efficiency.md) | Is AI Becoming an Expert Reasoner? Reasoning token efficiency over time |
+
+## agentic-systems (2026-12-25)
+
+| Page | Summary |
+|---|---|
+| [2026-12-25-the-harness-code-first.md](agentic-systems/2026-12-25-the-harness-code-first.md) | The Harness: code first, learned policy second, language model last |
+| [2026-12-25-pawl-skill-lock-in.md](agentic-systems/2026-12-25-pawl-skill-lock-in.md) | Skill Lock-In and PAWL: retiring harmful skills in self-evolving libraries |
+| [2026-12-25-session-master-kit.md](agentic-systems/2026-12-25-session-master-kit.md) | Session Master Kit: running a long-lived coding loop across sessions |
+| [2026-12-25-livegenebench.md](agentic-systems/2026-12-25-livegenebench.md) | LiveGeneBench: agents on prospective human genetics discovery |
+
+## daily-digest (2026-12-25)
+
+| Page | Summary |
+|---|---|
+| [2026-12-25](daily-digest/2026-12/2026-12-25.md) | Runtime quantization repair, async RL node ratio, looped models, export act |

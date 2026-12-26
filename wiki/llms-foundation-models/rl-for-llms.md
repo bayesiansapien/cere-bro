@@ -315,3 +315,7 @@ Two results on RL's hidden costs. Training-inference mismatch ([summary](2026-11
 ## 2026-12-20: tolerate the rollout mismatch
 
 [REINFORCE-K](2026-12-20-reinforce-k-async-rl.md): unclipped importance sampling plus a KL penalty toward engine log-probs matches kernel-matching (TII) without the port. Alternative to Zero-TIM's bitwise identity (11-17).
+
+## Update 2026-12-25
+
+[Asynchronous RL Done Right: balance the nodes before bounding staleness](../inference-efficiency/2026-12-25-async-rl-node-ratio.md): Disaggregated asynchronous RL puts training and rollout on separate GPU nodes. The paper shows the train-to-rollout node ratio, not only the staleness cap, sets step time and staleness. 59 reasoning RL runs: balancing the ratio gives 1.80 to 2.15x update throughput and 1.47 to 2.24x faster time to target AIME accuracy. Caveat: Models are Qwen3-4B and Qwen3-30B-A3B. Larger clusters are untested.
