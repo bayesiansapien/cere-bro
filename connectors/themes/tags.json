@@ -1677,6 +1677,29 @@
 "rl-post-training",
 "gpu-kernels"
 ],
+"agentic-systems/2026-12-25-livegenebench.md": [
+"agent-evals"
+],
+"agentic-systems/2026-12-25-pawl-skill-lock-in.md": [
+"agent-memory",
+"self-improving-harness"
+],
+"agentic-systems/2026-12-25-rsibench-rsi-galaxy.md": [
+"self-improving-harness",
+"agent-evals"
+],
+"agentic-systems/2026-12-25-session-master-kit.md": [
+"harness-engineering",
+"agent-cost"
+],
+"agentic-systems/2026-12-25-the-harness-code-first.md": [
+"harness-engineering",
+"agent-cost"
+],
+"agentic-systems/2026-12-25-websitebench.md": [
+"agent-evals",
+"tool-use"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -3156,6 +3179,14 @@
 "self-improving-harness",
 "gpu-kernels",
 "harness-engineering"
+],
+"hardware/2026-12-25-agent-written-eda-tools.md": [
+"verified-optimization",
+"accelerators"
+],
+"hardware/2026-12-25-agents-build-eda-tools.md": [
+"verified-optimization",
+"accelerators"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5315,6 +5346,39 @@
 "quantization",
 "training-efficiency"
 ],
+"inference-efficiency/2026-12-25-2kb-token-shared-kv-code.md": [
+"kv-compression",
+"gpu-kernels"
+],
+"inference-efficiency/2026-12-25-async-rl-node-ratio.md": [
+"training-efficiency",
+"rl-post-training"
+],
+"inference-efficiency/2026-12-25-calibflow-desa-model-merging.md": [
+"moe-routing",
+"rl-post-training"
+],
+"inference-efficiency/2026-12-25-epic-self-distillation.md": [
+"distillation",
+"rl-post-training"
+],
+"inference-efficiency/2026-12-25-glm-54-dflash2-drafter.md": [
+"speculative-decoding",
+"frontier-models"
+],
+"inference-efficiency/2026-12-25-mflashkv-ssd-kv-offload.md": [
+"kv-reuse",
+"kv-eviction"
+],
+"inference-efficiency/2026-12-25-resink-hybrid-attention-sinks.md": [
+"kv-eviction",
+"architectures"
+],
+"inference-efficiency/2026-12-25-vecd-moe-runtime-quantization-compensation.md": [
+"speculative-decoding",
+"moe-routing",
+"quantization"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6330,6 +6394,18 @@
 "architectures",
 "test-time-compute"
 ],
+"llms-foundation-models/2026-12-24-ling-33-flash.md": [
+"frontier-models",
+"architectures",
+"speculative-decoding"
+],
+"llms-foundation-models/2026-12-25-polyphase-looped-language-models.md": [
+"architectures"
+],
+"llms-foundation-models/2026-12-25-reasoning-token-efficiency.md": [
+"test-time-compute",
+"agent-evals"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -6971,6 +7047,10 @@
 "frontier-models"
 ],
 "responsible-ai/2026-12-23-metr-anthropic-assessments.md": [
+"alignment-safety",
+"agent-evals"
+],
+"responsible-ai/2026-12-25-big-agent-side-channels.md": [
 "alignment-safety",
 "agent-evals"
 ],
