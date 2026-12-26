@@ -2658,3 +2658,4 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 
 ## [2026-12-26] digest | daily digest, social-stream morning, media zone | gaps: reddit empty, linkedin no text, venturebeat 429, 0 bookmarks, morning X slot 0, lab watchers
 ## [2026-12-25] ingest | WebsiteBench | agentic-systems
+## [2026-12-26] ingest | Big Agent is Watching You | responsible-ai

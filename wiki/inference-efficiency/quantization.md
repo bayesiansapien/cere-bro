@@ -411,7 +411,3 @@ QScientist co-designs quantization schemes and GPU kernels per deployment, repor
 ## Update 2026-12-24
 
 [ZipSRAdamW](2026-12-23-zipsradamw-4bit-optimizer.md) removes the full-precision master weights from 4-bit AdamW using unbiased stochastic rounding: 3.10 to 3.70 bytes per parameter against 12.0 for FP32 AdamW. Single author, single node.
-
-## Update 2026-12-26
-
-[VECD-MoE](2026-12-25-vecd-moe-runtime-quantization-compensation.md) corrects 4-bit expert error at run time and reallocates precision by routing rank. Community claims of ternary Qwen3.8-27B (6.16 GB) keep circulating with no independent evals.
