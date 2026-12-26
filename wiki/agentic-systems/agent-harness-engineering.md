@@ -1033,4 +1033,4 @@ XON's study of a production coding agent (504 multi-turn sessions) found fixed o
 
 ## Update 2026-12-26
 
-[RSIBench and RSI-Galaxy](2026-12-25-rsibench-rsi-galaxy.md): harness self-edits help but transfer unevenly, so held-out tests are required. [PAWL](2026-12-23-pawl-skill-lock-in.md) removes harmful skills using random withholding. Handoffs lose state: [2612.40097](https://arxiv.org/abs/2612.40097) finds agents reverse 32.7% of full-record decisions.
+[RSIBench and RSI-Galaxy](2026-12-25-rsibench-rsi-galaxy.md): harness self-edits help but transfer unevenly, so held-out tests are required. [PAWL](2026-12-25-pawl-skill-lock-in.md) removes harmful skills using random withholding. Handoffs lose state: [2612.40097](https://arxiv.org/abs/2612.40097) finds agents reverse 32.7% of full-record decisions.
