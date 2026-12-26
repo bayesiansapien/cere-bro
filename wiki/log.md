@@ -2655,3 +2655,5 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-26] ingest | Agents building EDA tools | hardware
 ## [2026-12-25] ingest | MFlashKV: full KV history on one SSD, index on one GPU | inference-efficiency
 ## [2026-12-25] ingest | LLM agents beat commercial EDA tools from scratch | hardware
+
+## [2026-12-26] digest | daily digest, social-stream morning, media zone | gaps: reddit empty, linkedin no text, venturebeat 429, 0 bookmarks, morning X slot 0, lab watchers
