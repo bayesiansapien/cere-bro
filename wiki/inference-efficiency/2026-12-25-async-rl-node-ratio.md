@@ -11,7 +11,7 @@ flowchart LR
   B --> T["Train nodes<br/><small>update the weights</small>"]
   T -->|new weights| R
   N["Node ratio<br/><small>train to rollout split</small>"] --> R
-  T --> O["Too train-heavy<br/><small>stale data, collapses</small>"]
+  T --> O["Trainer too slow<br/><small>rollouts queue, go stale</small>"]
   class R,T core
   class B input
   class N loop

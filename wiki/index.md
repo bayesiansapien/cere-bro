@@ -2776,3 +2776,9 @@ Catalog of all pages. Updated on every ingest.
 | Page | Summary |
 |---|---|
 | [2026-12-25-agent-written-eda-tools.md](hardware/2026-12-25-agent-written-eda-tools.md) | LLM agents beat commercial EDA tools from scratch |
+
+## agentic-systems (2026-12-25 additions)
+
+| Page | Summary |
+|---|---|
+| [2026-12-25-websitebench.md](agentic-systems/2026-12-25-websitebench.md) | WebsiteBench: pages rebuilt, workflows mostly not |

@@ -362,3 +362,7 @@ FrontierPhysics (2611.06910, 56 tasks, none passes over 46 of 168 rollouts), Sci
 ## Update 2026-12-25
 
 [LiveGeneBench: agents on prospective human genetics discovery](2026-12-25-livegenebench.md): 71 tasks from 2022 to 2026 discoveries, with reference data frozen before 2022. Cross-source confirmed (HF + Kurate). Best of 16 systems (GPT-6.3-Astra) passes 53.8% of the 65 tasks needing prediction and mechanism. Caveat: Kurate scores are all tied this week, so its rank carries no signal.
+
+## Update 2026-12-25
+
+[WebsiteBench](2026-12-25-websitebench.md): the best of eight models passes 26.1% of hidden tests, 71.2% on pages but 21.8% on workflows.

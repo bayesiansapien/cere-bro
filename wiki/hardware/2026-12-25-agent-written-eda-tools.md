@@ -31,7 +31,7 @@ flowchart LR
 
 ## Gaps
 
-Seven small designs are far from a production chip. Read from the abstract and feed summary only.
+Seven small designs are far from a production chip. Read from the abstract only. Seven designs are small relative to production chips.
 
 ## Relation to prior work
 
