@@ -2659,3 +2659,10 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-26] digest | daily digest, social-stream morning, media zone | gaps: reddit empty, linkedin no text, venturebeat 429, 0 bookmarks, morning X slot 0, lab watchers
 ## [2026-12-25] ingest | WebsiteBench | agentic-systems
 ## [2026-12-26] ingest | Big Agent is Watching You | responsible-ai
+## [2026-12-27] ingest | LastKV: all layers share the last-layer KV cache, about 10x less | inference-efficiency
+## [2026-12-27] ingest | SCALE: adaptive indexing for sparse attention, 37% lower first-token time | inference-efficiency
+## [2026-12-27] ingest | FlashPruner + LoFT: vision token pruning with early-layer drafting | inference-efficiency
+## [2026-12-27] ingest | Loops mostly sharpen an early guess; longer CoT wins at matched compute | llms-foundation-models
+## [2026-12-27] ingest | Memory as Program: executable agent memory | agentic-systems
+## [2026-12-27] ingest | AI agents vs 1,266 ethical hackers on a cyber range | responsible-ai
+## [2026-12-27] ingest | HBM4E mass production; Cerebras chip-life lawsuit | hardware

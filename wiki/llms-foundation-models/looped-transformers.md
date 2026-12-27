@@ -1,5 +1,9 @@
 # Looped Transformers / Iterative Latent Depth
 
+## Addendum, 2026-12-27: what a later loop actually does
+
+[Do loops count as reasoning steps?](2026-12-27-do-loops-count-as-reasoning.md) finds later loops keep and sharpen the top token far more often (42-68%) than they change it (3-22%), and a longer chain of thought beats more loops at matched compute. Loops still pay when output is capped, and they enable early-loop drafting and cross-loop cache sharing. Tension with Dory 2.0's vendor-reported gains from four loops.
+
 ## Addendum, 2026-12-19: GLM 5.4 runs a shared block twice
 
 Z.ai calls GLM 5.4 its first flagship on a loop transformer: a shared 28-layer block run twice ([AWS](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)). Another production data point for depth by reuse.

@@ -1,5 +1,9 @@
 # Agent Memory
 
+## Addendum, 2026-12-27: experience as code
+
+[Memory as Program](2026-12-27-memory-as-program.md) executes past experience to gate and score actions (WebArena 61.9% GPT-4o, 68.7% GPT-5) instead of pasting it into the prompt.
+
 ## Addendum, 2026-12-19: holding state is not checking it
 
 [Remembering Is Not Being Right](2026-12-19-compaction-livelock-single-vs-multi-agent.md): compaction ends missed actions but not wrong values, and agents follow their own silently edited records.

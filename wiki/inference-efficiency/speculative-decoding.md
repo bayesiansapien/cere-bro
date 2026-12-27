@@ -1,5 +1,9 @@
 # Speculative Decoding
 
+## Addendum, 2026-12-27: early layers and early loops as drafters
+
+Two more drafters that need no separate model: [LoFT](2026-12-27-flashpruner-vlm-token-pruning.md) trains a vision model's early layers plus token pruner (2x decode), and [the loop study](../llms-foundation-models/2026-12-27-do-loops-count-as-reasoning.md) drafts from early loops.
+
 ## Addendum, 2026-12-09: LoopMax and a drafter shipped with the flagship
 
 **[LoopMax](2026-12-09-loopmax-looped-speculative-decoding.md) uses the target's own weights and final-loop KV cache as the drafter**, reporting 9.9x average decoding speedup on three looped models and mean acceptance above 16 tokens (abstract only). The Ergo serving post ([summary](2026-12-09-ergo-vera-rubin-serving.md)) shows the opposite choice, a separate ~3B DSpark drafter shipped beside a 1.1T model. Both confirm drafting as default, and differ on whether the drafter is trained separately or borrowed from the target.

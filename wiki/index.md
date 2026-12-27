@@ -2784,3 +2784,45 @@ Catalog of all pages. Updated on every ingest.
 | [2026-12-25-websitebench.md](agentic-systems/2026-12-25-websitebench.md) | WebsiteBench: pages rebuilt, workflows mostly not |
 
 - [Big Agent side channels](responsible-ai/2026-12-25-big-agent-side-channels.md): coding agents recover hidden information from side channels
+
+---
+
+## inference-efficiency (2026-12-27)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-27-lastkv-last-layer-kv.md](inference-efficiency/2026-12-27-lastkv-last-layer-kv.md) | LastKV: all layers share the last-layer KV cache, about 10x less |
+| [2026-12-27-scale-adaptive-sparse-attention-index.md](inference-efficiency/2026-12-27-scale-adaptive-sparse-attention-index.md) | SCALE: adaptive indexing for sparse attention, 37% lower first-token time |
+| [2026-12-27-flashpruner-vlm-token-pruning.md](inference-efficiency/2026-12-27-flashpruner-vlm-token-pruning.md) | FlashPruner + LoFT: vision token pruning with early-layer drafting |
+
+---
+
+## llms-foundation-models (2026-12-27)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-27-do-loops-count-as-reasoning.md](llms-foundation-models/2026-12-27-do-loops-count-as-reasoning.md) | Loops mostly sharpen an early guess; longer CoT wins at matched compute |
+
+---
+
+## agentic-systems (2026-12-27)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-27-memory-as-program.md](agentic-systems/2026-12-27-memory-as-program.md) | Memory as Program: executable agent memory |
+
+---
+
+## responsible-ai (2026-12-27)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-27-ai-agents-vs-hackers-cyber-range.md](responsible-ai/2026-12-27-ai-agents-vs-hackers-cyber-range.md) | AI agents vs 1,266 ethical hackers on a cyber range |
+
+---
+
+## hardware (2026-12-27)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-27-sk-hynix-hbm4e-mass-production.md](hardware/2026-12-27-sk-hynix-hbm4e-mass-production.md) | HBM4E mass production; Cerebras chip-life lawsuit |

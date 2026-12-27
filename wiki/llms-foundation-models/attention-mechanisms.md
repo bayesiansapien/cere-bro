@@ -2,6 +2,10 @@
 
 The attention read is the Transformer's core computational primitive, and after years of being structurally frozen it is now an active research surface again. Two distinct lines of work are running in parallel: improving the *recurrent rule* inside linear-attention layers (so they retain history without the quadratic cost), and improving the *estimator order* of the attention read itself. A third theme cuts across both: the optimizer is not separable from the architecture.
 
+## Addendum, 2026-12-27: the index is now the sparse-attention bottleneck
+
+[SCALE](../inference-efficiency/2026-12-27-scale-adaptive-sparse-attention-index.md) places index resolution where keys differ, training-free: 37.4% lower first-token time than flat DSA at 128K.
+
 ## Current State (as of 2026-09-09): the linear-attention write rule gets a confidence term, and it is the first principled one
 
 **Linear attention buys constant-memory decoding by replacing the growing KV cache with a fixed-size recurrent memory, and the price is an irreversible online decision at every token: what to write, and how hard to overwrite what is there, before you know what future queries will need.** Delta-rule models learn that write strength from the current token embedding. What none of them do is track **how confident the memory currently is**, so a write into a well-established association is treated exactly like a write into an empty slot.

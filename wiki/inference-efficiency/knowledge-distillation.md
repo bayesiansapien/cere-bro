@@ -1,5 +1,9 @@
 # Knowledge Distillation
 
+## Addendum, 2026-12-27: on-policy distillation as drafter training
+
+[LoFT](2026-12-27-flashpruner-vlm-token-pruning.md) uses on-policy distillation to raise speculative-decoding acceptance, with a stated lower bound on the acceptance rate.
+
 ## Addendum, 2026-12-19: rollout reuse and depth supervision
 
 [Encore and Depth-MOPD](2026-12-19-encore-depth-mopd-distillation.md): up to 4.4x faster OPD by reuse; about 90% specialist-gap recovery with 39.7% less compute by layer selection. Open: do they stack?

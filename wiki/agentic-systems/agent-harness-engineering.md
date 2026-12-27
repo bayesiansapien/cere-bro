@@ -1,5 +1,9 @@
 # Agent Harness Engineering (Loop, Harness, Graph)
 
+## Addendum, 2026-12-27: a harness update moves a small model 11 points
+
+Mistral's Vibe agent update lifts Mistral 5 Nano from 31 to 42 on the Artificial Analysis Coding Agent Index (cost per task $0.35 to $0.42), Flash 43 to 47 ([The Decoder](https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/)). One practitioner also reports cutting a research agent from 9K to 1K lines on a small model ([post](https://x.com/hxiao/status/2136983481406357652)).
+
 ## Addendum, 2026-12-19: failures live in the scaffolding
 
 [Livelock, SAS vs MAS, unchecked state](2026-12-19-compaction-livelock-single-vs-multi-agent.md). Practical defaults: one tuned agent first, progress file outside the summary, verify state against source.

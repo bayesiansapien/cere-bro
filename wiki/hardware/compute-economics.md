@@ -1,5 +1,9 @@
 # Compute Economics (GPU pricing, utilization, and the durability of a chip)
 
+## Addendum, 2026-12-27: how long does an accelerator last?
+
+A proposed class action alleges Cerebras CS-3 chips last 1.5 to 2.5 years against 3 to 5 year depreciation; the company denies it ([details](2026-12-27-sk-hynix-hbm4e-mass-production.md)). Useful life sits underneath every cost-per-token figure.
+
 ## Addendum, 2026-12-19: debt, fabs and tokens per megawatt
 
 Reported: $17B chip debt package for Anthropic, TSMC $22.6B Texas campus, Samsung $133B, Huawei targeting 2M+ Ascend chips in 2027 (memory permitting), OpenAI Jalapeno at 17x Nvidia tokens per provisioned MW in a self-submitted run.

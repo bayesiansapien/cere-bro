@@ -41,3 +41,7 @@ flowchart LR
 ## Links
 
 [Knowledge distillation](knowledge-distillation.md)
+
+## Update, 2026-12-27: the method now has a released checkpoint
+
+The [Uni-Merge 10-in-1 card](https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1) credits CalibFlow and links 2612.38977, which updates the earlier note about differing method names. It fuses 10 specialists on Qwen4-35B-A3B into one checkpoint with GGUF files (Q4_K_M, 41 GiB). Card gains over base: SecEval 60.6 to 78.0, C-Eval 59.8 to 76.1, MATH-500 79.6 to 83.0. The "improved average" rows leave out losers: the three general benchmarks not listed fall about 1.3 points on average. Vendor numbers.

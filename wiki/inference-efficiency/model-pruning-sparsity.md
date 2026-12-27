@@ -1,5 +1,9 @@
 # Model Pruning and Sparsity
 
+## Addendum, 2026-12-27: vision tokens pruned without attention maps
+
+[FlashPruner](2026-12-27-flashpruner-vlm-token-pruning.md) keeps 10% of vision tokens at 96.8% relative accuracy on MVBench, compatible with fast attention kernels. OCR degrades. Also noted: a public experiment (Cale, 12-26) strips most expert neurons from a 35B model; facts are lost, logic partly survives.
+
 ## Addendum, 2026-12-19: pick blocks by surviving learning ability
 
 [ICL depth pruning](2026-12-19-icl-depth-pruning.md): the set of layers removed matters more than the published criterion.

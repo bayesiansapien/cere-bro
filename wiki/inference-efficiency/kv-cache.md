@@ -1,5 +1,9 @@
 # KV Cache
 
+## Addendum, 2026-12-27: share the cache across layers, trained in or bolted on
+
+[LastKV](2026-12-27-lastkv-last-layer-kv.md) trains every layer to read the last layer's cache (3B model: 36 to 3.75 GiB). [2KB Token](2026-12-25-2kb-token-shared-kv-code.md) (12-25) reaches a similar goal with frozen weights and a learned code. [SCALE](2026-12-27-scale-adaptive-sparse-attention-index.md) speeds the search side of sparse attention (37.4% lower first-token time at 128K). [Looped models](../llms-foundation-models/2026-12-27-do-loops-count-as-reasoning.md) can share one loop's cache. Open: does any of these hold above 30B under agent workloads?
+
 ## Addendum, 2026-12-19: cache reuse as a stability limit
 
 [Prefix-Cache Thrashing](2026-12-19-prefix-cache-thrashing.md) proves that above all-miss throughput, a surge can remove hits permanently under FCFS/LRU; session caps fix it. [CommunityKV](2026-12-19-communitykv-token-graph.md) reads 1.55x to 1.71x faster with graph-grouped sparse reads. Meta's Muse Glimmer 1.5 ships a compressed KV cache for 1M+ tokens in 32 GB. SkillZip Pro Max (2612.28833) notes fewer tokens can still cost more if cached prefixes break. Open: does smarter eviction or scheduling move the thrashing threshold?

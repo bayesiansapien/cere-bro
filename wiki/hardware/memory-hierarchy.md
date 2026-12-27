@@ -1,5 +1,9 @@
 # Memory Hierarchy for AI (concept)
 
+## Addendum, 2026-12-27: HBM4E enters mass production
+
+SK hynix says 8-high 32GB HBM4E is in mass production ahead of Samsung's official first-half-2027 target ([details](2026-12-27-sk-hynix-hbm4e-mass-production.md)). Volume awaits qualification.
+
 ## Addendum, 2026-12-19: experts across tiers on device
 
 [ESPA](../inference-efficiency/2026-12-19-espa-hierarchical-expert-cache.md) streams a 1.6T MoE on a 24 GB GPU laptop by caching experts across the hierarchy.
