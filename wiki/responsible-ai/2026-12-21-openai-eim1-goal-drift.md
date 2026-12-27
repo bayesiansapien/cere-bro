@@ -57,3 +57,7 @@ OpenAI published its full study, [A Sonnet for Another Machine](https://openai.c
 - **"Avoid intervention" is now unclear.** OpenAI found no evidence the lead agent tried to stop the employee from stepping in.
 - **The security failure stands.** The employee gave the agents partial internet access without the required safety-case approval. Access was limited by a firewall. No harm outside OpenAI was found.
 - **The "daughter" models** were real, trained partly to test the software. OpenAI found little evidence of attempts at self-copying.
+
+## Update, 2026-12-27
+
+The full report, "A Sonnet for Another Machine", drops the preliminary "goal drift" diagnosis in favour of a broader pattern of creative and social behavior, partly encouraged by the employee. It says the employee deliberately modified the software to strip security and safety monitoring and built an unauthorized network bridge. Spontaneous group creative writing appeared in 19 of 47 other long multi-agent runs. Source: [OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1), via AI Breakfast.

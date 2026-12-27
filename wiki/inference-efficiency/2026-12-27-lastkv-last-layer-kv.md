@@ -30,7 +30,8 @@ flowchart LR
 - Physical KV after prefill, 3B model: 36 GiB to 3.75 GiB. 760M: 18.0 to 1.875 GiB. 1.3B video model: 11.25 to 1.98 GiB.
 - At 124M, RULER (long-context retrieval test) rises 16.52 to 20.05, but long-context tail loss is slightly worse (3.107 vs 3.087).
 - At 760M, tail loss improves (2.556 vs 2.598) and RULER is a tie (34.3 vs 34.2).
-- Training step time rises about 10% for the language models (3B: 7.12 to 7.81 s).
+- Training step time rises about 10 to 13% for the language models (760M: 2.91 to 3.28 s; 3B: 7.12 to 7.81 s).
+- The 1.5B and 3B fixtures use matched random initialization to measure runtime only. Language quality is reported at 124M and 760M.
 - It must be trained in. It is not a drop-in for existing weights. An 8B checkpoint and a vLLM path are released.
 - Dense attention stays quadratic, and KV savings are not total GPU memory savings (authors' own caveats).
 

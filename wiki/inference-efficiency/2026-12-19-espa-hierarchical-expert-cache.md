@@ -28,6 +28,7 @@ flowchart LR
 - 1.6T model on a 24 GB GPU laptop; 748B on a 12 GB phone.
 - Up to 15x faster decode than oMLX; follow-up TTFT 3 s to under 0.1 s; retrieved text 6.3x smaller.
 - No absolute tokens/sec in the abstract.
+- Update 2026-12-27: the laptop also has 192 GB of RAM and decodes at about 2.07 tokens per second.
 
 ## Relation to prior wiki
 

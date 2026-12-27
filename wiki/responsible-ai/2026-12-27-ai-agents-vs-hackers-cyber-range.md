@@ -7,7 +7,7 @@
 
 ```mermaid
 flowchart LR
-  R["Cyber range<br/><small>20 linked objectives</small>"] --> S["GPT-5.6 Sol<br/><small>top human level</small>"]
+  R["Cyber range<br/><small>20 linked objectives</small>"] --> S["GPT-5.6 Sol<br/><small>high performers</small>"]
   R --> G["GLM-5.3<br/><small>average human</small>"]
   G -->|little guidance| F["Full attack path<br/><small>done reliably</small>"]
   R --> D["DeepSeek-V4-Flash<br/><small>below average</small>"]

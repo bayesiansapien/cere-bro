@@ -2666,3 +2666,4 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-27] ingest | Memory as Program: executable agent memory | agentic-systems
 ## [2026-12-27] ingest | AI agents vs 1,266 ethical hackers on a cyber range | responsible-ai
 ## [2026-12-27] ingest | HBM4E mass production; Cerebras chip-life lawsuit | hardware
+## [2026-12-27] digest | daily digest, social-stream morning, media zone | gaps: reddit 403, linkedin empty, no HF list for 12-26, venturebeat 429, 0 bookmarks (one request error in the afternoon run), lab watchers (Thinking Machines, Anthropic system cards, xAI, DeepSeek)
