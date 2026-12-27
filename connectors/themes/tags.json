@@ -1700,6 +1700,10 @@
 "agent-evals",
 "tool-use"
 ],
+"agentic-systems/2026-12-27-memory-as-program.md": [
+"agent-memory",
+"harness-engineering"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -3187,6 +3191,11 @@
 "hardware/2026-12-25-agents-build-eda-tools.md": [
 "verified-optimization",
 "accelerators"
+],
+"hardware/2026-12-27-sk-hynix-hbm4e-mass-production.md": [
+"memory-supply",
+"accelerators",
+"industry-business"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5379,6 +5388,19 @@
 "moe-routing",
 "quantization"
 ],
+"inference-efficiency/2026-12-27-flashpruner-vlm-token-pruning.md": [
+"speculative-decoding",
+"context-compression",
+"multimodal"
+],
+"inference-efficiency/2026-12-27-lastkv-last-layer-kv.md": [
+"kv-compression",
+"architectures"
+],
+"inference-efficiency/2026-12-27-scale-adaptive-sparse-attention-index.md": [
+"kv-eviction",
+"gpu-kernels"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -6406,6 +6428,10 @@
 "test-time-compute",
 "agent-evals"
 ],
+"llms-foundation-models/2026-12-27-do-loops-count-as-reasoning.md": [
+"architectures",
+"test-time-compute"
+],
 "responsible-ai/2026-05-08-first-token-knows-hallucination-detection.md": [
 "alignment-safety",
 "test-time-compute"
@@ -7053,6 +7079,10 @@
 "responsible-ai/2026-12-25-big-agent-side-channels.md": [
 "alignment-safety",
 "agent-evals"
+],
+"responsible-ai/2026-12-27-ai-agents-vs-hackers-cyber-range.md": [
+"agent-evals",
+"alignment-safety"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
