@@ -888,3 +888,8 @@ A ten-method [multi-teacher benchmark](2026-12-23-mopd-benchmark.md) finds plain
 ## Update 2026-12-26
 
 [EpiC](2026-12-25-epic-self-distillation.md): the reflection gap between teacher and student contexts, not solution content, predicts self-distillation gains. [CalibFlow and DESA](2026-12-25-calibflow-desa-model-merging.md) improve the merged starting point. CondKD ([2507.14503](https://arxiv.org/abs/2507.14503)) recasts feature distillation as conditional generation.
+
+
+## Update 2026-12-30
+
+[LiveOPD](2026-12-30-liveopd-advantage-freshness.md): in asynchronous on-policy distillation the stale student probability, not the stale KV cache, causes instability. Keeping caches with a live baseline matches synchronous training at 2 to 6x the speed. A DAIR pick from Qwen ([paper](https://arxiv.org/abs/2612.40441)) reports that supervising 1% of tokens, chosen by gradient size, matches full on-policy distillation on three tasks.

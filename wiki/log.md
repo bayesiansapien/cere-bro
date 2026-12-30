@@ -2667,3 +2667,15 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-27] ingest | AI agents vs 1,266 ethical hackers on a cyber range | responsible-ai
 ## [2026-12-27] ingest | HBM4E mass production; Cerebras chip-life lawsuit | hardware
 ## [2026-12-27] digest | daily digest, social-stream morning, media zone | gaps: reddit 403, linkedin empty, no HF list for 12-26, venturebeat 429, 0 bookmarks (one request error in the afternoon run), lab watchers (Thinking Machines, Anthropic system cards, xAI, DeepSeek)
+## [2026-12-30] ingest | Agent teams: more workers rarely means more progress | agentic-systems
+## [2026-12-30] ingest | SpeedCUA: a small model acts while a big one supervises | ai-routing
+## [2026-12-30] ingest | C2A-Kernel-Bench: agents port CUDA kernels to Huawei chips | hardware
+## [2026-12-30] ingest | Export Controls Modernization Act and the week-52 semiconductor picture | hardware
+## [2026-12-30] ingest | Cast: where each agent runs decides your cache hits | inference-efficiency
+## [2026-12-30] ingest | Floodgate: a scheduler for offline LLM batch jobs | inference-efficiency
+## [2026-12-30] ingest | LEND: the small drafter borrows the big model's eyes | inference-efficiency
+## [2026-12-30] ingest | LiveOPD: keep the old cache, refresh the baseline | inference-efficiency
+## [2026-12-30] ingest | LossSlice: read all the context, update only what learns | inference-efficiency
+## [2026-12-30] ingest | Think Long, Read Once: the input cache goes stale | inference-efficiency
+## [2026-12-30] ingest | Agents that edit weights, poisoned checkpoints and stolen model code | responsible-ai
+## [2026-12-30] digest | daily digest, social-stream morning, media zone | gaps: reddit 403, linkedin empty, X feed empty 12-28 to 12-30, youtube 12-28 to 12-30, the-information partial, venturebeat 429, lab watchers, 0 new bookmarks

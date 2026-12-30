@@ -1130,3 +1130,8 @@ Salesforce's BLIP-Live-Jev uses a small always-on controller to decide when to s
 ## Update 2026-12-24
 
 [WorkX](2026-12-23-workx-local-cloud-routing.md) routes each turn between an on-device and a cloud model: 42.61% fewer cloud tokens, composite score 95.53 to 86.44. The share of local turns does not predict savings, and a model taking over may ignore earlier decisions. Routers need trajectory-level cost. Separately, a second loop in a looped model improves [confidence calibration](../llms-foundation-models/2026-12-23-loop-count-as-compute-dial.md) for 8.6% more estimated compute, but AUROC rises only 1.3 points, so its value as an escalation signal is unproven.
+
+
+## 2026-12-30: routing learned, not scripted
+
+[SpeedCUA](2026-12-30-speedcua-executor-supervisor.md) trains a 4B executor and 27B supervisor together by self-play, so escalation is learned (2.14x faster than the 27B alone, 3 points better). [Cast](../inference-efficiency/2026-12-30-cast-agent-colocation-kv.md) routes agents to servers by predicted cache survival and prefill cost, not prefix affinity alone.

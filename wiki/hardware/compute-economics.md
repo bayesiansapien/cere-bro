@@ -687,3 +687,8 @@ Nscale paused a West Virginia site Anthropic plans to use, citing financing, and
 ## Update 2026-12-25
 
 [LLM agents beat commercial EDA tools from scratch](2026-12-25-agent-written-eda-tools.md): An agent given design files and a C++ compiler wrote its own chip layout tools and refined them using checker scores. Reported to beat OpenROAD and a commercial tool on all five metrics across 7 RISC-V designs at 2 process nodes. Caveat: Seven small designs are far from a production chip. Read from the abstract and feed summary only.
+
+
+## Update 2026-12-30
+
+[Export Controls Act and week 52](2026-12-30-export-act-week52-semiconductor.md): Blackwell sales to China banned from early January. Oracle is borrowing up to $15.7B from Broadcom to buy OpenAI's Jalapeño chips ([The Information](https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips)). OpenAI reportedly burned $13.5B in its latest quarter.

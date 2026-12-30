@@ -323,3 +323,8 @@ DFlash is now the baseline everyone beats. [ChainFlow](2026-11-09-chainflow-spec
 ## Update 2026-12-26
 
 Ling-3.3-flash ships a [DSpark drafter](../llms-foundation-models/2026-12-24-ling-33-flash.md) on release day (accepted length about 4.6 on math and code).
+
+
+## Update 2026-12-30
+
+[LEND](2026-12-30-lend-long-context-speculative.md) separates drafting from long-context reading. Frozen copies of one target head group read the target's KV cache, so a drafter trained at 4K tokens holds up to 1M (4.91 accepted tokens per step, drafter cache fixed at 2.5 MiB). Open: reasoning mode and targets above 15B.

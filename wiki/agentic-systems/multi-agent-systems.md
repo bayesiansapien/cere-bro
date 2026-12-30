@@ -206,3 +206,8 @@ Anthropic's "Worse Together" (MAMUBench): across four multi-user multi-agent env
 
 ## Update 2026-12-23
 Self-Managing Agent Teams (SMAT, 2612.34628, top of HF 12-22): every member can join, pause, resume or leave the team and curate shared context, with no orchestrator. Beats 32-agent teams by 8.9 points at 43% lower cost on ProgramBench and built an SMT solver in three hours (up to 147 active agents) that outscored all five SMT-COMP 2026 track winners. Counter-evidence to fixed-role designs; the cost axis is the interesting part.
+
+
+## Update 2026-12-30
+
+[Agent teams: when to spawn](2026-12-30-agent-teams-when-to-spawn.md). Four studies agree that team size is the wrong lever. Organization (ownership, stopping rules, shared workspace, spawn on demand) sets the gain and the token bill.

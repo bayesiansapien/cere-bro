@@ -520,3 +520,8 @@ OpenAI's [GPT-Ada via Voyager](2026-12-21-gpt-ada-voyager-kernels-chips.md) repo
 ## Update 2026-12-24
 
 [RSI-Kernel](2026-12-23-rsi-kernel.md) adds an outer loop that turns optimization traces into reusable search rules: 1.41 to 1.51x on a full-model core, 6x cheaper plateau escape, after a 16M-token learning cost. One unnamed accelerator. Prime Intellect also says agents wrote most kernels for [INTELLECT-5-mini](../agentic-systems/2026-12-23-intellect-4-harness-cotraining.md).
+
+
+## Update 2026-12-30
+
+[C2A-Kernel-Bench](2026-12-30-c2a-kernel-bench-cuda-to-ascend.md): agents port CUDA kernels to Huawei Ascend. Best agents pass 91 to 97% of 115 tasks and then gain 2.41 to 4.05x over their first version. Correct untuned ports reach only 4.8% of H100 speed. Separately, AsmEvo ([paper](https://arxiv.org/abs/2608.20711), from August, recirculating this week) rewrites compiled AMD binaries: 1.35x geometric mean on KernelBench, 3.88x best single case.

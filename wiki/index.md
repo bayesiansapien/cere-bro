@@ -2826,3 +2826,51 @@ Catalog of all pages. Updated on every ingest.
 | Page | Summary |
 |------|---------|
 | [2026-12-27-sk-hynix-hbm4e-mass-production.md](hardware/2026-12-27-sk-hynix-hbm4e-mass-production.md) | HBM4E mass production; Cerebras chip-life lawsuit |
+
+---
+
+## agentic-systems (2026-12-30)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-30-agent-teams-when-to-spawn.md](agentic-systems/2026-12-30-agent-teams-when-to-spawn.md) | Agent teams: more workers rarely means more progress |
+
+---
+
+## ai-routing (2026-12-30)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-30-speedcua-executor-supervisor.md](ai-routing/2026-12-30-speedcua-executor-supervisor.md) | SpeedCUA: a small model acts while a big one supervises |
+
+---
+
+## hardware (2026-12-30)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-30-c2a-kernel-bench-cuda-to-ascend.md](hardware/2026-12-30-c2a-kernel-bench-cuda-to-ascend.md) | C2A-Kernel-Bench: agents port CUDA kernels to Huawei chips |
+| [2026-12-30-export-act-week52-semiconductor.md](hardware/2026-12-30-export-act-week52-semiconductor.md) | Export Controls Modernization Act and the week-52 semiconductor picture |
+
+---
+
+## inference-efficiency (2026-12-30)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-30-cast-agent-colocation-kv.md](inference-efficiency/2026-12-30-cast-agent-colocation-kv.md) | Cast: where each agent runs decides your cache hits |
+| [2026-12-30-floodgate-offline-batch-scheduler.md](inference-efficiency/2026-12-30-floodgate-offline-batch-scheduler.md) | Floodgate: a scheduler for offline LLM batch jobs |
+| [2026-12-30-lend-long-context-speculative.md](inference-efficiency/2026-12-30-lend-long-context-speculative.md) | LEND: the small drafter borrows the big model's eyes |
+| [2026-12-30-liveopd-advantage-freshness.md](inference-efficiency/2026-12-30-liveopd-advantage-freshness.md) | LiveOPD: keep the old cache, refresh the baseline |
+| [2026-12-30-lossslice-shared-kv-training.md](inference-efficiency/2026-12-30-lossslice-shared-kv-training.md) | LossSlice: read all the context, update only what learns |
+| [2026-12-30-think-long-read-once-stale-kv.md](inference-efficiency/2026-12-30-think-long-read-once-stale-kv.md) | Think Long, Read Once: the input cache goes stale |
+
+---
+
+## responsible-ai (2026-12-30)
+
+| Page | Summary |
+|------|---------|
+| [2026-12-30-weight-editing-agents-and-model-theft.md](responsible-ai/2026-12-30-weight-editing-agents-and-model-theft.md) | Agents that edit weights, poisoned checkpoints and stolen model code |
+
+- [2026-12-30 digest](daily-digest/2026-12/2026-12-30.md) | [media zone](media-zone/2026-12/2026-12-30.md)

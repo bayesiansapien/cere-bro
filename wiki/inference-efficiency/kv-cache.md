@@ -1044,3 +1044,10 @@ Three results frame the cache as state with a price. [2KB Token](2026-12-25-2kb-
 ## Update 2026-12-25
 
 [MFlashKV: full KV history on one SSD, index on one GPU](2026-12-25-mflashkv-ssd-kv-offload.md): Qwen4-35B-A3B's sparse attention reads very few past blocks per step. MFlashKV keeps the whole KV cache on an NVMe drive and fetches pages three layers ahead. 905 tok/s aggregate for 16 requests of 1M tokens each on one RTX 5090 (56.6 tok/s each). Caveat: Team-reported aggregate throughput after warmup. It relies on a model with sparse attention layers and a fine-tuned indexer.
+
+
+## Update 2026-12-30
+
+The cache now has a placement, a freshness and a training cost, not only a size. [Cast](2026-12-30-cast-agent-colocation-kv.md): which agents share a server decides which prefixes survive (latency down up to 44%). [Think Long, Read Once](2026-12-30-think-long-read-once-stale-kv.md): a frozen input cache goes stale during reasoning, and refreshing 0.23% of rows repairs 86.6% of misreads. This is the first quality cost of cache reuse on this page. [LossSlice](2026-12-30-lossslice-shared-kv-training.md): shared-KV models (Gemma-4-E4B, DeepSeek-V4.1-Flash) turn cache sharing into a training saving, so layer sharing is already in production models. [LiveOPD](2026-12-30-liveopd-advantage-freshness.md) finds stale rollout caches do not cause distillation instability. [Floodgate](2026-12-30-floodgate-offline-batch-scheduler.md) prices preemption at up to 20.8% of scheduled work in batch jobs.
+
+**Open:** can selective refresh run inside the decode loop without replay cost?
