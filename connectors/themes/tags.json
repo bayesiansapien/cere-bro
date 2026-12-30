@@ -1704,6 +1704,10 @@
 "agent-memory",
 "harness-engineering"
 ],
+"agentic-systems/2026-12-30-agent-teams-when-to-spawn.md": [
+"multi-agent",
+"agent-cost"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2563,6 +2567,10 @@
 "agent-routing",
 "agent-cost"
 ],
+"ai-routing/2026-12-30-speedcua-executor-supervisor.md": [
+"agent-routing",
+"tool-use"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -3196,6 +3204,16 @@
 "memory-supply",
 "accelerators",
 "industry-business"
+],
+"hardware/2026-12-30-c2a-kernel-bench-cuda-to-ascend.md": [
+"gpu-kernels",
+"accelerators",
+"agent-evals"
+],
+"hardware/2026-12-30-export-act-week52-semiconductor.md": [
+"fabs-semis",
+"governance-policy",
+"accelerators"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5401,6 +5419,30 @@
 "kv-eviction",
 "gpu-kernels"
 ],
+"inference-efficiency/2026-12-30-cast-agent-colocation-kv.md": [
+"kv-reuse",
+"multi-agent"
+],
+"inference-efficiency/2026-12-30-floodgate-offline-batch-scheduler.md": [
+"serving-systems",
+"kv-reuse"
+],
+"inference-efficiency/2026-12-30-lend-long-context-speculative.md": [
+"speculative-decoding",
+"kv-compression"
+],
+"inference-efficiency/2026-12-30-liveopd-advantage-freshness.md": [
+"distillation",
+"training-efficiency"
+],
+"inference-efficiency/2026-12-30-lossslice-shared-kv-training.md": [
+"training-efficiency",
+"kv-compression"
+],
+"inference-efficiency/2026-12-30-think-long-read-once-stale-kv.md": [
+"kv-reuse",
+"test-time-compute"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -7083,6 +7125,10 @@
 "responsible-ai/2026-12-27-ai-agents-vs-hackers-cyber-range.md": [
 "agent-evals",
 "alignment-safety"
+],
+"responsible-ai/2026-12-30-weight-editing-agents-and-model-theft.md": [
+"alignment-safety",
+"agent-evals"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
