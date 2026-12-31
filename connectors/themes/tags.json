@@ -1708,6 +1708,15 @@
 "multi-agent",
 "agent-cost"
 ],
+"agentic-systems/2026-12-31-mnembound-multitenant-memory.md": [
+"agent-memory",
+"alignment-safety",
+"agent-evals"
+],
+"agentic-systems/2026-12-31-s3-self-organizing-swarms.md": [
+"multi-agent",
+"rl-post-training"
+],
 "ai-industry/2026-04-17-anthropic-mythos-policy.md": [
 "frontier-models",
 "governance-policy"
@@ -2571,6 +2580,10 @@
 "agent-routing",
 "tool-use"
 ],
+"ai-routing/2026-12-31-geoexperts-region-lora-routing.md": [
+"llm-routing",
+"moe-routing"
+],
 "hardware/2026-04-21-semianalysis-gpu-cluster-goodput.md": [
 "compute-economics",
 "training-efficiency"
@@ -3214,6 +3227,11 @@
 "fabs-semis",
 "governance-policy",
 "accelerators"
+],
+"hardware/2026-12-31-ai-chip-debt-jalapeno-cxmt.md": [
+"compute-economics",
+"memory-supply",
+"fabs-semis"
 ],
 "inference-efficiency/2026-04-16-tip-token-importance-on-policy-distillation.md": [
 "distillation",
@@ -5443,6 +5461,14 @@
 "kv-reuse",
 "test-time-compute"
 ],
+"inference-efficiency/2026-12-31-sagemaker-serving-config-search.md": [
+"serving-systems",
+"industry-business"
+],
+"inference-efficiency/2026-12-31-zerolattice-95b-single-gpu.md": [
+"quantization",
+"serving-systems"
+],
 "llms-foundation-models/2026-04-16-infinitesciencegym-benchmark.md": [
 "agent-evals"
 ],
@@ -7129,6 +7155,13 @@
 "responsible-ai/2026-12-30-weight-editing-agents-and-model-theft.md": [
 "alignment-safety",
 "agent-evals"
+],
+"responsible-ai/2026-12-31-mitchell-recursive-self-improvement.md": [
+"self-improving-harness",
+"alignment-safety"
+],
+"responsible-ai/2026-12-31-singguard-rsi-policy-guardrail.md": [
+"alignment-safety"
 ],
 "vision-audio-video/2026-04-16-gameworld-multimodal-game-agents.md": [
 "agent-evals",
