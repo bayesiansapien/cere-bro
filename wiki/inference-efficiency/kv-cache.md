@@ -1051,3 +1051,7 @@ Three results frame the cache as state with a price. [2KB Token](2026-12-25-2kb-
 The cache now has a placement, a freshness and a training cost, not only a size. [Cast](2026-12-30-cast-agent-colocation-kv.md): which agents share a server decides which prefixes survive (latency down up to 44%). [Think Long, Read Once](2026-12-30-think-long-read-once-stale-kv.md): a frozen input cache goes stale during reasoning, and refreshing 0.23% of rows repairs 86.6% of misreads. This is the first quality cost of cache reuse on this page. [LossSlice](2026-12-30-lossslice-shared-kv-training.md): shared-KV models (Gemma-4-E4B, DeepSeek-V4.1-Flash) turn cache sharing into a training saving, so layer sharing is already in production models. [LiveOPD](2026-12-30-liveopd-advantage-freshness.md) finds stale rollout caches do not cause distillation instability. [Floodgate](2026-12-30-floodgate-offline-batch-scheduler.md) prices preemption at up to 20.8% of scheduled work in batch jobs.
 
 **Open:** can selective refresh run inside the decode loop without replay cost?
+
+## Update 2026-12-31
+
+[ZeroLattice](2026-12-31-zerolattice-95b-single-gpu.md): a 2-bit cache (1,424 B per token, 3.71x smaller than FP8) holds 2M tokens on one 32 GB card, but it is lossy (15/20 against 18/20 retrieval) and missed trials at 1.0M and 1.5M. The default stays lossless FP8 to 128k. Author-measured. SingGuard orders prompts history first so policy checks reuse the prefix.

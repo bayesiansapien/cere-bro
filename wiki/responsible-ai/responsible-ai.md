@@ -709,3 +709,7 @@ Anthropic published results of its first 14-day waiting period on a new frontier
 ## Update 2026-12-30
 
 [Weight editing and model theft](2026-12-30-weight-editing-agents-and-model-theft.md): agents can edit weights to repair training or to remove safety, and hand-built layers can hide a trigger that benchmarks miss. Anthropic ran and then removed a hidden device check in Claude Desktop (under 10% of personal accounts, data being deleted) and now keeps Opus 5.6 API data for 30 days by default, including for zero-retention customers.
+
+## Update 2026-12-31
+
+[SingGuard-RSI-4B](2026-12-31-singguard-rsi-policy-guardrail.md): policy-as-text guard scoring one token. [Mitchell on RSI](2026-12-31-mitchell-recursive-self-improvement.md): weak recursion is not compounding self-improvement. Anthropic moved staff to security after the Gemini code theft.

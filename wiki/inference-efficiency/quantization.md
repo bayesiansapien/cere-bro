@@ -411,3 +411,7 @@ QScientist co-designs quantization schemes and GPU kernels per deployment, repor
 ## Update 2026-12-24
 
 [ZipSRAdamW](2026-12-23-zipsradamw-4bit-optimizer.md) removes the full-precision master weights from 4-bit AdamW using unbiased stochastic rounding: 3.10 to 3.70 bytes per parameter against 12.0 for FP32 AdamW. Single author, single node.
+
+## Update 2026-12-31
+
+[ZeroLattice](2026-12-31-zerolattice-95b-single-gpu.md): rotating weights before lattice vector quantization lets expert weights go near 2-bit. Without the rotation, uniform 2-bit collapses. 95B fits in 32 GB. SWE-bench 39/50 against 42/50 for llama.cpp (different quant, not significant).

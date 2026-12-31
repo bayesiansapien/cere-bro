@@ -211,3 +211,7 @@ Self-Managing Agent Teams (SMAT, 2612.34628, top of HF 12-22): every member can 
 ## Update 2026-12-30
 
 [Agent teams: when to spawn](2026-12-30-agent-teams-when-to-spawn.md). Four studies agree that team size is the wrong lever. Organization (ownership, stopping rules, shared workspace, spawn on demand) sets the gain and the token bill.
+
+## Update 2026-12-31
+
+[s3](2026-12-31-s3-self-organizing-swarms.md): a shared team reward trains when to communicate. Small models, two tasks, one run each.

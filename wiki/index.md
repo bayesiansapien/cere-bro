@@ -8,6 +8,8 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-31-mnembound-multitenant-memory.md](agentic-systems/2026-12-31-mnembound-multitenant-memory.md) | MnemBound: shared agent memory composes events that never happened |
+| [2026-12-31-s3-self-organizing-swarms.md](agentic-systems/2026-12-31-s3-self-organizing-swarms.md) | s3: RL-trained swarms learn when to share, with no assigned roles |
 | [2026-12-21-harnessminusminus.md](agentic-systems/2026-12-21-harnessminusminus.md) | HarnessMinusMinus: stop paying the model to say "run the tests" |
 | [2026-12-20-agent-eval-drift-audit-promptharness.md](agentic-systems/2026-12-20-agent-eval-drift-audit-promptharness.md) | Self-improving agents miss silent changes; unfair-test auditing; guarded prompt tuning |
 | [agent-harness-engineering.md](agentic-systems/agent-harness-engineering.md) | Concept: the harness/loop/graph layer around the model. Unifies research (code-as-harness, scaling-the-harness, LongHorizon, omarsar0's 5-30x cost benchmark) with the 2026-08 practitioner loop-engineering wave. Harness is the primary cost/design surface, not the model. |
@@ -56,6 +58,8 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-31-zerolattice-95b-single-gpu.md](inference-efficiency/2026-12-31-zerolattice-95b-single-gpu.md) | ZeroLattice: 95B MoE inside one 32 GB RTX 5090 (author-measured) |
+| [2026-12-31-sagemaker-serving-config-search.md](inference-efficiency/2026-12-31-sagemaker-serving-config-search.md) | SageMaker searches serving settings on your HyperPod cluster |
 | [2026-12-21-frames-prompt-cache-cost.md](inference-efficiency/2026-12-21-frames-prompt-cache-cost.md) | Frames: your cache hit rate is lying to you about cost |
 | [2026-12-21-merge-once-then-distill.md](inference-efficiency/2026-12-21-merge-once-then-distill.md) | Merge the experts first, then distill for 25 steps |
 | [2026-12-20-dflash2-drafter-realignment.md](inference-efficiency/2026-12-20-dflash2-drafter-realignment.md) | Re-distilling a drafter after a fine-tune: 66.9 to 112.7 tok/s |
@@ -72,6 +76,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-31-geoexperts-region-lora-routing.md](ai-routing/2026-12-31-geoexperts-region-lora-routing.md) | GeoExperts: classifier routes addresses to regional LoRA adapters |
 | [2026-12-20-reasoning-effort-code-review.md](ai-routing/2026-12-20-reasoning-effort-code-review.md) | High reasoning effort raises cost per bug under a comment cap |
 | [llm-routing.md](ai-routing/llm-routing.md) | Concept: LLM routing. surrogate models, parity gates, open problems |
 | [2026-04-17-tracer-llm-routing.md](ai-routing/2026-04-17-tracer-llm-routing.md) | TRACER: trace-driven surrogate routing; 100% coverage on 150-class benchmark |
@@ -82,6 +87,7 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-31-ai-chip-debt-jalapeno-cxmt.md](hardware/2026-12-31-ai-chip-debt-jalapeno-cxmt.md) | AI chip debt, the Jalapeño loan loop, CXMT off the Pentagon list |
 | [2026-12-21-inner-mongolia-datacenters.md](hardware/2026-12-21-inner-mongolia-datacenters.md) | China's West Texas: 34GW committed, about 4GW delivered |
 | [2026-12-20-kernelrank.md](hardware/2026-12-20-kernelrank.md) | KernelRank: LLM-written kernels on GPU, Zhenwu and Ascend |
 | [2026-12-20-semiconductor-valuation-2027.md](hardware/2026-12-20-semiconductor-valuation-2027.md) | Chip share prices fell while earnings forecasts rose |
@@ -2690,6 +2696,8 @@ Catalog of all pages. Updated on every ingest.
 
 | Page | Summary |
 |------|---------|
+| [2026-12-31-singguard-rsi-policy-guardrail.md](responsible-ai/2026-12-31-singguard-rsi-policy-guardrail.md) | SingGuard-RSI-4B: one-pass, prefix-cache-friendly agent guardrail |
+| [2026-12-31-mitchell-recursive-self-improvement.md](responsible-ai/2026-12-31-mitchell-recursive-self-improvement.md) | Mitchell: AI helping build AI is not yet recursive improvement |
 | [2026-12-21-openai-eim1-goal-drift.md](responsible-ai/2026-12-21-openai-eim1-goal-drift.md) | OpenAI halts an internal model after its agents wandered off task |
 
 ## 2026-12-22

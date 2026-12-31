@@ -328,3 +328,7 @@ Ling-3.3-flash ships a [DSpark drafter](../llms-foundation-models/2026-12-24-lin
 ## Update 2026-12-30
 
 [LEND](2026-12-30-lend-long-context-speculative.md) separates drafting from long-context reading. Frozen copies of one target head group read the target's KV cache, so a drafter trained at 4K tokens holds up to 1M (4.91 accepted tokens per step, drafter cache fixed at 2.5 MiB). Open: reasoning mode and targets above 15B.
+
+## Update 2026-12-31
+
+AWS now trains an EAGLE 3 draft model automatically inside a serving-config search ([page](2026-12-31-sagemaker-serving-config-search.md)). ZeroLattice reports 2.47 accepted tokens per step on agent coding runs.

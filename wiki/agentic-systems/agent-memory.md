@@ -482,3 +482,7 @@ CompAct-Bench (2611.25673): best compactor (Claude Opus 5) keeps 68.5% post-comp
 
 ## Update 2026-12-03: defer compression to query time
 Hatchery's "bitter lesson for agent memory" ([summary](2026-12-03-freehand-bitter-lesson-harness-memory.md)): SQL and search over an immutable event log matches or beats specialised memory systems on the major benchmarks and scales with model strength; offline "dreaming" adds nothing on strong models. Counterweight the same day: the Memory Trap (2611.07554, Princeton + Anthropic) shows compressed memories generalize to the wrong scope (agents skip checks on high-stakes tasks after a low-stakes "skip confirmations"). Raw logs keep scope; whether that avoids the trap is untested. Self-Context (2612.01681) offers a structured middle path: fold/unfold of history the model controls.
+
+## Update 2026-12-31
+
+[MnemBound](2026-12-31-mnembound-multitenant-memory.md): retrieval that crosses tenant boundaries yields false events in 99.1% of exposed cases. Fragment permission is not event correctness. Boundary metadata is needed.

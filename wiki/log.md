@@ -2679,3 +2679,12 @@ Second gap-fill pass over the concurrent job's 08-11 output. Four substantive ad
 ## [2026-12-30] ingest | Think Long, Read Once: the input cache goes stale | inference-efficiency
 ## [2026-12-30] ingest | Agents that edit weights, poisoned checkpoints and stolen model code | responsible-ai
 ## [2026-12-30] digest | daily digest, social-stream morning, media zone | gaps: reddit 403, linkedin empty, X feed empty 12-28 to 12-30, youtube 12-28 to 12-30, the-information partial, venturebeat 429, lab watchers, 0 new bookmarks
+## [2026-12-31] ingest | MnemBound: shared agent memory composes events that never happened | agentic-systems
+## [2026-12-31] ingest | s3: RL-trained swarms learn when to share, with no assigned roles | agentic-systems
+## [2026-12-31] ingest | GeoExperts: classifier routes addresses to regional LoRA adapters | ai-routing
+## [2026-12-31] ingest | ZeroLattice: 95B MoE inside one 32 GB RTX 5090 (author-measured) | inference-efficiency
+## [2026-12-31] ingest | SageMaker searches serving settings on your HyperPod cluster | inference-efficiency
+## [2026-12-31] ingest | SingGuard-RSI-4B: one-pass, prefix-cache-friendly agent guardrail | responsible-ai
+## [2026-12-31] ingest | Mitchell: AI helping build AI is not yet recursive improvement | responsible-ai
+## [2026-12-31] ingest | AI chip debt, the Jalapeño loan loop, CXMT off the Pentagon list | hardware
+## [2026-12-31] digest | daily digest, social-stream morning, media zone | gaps: reddit 403, linkedin empty, venturebeat 429, lab watchers, 0 new bookmarks
