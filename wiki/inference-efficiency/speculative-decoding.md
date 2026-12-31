@@ -331,4 +331,4 @@ Ling-3.3-flash ships a [DSpark drafter](../llms-foundation-models/2026-12-24-lin
 
 ## Update 2026-12-31
 
-AWS now trains an EAGLE 3 draft model automatically inside a serving-config search ([page](2026-12-31-sagemaker-serving-config-search.md)). ZeroLattice reports 2.47 accepted tokens per step on agent coding runs.
+AWS trains an EAGLE 3 draft model inside a serving-config search ([page](2026-12-31-sagemaker-serving-config-search.md)). On a 3B Llama it cut peak throughput from 6,467 to 3,310 tokens per second (23% acceptance). A better dataset (44%) gave 13% more at 4 requests and 4% less at 40. ZeroLattice reports 2.47 accepted tokens per step on agent coding runs.

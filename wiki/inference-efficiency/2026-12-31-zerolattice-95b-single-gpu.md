@@ -47,10 +47,12 @@ It rotates each weight block with a fixed random transform, then stores experts 
 - The default cache is lossless to 128k tokens. A 2-bit cache is 3.71x smaller and reaches 2M tokens.
 
 ## Gaps
-The authors measured everything themselves. llama.cpp used a different quantization and cache format, so the speed ratio mixes engine and compression. The 2M result is one retrieval trial, and trials at 1.0M and 1.5M failed.
+The authors measured everything themselves. llama.cpp used a different quantization and cache format, so the speed ratio mixes engine and compression. The 2M result is one retrieval trial, and trials at 1.0M and 1.5M failed. Speed also depends on the setup: the long-context table shows 47.97 tokens per second at 128k with speculation on, in one trial.
 
 ## Implication
 Sparse expert models plus recurrent layers are turning single-GPU serving of 100B class models into an engineering problem. Expect vocabulary shortlists to show up in general engines.
 
 ## Relation to prior wiki pages
 Extends the 12-25 MFlashKV page (whole KV cache on an SSD, one RTX 5090) with the opposite choice: keep everything on the card and compress harder. The 2-bit cache sits next to the 2KB Token page (12-25, one int4 code shared across layers).
+
+**Raw source:** `raw/twitter/feed/2026-12-31-morning.json (local capture, not published)`

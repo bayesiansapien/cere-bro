@@ -52,3 +52,5 @@ Guardrails are becoming cheap enough to run on every action. Prompt order is now
 
 ## Relation to prior wiki pages
 Same prefix layout logic as the Frames page (12-21, cache writes dominated spend). The efficiency angle is rare in safety releases.
+
+**Raw source:** [2026-12-31-103719-labs.md](../../raw/labs/2026-12-31-103719-labs.md)

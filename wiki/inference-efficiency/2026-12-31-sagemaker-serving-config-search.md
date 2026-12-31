@@ -1,6 +1,6 @@
 # SageMaker searches your serving settings for you, on your own cluster
 
-**TL;DR:** Choosing how to serve a model is now a job you submit, with speculative decoding and kernel tuning included.
+**TL;DR:** AWS now searches serving settings for you, and in its own two test runs the winner used neither speculative decoding nor tuned kernels.
 
 **Source:** AWS Machine Learning blog (lab release feed)  
 **Links:** [AWS post](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
@@ -39,16 +39,18 @@ Speed and cost depend on five settings per model: serving software, GPUs per cop
 You give your traffic pattern and one goal: throughput, first-token delay or cost. The job picks candidates, optionally trains an EAGLE 3 draft model or tunes kernels, then benchmarks each on a temporary node in your cluster.
 
 ## Key takeaways
-- It now runs on your own Kubernetes cluster and returns the exact deployment file it measured.
-- Measurements disturbed by other workloads are thrown away.
-- AWS shows the pain: one new node took 12 minutes to get a first request, and testing three settings took another 58.
-- A cost goal skips model optimization entirely.
+- On a 3B Llama, the plain setup reached 6,467 tokens per second with 256 requests. Adding a draft model cut that to 3,310.
+- The draft model was trained on 200 templated chats and only 23% of its guesses were accepted.
+- A second run with 3,000 better chats got 44% accepted. It was 13% faster at 4 requests and 4% slower at 40.
+- Kernel tuning produced nothing to apply for this model and GPU. The job said so.
 
 ## Gaps
-The captured text shows no measured speedup or saving, and the worked example is a 3B model. It tests one instance type per cluster job.
+One 3B model, one GPU type (RTX PRO 4500 Blackwell) and synthetic traffic. Every result was also marked as degraded because one start-up check passed only weakly. The job ranks at peak load, so a gain at low load can be missed.
 
 ## Implication
-Serving configuration is turning into automated search. Teams that hand tune will be compared against this baseline.
+Speculative decoding is not a free win. Measure it at your own load, with a draft model trained on your own kind of text.
 
 ## Relation to prior wiki pages
 Follows the 12-30 DAIR pick MARS (also Amazon: searches hardware, framework and precision, benchmarking under 0.3% of options). The post does not say the two share a system.
+
+**Raw source:** [2026-12-31-103719-labs.md](../../raw/labs/2026-12-31-103719-labs.md)

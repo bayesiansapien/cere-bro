@@ -1,6 +1,6 @@
 # s3: agents learn when to talk, with no assigned roles
 
-**TL;DR:** Reinforcement learning on a shared team reward beat hand-set roles, at least on two small tasks.
+**TL;DR:** Reinforcement learning on a shared team reward beat copying successful swarms and rewarding agents one by one, on two small tasks.
 
 **Source:** arXiv (a November paper, surfaced on X this window)  
 **Links:** [Paper](https://arxiv.org/abs/2611.08615)
@@ -53,3 +53,5 @@ Team behavior may become a trained property rather than a framework config. It i
 
 ## Relation to prior wiki pages
 Pairs with the 12-30 agent teams page, where Salesforce found agents check each other in under 9% of tasks. s3 trains that behavior instead of prompting it.
+
+**Raw source:** `raw/twitter/feed/2026-12-31-morning.json (local capture, not published)`

@@ -53,3 +53,5 @@ Memory vendors need boundary metadata at retrieval time. Prompt instructions are
 
 ## Relation to prior wiki pages
 Adds a composition failure to the agent memory page, next to the 12-21 finding that self-improving agents miss silent changes.
+
+**Raw source:** [2026-12-30-mnembound-fragment-faithful-event-false-recall-in-multi-tena.md](../../raw/huggingface/2026-12-30-mnembound-fragment-faithful-event-false-recall-in-multi-tena.md)

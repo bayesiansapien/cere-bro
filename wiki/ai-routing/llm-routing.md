@@ -1138,4 +1138,4 @@ Salesforce's BLIP-Live-Jev uses a small always-on controller to decide when to s
 
 ## Update 2026-12-31
 
-[GeoExperts](2026-12-31-geoexperts-region-lora-routing.md): a classifier picks one of ten regional LoRA adapters on a shared 4B model. A static partition-based route, with no routing accuracy table published.
+[GeoExperts](2026-12-31-geoexperts-region-lora-routing.md): a classifier picks one of ten regional LoRA adapters on a shared 4B model. A static partition-based route, with over 95% classifier accuracy after supervised training and no fuller routing table.
